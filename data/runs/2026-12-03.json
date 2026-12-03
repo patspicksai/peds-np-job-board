@@ -2,7 +2,7 @@
  "run_id": "2026-12-03",
  "mode": "automated",
  "started_at": "2026-12-03T00:29:32Z",
- "finished_at": "2026-12-03T00:59:23Z",
+ "finished_at": "2026-12-03T01:08:32Z",
  "dry_run": false,
  "no_details": false,
  "keywords": [
@@ -65,6 +65,7 @@
   "concord-hospital-concord",
   "cooper-university-hospital-camden",
   "garnet-health-medical-center-middletown",
+  "geisinger-janet-weis-childrens-danville",
   "cedar-hill-regional-washington",
   "gw-university-hospital-washington",
   "adventhealth-hendersonville",
@@ -399,6 +400,8 @@
   "arnot-ogden-medical-center-elmira",
   "cayuga-medical-center-ithaca",
   "childrens-national-washington",
+  "christiana-hospital-newark-de",
+  "christianacare-union-elkton",
   "hospital-for-special-care-new-britain",
   "hospital-for-special-surgery-manhattan",
   "jefferson-washington-township-sewell",
@@ -415,6 +418,13 @@
   "newton-wellesley-hospital-newton",
   "salem-hospital-salem",
   "cooley-dickinson-northampton",
+  "musc-university-medical-center-charleston",
+  "musc-shawn-jenkins-childrens-charleston",
+  "musc-columbia-northeast-columbia",
+  "musc-florence-florence",
+  "musc-kershaw-camden",
+  "musc-lancaster-lancaster",
+  "musc-orangeburg-orangeburg",
   "riverside-regional-newport-news",
   "jones-memorial-hospital-wellsville",
   "golisano-childrens-rochester",
@@ -439,6 +449,14 @@
   "st-lukes-anderson-campus-easton",
   "st-lukes-childrens-bethlehem",
   "sturdy-memorial-attleboro",
+  "saint-francis-hartford",
+  "saint-marys-waterbury",
+  "st-josephs-hospital-syracuse",
+  "st-peters-hospital-albany",
+  "st-mary-medical-center-langhorne",
+  "saint-francis-hospital-wilmington",
+  "holy-cross-silver-spring",
+  "capital-health-hopewell-pennington",
   "gbmc-towson",
   "mainegeneral-medical-center-augusta",
   "chenango-memorial-hospital-norwich",
@@ -471,7 +489,6 @@
   "dosher-southport",
   "suny-downstate-university-hospital-brooklyn",
   "franciscan-childrens-brighton",
-  "geisinger-janet-weis-childrens-danville",
   "holy-name-medical-center-teaneck",
   "hsc-pediatric-center-washington",
   "howard-university-hospital-washington",
@@ -505,23 +522,6 @@
   "paoli-hospital-paoli",
   "riddle-hospital-media",
   "south-shore-hospital-weymouth",
-  "christiana-hospital-newark-de",
-  "christianacare-union-elkton",
-  "musc-university-medical-center-charleston",
-  "musc-shawn-jenkins-childrens-charleston",
-  "musc-columbia-northeast-columbia",
-  "musc-florence-florence",
-  "musc-kershaw-camden",
-  "musc-lancaster-lancaster",
-  "musc-orangeburg-orangeburg",
-  "saint-francis-hartford",
-  "saint-marys-waterbury",
-  "st-josephs-hospital-syracuse",
-  "st-peters-hospital-albany",
-  "st-mary-medical-center-langhorne",
-  "saint-francis-hospital-wilmington",
-  "holy-cross-silver-spring",
-  "capital-health-hopewell-pennington",
   "virtua-mount-holly-hospital-mount-holly",
   "virtua-our-lady-of-lourdes-camden",
   "virtua-voorhees-hospital-voorhees"
@@ -552,15 +552,14 @@
   "dosher-southport": "careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board",
   "suny-downstate-university-hospital-brooklyn": "AdapterError: generic: no page reachable: 404 https://www.downstate.edu/careers/; playwright 404 https://www.downstate.edu/careers/?q=nurse+practitioner; playwright 404 https://www.downstate.edu/careers/?keywords=nurse+practitioner; playwright 404 https://www.downstate.edu/careers/?keyword=nurse+practitioner",
   "franciscan-childrens-brighton": "careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board",
-  "geisinger-janet-weis-childrens-danville": "careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board",
   "holy-name-medical-center-teaneck": "careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board",
   "hsc-pediatric-center-washington": "AdapterError: generic: no page reachable: None https://www.hschealth.org/careers; playwright TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.hschealth.org/careers?q=nurse+practitioner https://www.hschealth.org/careers?q=nurse+practitioner; playwright TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.hschealth.org/careers?keywords=nurse+pract https://www.hschealth.org/careers?keywords=nurse+practitioner; playwright Error: Pag",
   "howard-university-hospital-washington": "careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board",
   "iredell-memorial-statesville": "careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board",
   "bradley-hospital-east-providence": "AdapterError: search 'APRN': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin",
   "hasbro-childrens-providence": "AdapterError: search 'APRN': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin",
-  "mcleod-childrens-florence": "AdapterError: generic: no page reachable: 403 https://jobs.mcleodhealth.org/; playwright 403 https://jobs.mcleodhealth.org/; playwright 403 https://jobs.mcleodhealth.org/?q=nurse+practitioner; playwright 403 https://jobs.mcleodhealth.org/?keywords=nurse+practitioner",
-  "mcleod-regional-florence": "AdapterError: generic: no page reachable: 403 https://jobs.mcleodhealth.org/; playwright 403 https://jobs.mcleodhealth.org/; playwright 403 https://jobs.mcleodhealth.org/?q=nurse+practitioner; playwright 403 https://jobs.mcleodhealth.org/?keywords=nurse+practitioner",
+  "mcleod-childrens-florence": "careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board",
+  "mcleod-regional-florence": "careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board",
   "pappas-rehabilitation-canton": "AdapterError: generic: no page reachable: 404 https://www.mass.gov/orgs/pappas-rehabilitation-hospital-for-children; playwright 404 https://www.mass.gov/orgs/pappas-rehabilitation-hospital-for-children?q=nurse+practitioner; playwright 404 https://www.mass.gov/orgs/pappas-rehabilitation-hospital-for-children?keywords=nurse+practitioner; playwright 404 https://www.mass.gov/orgs/pappas-rehabilitation-hospital-for-children?keyword=nurse+practitioner",
   "sbh-health-system-bronx": "AdapterError: generic: no page reachable: None https://myjobs.adp.com/stbarnabascareers/cx?c=2169007&d=ExternalCareerSite&search=nurse+practitioner; playwright Error: Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://myjobs.adp.com/stbarnabascareers/cx?c=2169007&d=ExternalCareerSite\nCal https://myjobs.adp.com/stbarnabascareers/cx?c=2169007&d=ExternalCareerSite; playwright Error: Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://myjobs.adp.com/stbarnabascareers/cx?c=2169007&d=ExternalCareerSite&q=n https://myj",
   "brooklyn-hospital-center-brooklyn": "AdapterError: generic: no page reachable: None https://myjobs.adp.com/tbhcareers/cx?c=1126207&d=External&search=nurse+practitioner; playwright Error: Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://myjobs.adp.com/tbhcareers/cx?c=1126207&d=External\nCall log:\n  - naviga https://myjobs.adp.com/tbhcareers/cx?c=1126207&d=External; playwright Error: Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://myjobs.adp.com/tbhcareers/cx?c=1126207&d=External&q=nurse+practitioner https://myjobs.adp.com/tbhcareers/cx?c=112620",
@@ -586,23 +585,6 @@
   "paoli-hospital-paoli": "AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation",
   "riddle-hospital-media": "AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation",
   "south-shore-hospital-weymouth": "AdapterError: workday: cannot derive host/tenant from ats_config or careers URLs",
-  "christiana-hospital-newark-de": "AdapterError: search 'APRN': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;          ",
-  "christianacare-union-elkton": "AdapterError: search 'APRN': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;          ",
-  "musc-university-medical-center-charleston": "AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; ",
-  "musc-shawn-jenkins-childrens-charleston": "AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; ",
-  "musc-columbia-northeast-columbia": "AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; ",
-  "musc-florence-florence": "AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; ",
-  "musc-kershaw-camden": "AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; ",
-  "musc-lancaster-lancaster": "AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; ",
-  "musc-orangeburg-orangeburg": "AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; ",
-  "saint-francis-hartford": "AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             h",
-  "saint-marys-waterbury": "AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             h",
-  "st-josephs-hospital-syracuse": "AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             h",
-  "st-peters-hospital-albany": "AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             h",
-  "st-mary-medical-center-langhorne": "AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             h",
-  "saint-francis-hospital-wilmington": "AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             h",
-  "holy-cross-silver-spring": "AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             h",
-  "capital-health-hopewell-pennington": "AdapterError: workday: cannot derive host/tenant from ats_config or careers URLs",
   "virtua-mount-holly-hospital-mount-holly": "AdapterError: workday: cannot derive host/tenant from ats_config or careers URLs",
   "virtua-our-lady-of-lourdes-camden": "AdapterError: workday: cannot derive host/tenant from ats_config or careers URLs",
   "virtua-voorhees-hospital-voorhees": "AdapterError: workday: cannot derive host/tenant from ats_config or careers URLs"
@@ -624,7 +606,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 439.2,
+   "seconds": 243.9,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -639,7 +621,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -660,7 +642,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 439.2,
+   "seconds": 243.9,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -675,7 +657,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -696,7 +678,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 439.2,
+   "seconds": 243.9,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -711,7 +693,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -732,7 +714,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 439.2,
+   "seconds": 243.9,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -747,7 +729,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -768,7 +750,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 439.2,
+   "seconds": 243.9,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -783,7 +765,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -804,7 +786,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 439.2,
+   "seconds": 243.9,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -819,7 +801,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -840,7 +822,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 439.2,
+   "seconds": 243.9,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -855,7 +837,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -876,7 +858,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 439.2,
+   "seconds": 243.9,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -891,7 +873,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -912,7 +894,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 439.2,
+   "seconds": 243.9,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -927,7 +909,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -948,7 +930,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 439.2,
+   "seconds": 243.9,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -963,7 +945,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -984,7 +966,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 439.2,
+   "seconds": 243.9,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -999,7 +981,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -1020,7 +1002,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 439.2,
+   "seconds": 243.9,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -1035,7 +1017,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -1056,7 +1038,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 439.2,
+   "seconds": 243.9,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -1071,7 +1053,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -1092,7 +1074,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 439.2,
+   "seconds": 243.9,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -1107,7 +1089,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -2933,12 +2915,13 @@
    "status": "error",
    "error": "AdapterError: generic: no page reachable: None https://careers.nfmmc.org/; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.nfmmc.org/?s=nurse+practitioner\nCall log:\n  - navigating to \"ht https://careers.nfmmc.org/?s=nurse+practitioner; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.nfmmc.org/?q=nurse+practitioner\nCall log:\n  - navigating to \"ht https://careers.nfmmc.org/?q=nurse+practitioner; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http",
    "http_status": null,
-   "seconds": 67.7,
+   "seconds": 49.4,
    "requests": 6,
    "details_fetched": 0,
    "details_failed": 0,
    "notes": [
-    "sniff: HTTP None for https://careers.nfmmc.org/?s=nurse+practitioner: ConnectionError: HTTPSConnectionPool(host='careers.nfmmc.org', port=443): Max retries exceeded with url: /?s=nurse+practitioner (Caused by NameResolutionError(\"HTTPSConnection(host='careers.nfmmc.org', port=443): Fail"
+    "sniff: HTTP None for https://careers.nfmmc.org/?s=nurse+practitioner: ConnectionError: HTTPSConnectionPool(host='careers.nfmmc.org', port=443): Max retries exceeded with url: /?s=nurse+practitioner (Caused by NameResolutionError(\"HTTPSConnection(host='careers.nfmmc.org', port=443): Fail",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -4173,28 +4156,75 @@
   {
    "slug": "geisinger-janet-weis-childrens-danville",
    "name": "Geisinger Janet Weis Children's Hospital",
-   "platform": "generic",
-   "adapter": "generic",
-   "method": "playwright",
+   "platform": "generic->talentbrew",
+   "adapter": "talentbrew",
+   "method": "api",
    "board": "generic|geisinger.org?",
    "board_hospitals": 1,
-   "board_listings": 0,
-   "listings": 0,
-   "candidates": 0,
+   "board_listings": 683,
+   "listings": 683,
+   "candidates": 5,
    "new": 0,
-   "known": 0,
-   "status": "no_listings",
-   "error": "careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board",
+   "known": 5,
+   "status": "ok",
+   "error": null,
    "http_status": null,
-   "seconds": 85.3,
-   "requests": 5,
-   "details_fetched": 0,
+   "seconds": 74.1,
+   "requests": 73,
+   "details_fetched": 40,
    "details_failed": 0,
    "notes": [
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://www.geisinger.org/?q=nurse+practitioner; playwright 200 https://www.geisinger.org/?keywords=nurse+practitioner; playwright 200 https://www.geisinger.org/?keyword=nurse+practitioner"
+    "sniff: recognized talentbrew front end on jobs.geisinger.org",
+    "sniff: followed careers link https://jobs.geisinger.org/",
+    "27 low-priority listings deferred (detail budget/time); they are picked up on later runs",
+    "retried from a fresh runner"
    ],
-   "samples": [],
-   "sample_listings": []
+   "samples": [
+    {
+     "title": "Neonatal Nurse Practitioner Level II NICU",
+     "url": "https://jobs.geisinger.org/job/wilkes-barre/neonatal-nurse-practitioner-level-ii-nicu/12064/87625930736",
+     "posted_at": "2025-12-23",
+     "relevance": 2,
+     "setting": "nicu",
+     "known": true
+    },
+    {
+     "title": "Pediatric Endocrinology Physician Assistant or Nurse Practitioner",
+     "url": "https://jobs.geisinger.org/job/danville/pediatric-endocrinology-physician-assistant-or-nurse-practitioner/12064/102828239200",
+     "posted_at": "2026-11-03",
+     "relevance": 3,
+     "setting": "mixed",
+     "known": true
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant Pediatric Critical Care",
+     "url": "https://jobs.geisinger.org/job/danville/nurse-practitioner-or-physician-assistant-pediatric-critical-care/12064/99393477312",
+     "posted_at": "2026-08-18",
+     "relevance": 3,
+     "setting": "picu",
+     "known": true
+    }
+   ],
+   "sample_listings": [
+    {
+     "title": "Nurse Practitioner GCMC",
+     "url": "https://jobs.geisinger.org/job/scranton/nurse-practitioner-gcmc/12064/101746922912",
+     "posted_at": "2026-10-09",
+     "location": "Scranton, PA"
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant ConvenientCare $10K incentive",
+     "url": "https://jobs.geisinger.org/job/kingston/nurse-practitioner-or-physician-assistant-convenientcare-10k-incentive/12064/92209813552",
+     "posted_at": "2026-02-27",
+     "location": "Kingston, PA"
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant ConvenientCare",
+     "url": "https://jobs.geisinger.org/job/berwick/nurse-practitioner-or-physician-assistant-convenientcare/12064/93001980192",
+     "posted_at": "2026-03-20",
+     "location": "Berwick, PA"
+    }
+   ]
   },
   {
    "slug": "cedar-hill-regional-washington",
@@ -4331,12 +4361,13 @@
    "status": "error",
    "error": "AdapterError: generic: no page reachable: None https://www.hschealth.org/careers; playwright TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.hschealth.org/careers?q=nurse+practitioner https://www.hschealth.org/careers?q=nurse+practitioner; playwright TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.hschealth.org/careers?keywords=nurse+pract https://www.hschealth.org/careers?keywords=nurse+practitioner; playwright Error: Pag",
    "http_status": null,
-   "seconds": 416.3,
+   "seconds": 422.9,
    "requests": 5,
    "details_fetched": 0,
    "details_failed": 0,
    "notes": [
-    "sniff: HTTP None for https://www.hschealth.org/careers: ConnectTimeout: HTTPSConnectionPool(host='www.hschealth.org', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hschealth.org', port=443) at 0x7fc1a8657c80>,"
+    "sniff: HTTP None for https://www.hschealth.org/careers: ConnectTimeout: HTTPSConnectionPool(host='www.hschealth.org', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hschealth.org', port=443) at 0x7fec5c9e3fb0>,",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -4529,19 +4560,19 @@
    "status": "error",
    "error": "AdapterError: search 'APRN': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin",
    "http_status": null,
-   "seconds": 27.8,
-   "requests": 10,
+   "seconds": 22.0,
+   "requests": 9,
    "details_fetched": 0,
    "details_failed": 0,
    "notes": [
     "sniff: page links to Workday brownhealth.wd12 site External_Careers",
-    "facet discovery failed: FetchError: HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <htm",
     "search 'nurse practitioner': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
     "search 'pediatric nurse practitioner': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
     "search 'advanced practice provider': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
     "search 'APRN': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
     "search 'PICU': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'NICU': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10"
+    "search 'NICU': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -4562,19 +4593,19 @@
    "status": "error",
    "error": "AdapterError: search 'APRN': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin",
    "http_status": null,
-   "seconds": 27.8,
-   "requests": 10,
+   "seconds": 22.0,
+   "requests": 9,
    "details_fetched": 0,
    "details_failed": 0,
    "notes": [
     "sniff: page links to Workday brownhealth.wd12 site External_Careers",
-    "facet discovery failed: FetchError: HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <htm",
     "search 'nurse practitioner': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
     "search 'pediatric nurse practitioner': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
     "search 'advanced practice provider': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
     "search 'APRN': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
     "search 'PICU': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'NICU': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10"
+    "search 'NICU': HTTP 429 for https://brownhealth.wd12.myworkdayjobs.com/wday/cxs/brownhealth/External_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -4676,7 +4707,7 @@
    "name": "McLeod Children's Hospital",
    "platform": "generic",
    "adapter": "generic",
-   "method": "",
+   "method": "playwright",
    "board": "generic|jobs.mcleodhealth.org?",
    "board_hospitals": 2,
    "board_listings": 0,
@@ -4684,15 +4715,17 @@
    "candidates": 0,
    "new": 0,
    "known": 0,
-   "status": "error",
-   "error": "AdapterError: generic: no page reachable: 403 https://jobs.mcleodhealth.org/; playwright 403 https://jobs.mcleodhealth.org/; playwright 403 https://jobs.mcleodhealth.org/?q=nurse+practitioner; playwright 403 https://jobs.mcleodhealth.org/?keywords=nurse+practitioner",
+   "status": "no_listings",
+   "error": "careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board",
    "http_status": null,
-   "seconds": 123.5,
+   "seconds": 104.6,
    "requests": 1,
    "details_fetched": 0,
    "details_failed": 0,
    "notes": [
-    "sniff: HTTP 403 for https://jobs.mcleodhealth.org/: bot challenge (Cloudflare)"
+    "sniff: HTTP 403 for https://jobs.mcleodhealth.org/: bot challenge (Cloudflare)",
+    "generic: pages reachable but no NP/APP job links found: playwright 403 https://jobs.mcleodhealth.org/; playwright 200 https://jobs.mcleodhealth.org/?q=nurse+practitioner; playwright 403 https://jobs.mcleodhealth.org/?keywords=nurse+practitioner",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -4702,7 +4735,7 @@
    "name": "McLeod Regional Medical Center",
    "platform": "generic",
    "adapter": "generic",
-   "method": "",
+   "method": "playwright",
    "board": "generic|jobs.mcleodhealth.org?",
    "board_hospitals": 2,
    "board_listings": 0,
@@ -4710,15 +4743,17 @@
    "candidates": 0,
    "new": 0,
    "known": 0,
-   "status": "error",
-   "error": "AdapterError: generic: no page reachable: 403 https://jobs.mcleodhealth.org/; playwright 403 https://jobs.mcleodhealth.org/; playwright 403 https://jobs.mcleodhealth.org/?q=nurse+practitioner; playwright 403 https://jobs.mcleodhealth.org/?keywords=nurse+practitioner",
+   "status": "no_listings",
+   "error": "careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board",
    "http_status": null,
-   "seconds": 123.5,
+   "seconds": 104.6,
    "requests": 1,
    "details_fetched": 0,
    "details_failed": 0,
    "notes": [
-    "sniff: HTTP 403 for https://jobs.mcleodhealth.org/: bot challenge (Cloudflare)"
+    "sniff: HTTP 403 for https://jobs.mcleodhealth.org/: bot challenge (Cloudflare)",
+    "generic: pages reachable but no NP/APP job links found: playwright 403 https://jobs.mcleodhealth.org/; playwright 200 https://jobs.mcleodhealth.org/?q=nurse+practitioner; playwright 403 https://jobs.mcleodhealth.org/?keywords=nurse+practitioner",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -6473,12 +6508,13 @@
    "status": "error",
    "error": "AdapterError: generic: no page reachable: None https://myjobs.adp.com/stbarnabascareers/cx?c=2169007&d=ExternalCareerSite&search=nurse+practitioner; playwright Error: Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://myjobs.adp.com/stbarnabascareers/cx?c=2169007&d=ExternalCareerSite\nCal https://myjobs.adp.com/stbarnabascareers/cx?c=2169007&d=ExternalCareerSite; playwright Error: Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://myjobs.adp.com/stbarnabascareers/cx?c=2169007&d=ExternalCareerSite&q=n https://myj",
    "http_status": null,
-   "seconds": 55.6,
+   "seconds": 55.7,
    "requests": 5,
    "details_fetched": 0,
    "details_failed": 0,
    "notes": [
-    "sniff: HTTP None for https://myjobs.adp.com/stbarnabascareers/cx?c=2169007&d=ExternalCareerSite: TooManyRedirects: Exceeded 30 redirects."
+    "sniff: HTTP None for https://myjobs.adp.com/stbarnabascareers/cx?c=2169007&d=ExternalCareerSite: TooManyRedirects: Exceeded 30 redirects.",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -6499,12 +6535,13 @@
    "status": "error",
    "error": "AdapterError: generic: no page reachable: None https://myjobs.adp.com/tbhcareers/cx?c=1126207&d=External&search=nurse+practitioner; playwright Error: Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://myjobs.adp.com/tbhcareers/cx?c=1126207&d=External\nCall log:\n  - naviga https://myjobs.adp.com/tbhcareers/cx?c=1126207&d=External; playwright Error: Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://myjobs.adp.com/tbhcareers/cx?c=1126207&d=External&q=nurse+practitioner https://myjobs.adp.com/tbhcareers/cx?c=112620",
    "http_status": null,
-   "seconds": 56.7,
+   "seconds": 63.0,
    "requests": 5,
    "details_fetched": 0,
    "details_failed": 0,
    "notes": [
-    "sniff: HTTP None for https://myjobs.adp.com/tbhcareers/cx?c=1126207&d=External: TooManyRedirects: Exceeded 30 redirects."
+    "sniff: HTTP None for https://myjobs.adp.com/tbhcareers/cx?c=1126207&d=External: TooManyRedirects: Exceeded 30 redirects.",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -6551,12 +6588,13 @@
    "status": "error",
    "error": "AdapterError: generic: no page reachable: 202 https://orleanscommunityhealth.org/careers/; playwright Error: Page.title: Execution context was destroyed, most likely because of a navigation https://orleanscommunityhealth.org/careers/?q=nurse+practitioner; playwright Error: Page.title: Execution context was destroyed, most likely because of a navigation https://orleanscommunityhealth.org/careers/?keywords=nurse+practitioner; playwright Error: Page.title: Execution context was destroyed, most likely because of ",
    "http_status": null,
-   "seconds": 28.3,
+   "seconds": 25.3,
    "requests": 5,
    "details_fetched": 0,
    "details_failed": 0,
    "notes": [
-    "sniff: HTTP 202 for https://orleanscommunityhealth.org/careers/: <html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2Fcareers%2F&y=ipr:3.41.210.116:1796258442.581\"></me"
+    "sniff: HTTP 202 for https://orleanscommunityhealth.org/careers/: <html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2Fcareers%2F&y=ipr:3.41.210.137:1796259656.233\"></me",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -7990,12 +8028,13 @@
    "status": "error",
    "error": "AdapterError: generic: no page reachable: 403 https://www.spartanburgregional.com/careers?q=nurse+practitioner; playwright 403 https://www.spartanburgregional.com/careers?q=nurse+practitioner; playwright 403 https://www.spartanburgregional.com/careers?keywords=nurse+practitioner; playwright 403 https://www.spartanburgregional.com/careers?keyword=nurse+practitioner",
    "http_status": null,
-   "seconds": 62.8,
+   "seconds": 78.2,
    "requests": 1,
    "details_fetched": 0,
    "details_failed": 0,
    "notes": [
-    "sniff: HTTP 403 for https://www.spartanburgregional.com/careers: bot challenge (Cloudflare)"
+    "sniff: HTTP 403 for https://www.spartanburgregional.com/careers: bot challenge (Cloudflare)",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -8580,12 +8619,13 @@
    "status": "error",
    "error": "AdapterError: generic: no page reachable: None https://www.washingtonregional.org/careers/; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.washingtonregional.org/careers/?q=nurse+practitioner\nCall log:\n  -  https://www.washingtonregional.org/careers/?q=nurse+practitioner; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.washingtonregional.org/careers/?keywords=nurse+practitioner\nCall lo https://www.washingtonregional.org/careers/?keywords=nurse+practitioner; playw",
    "http_status": null,
-   "seconds": 51.1,
+   "seconds": 32.8,
    "requests": 5,
    "details_fetched": 0,
    "details_failed": 0,
    "notes": [
-    "sniff: HTTP None for https://www.washingtonregional.org/careers/: ConnectionError: HTTPSConnectionPool(host='www.washingtonregional.org', port=443): Max retries exceeded with url: /careers/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.washingtonregional.org', port=443):"
+    "sniff: HTTP None for https://www.washingtonregional.org/careers/: ConnectionError: HTTPSConnectionPool(host='www.washingtonregional.org', port=443): Max retries exceeded with url: /careers/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.washingtonregional.org', port=443):",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -19055,7 +19095,7 @@
    "status": "error",
    "error": "AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation",
    "http_status": null,
-   "seconds": 153.7,
+   "seconds": 186.2,
    "requests": 1,
    "details_fetched": 0,
    "details_failed": 0,
@@ -19069,7 +19109,8 @@
     "search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation",
     "sniff: page links to Taleo mainline.taleo.net section 2",
     "taleo failed: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Executio",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&keywords=nurse+practitioner; playwrigh"
+    "generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&keywords=nurse+practitioner; playwrigh",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -19090,7 +19131,7 @@
    "status": "error",
    "error": "AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation",
    "http_status": null,
-   "seconds": 153.7,
+   "seconds": 186.2,
    "requests": 1,
    "details_fetched": 0,
    "details_failed": 0,
@@ -19104,7 +19145,8 @@
     "search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation",
     "sniff: page links to Taleo mainline.taleo.net section 2",
     "taleo failed: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Executio",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&keywords=nurse+practitioner; playwrigh"
+    "generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&keywords=nurse+practitioner; playwrigh",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -19125,7 +19167,7 @@
    "status": "error",
    "error": "AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation",
    "http_status": null,
-   "seconds": 153.7,
+   "seconds": 186.2,
    "requests": 1,
    "details_fetched": 0,
    "details_failed": 0,
@@ -19139,7 +19181,8 @@
     "search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation",
     "sniff: page links to Taleo mainline.taleo.net section 2",
     "taleo failed: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Executio",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&keywords=nurse+practitioner; playwrigh"
+    "generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&keywords=nurse+practitioner; playwrigh",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -19160,7 +19203,7 @@
    "status": "error",
    "error": "AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation",
    "http_status": null,
-   "seconds": 153.7,
+   "seconds": 186.2,
    "requests": 1,
    "details_fetched": 0,
    "details_failed": 0,
@@ -19174,7 +19217,8 @@
     "search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation",
     "sniff: page links to Taleo mainline.taleo.net section 2",
     "taleo failed: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Executio",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&keywords=nurse+practitioner; playwrigh"
+    "generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&keywords=nurse+practitioner; playwrigh",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -21747,7 +21791,7 @@
    "status": "error",
    "error": "AdapterError: workday: cannot derive host/tenant from ats_config or careers URLs",
    "http_status": null,
-   "seconds": 33.8,
+   "seconds": 64.6,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -21755,7 +21799,8 @@
     "sniff: page links to Workday southshorehealth.wd5 site SSH_Careers",
     "sniff fallback failed: AdapterError: search 'APRN': HTTP 429 for https://southshorehealth.wd5.myworkdayjobs.com/wday/cxs/southshorehealth/SSH_Careers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align:",
     "workday failed: AdapterError: workday: cannot derive host/tenant from ats_config or careers URLs",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.southshorehealth.org?q=nurse+practitioner; playwright 200 https://careers.southshorehealth.org?keywords=nurse+practitioner; playwright 200 https://careers.southshorehealth.org?keyword=nurse+practitioner"
+    "generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.southshorehealth.org?q=nurse+practitioner; playwright 200 https://careers.southshorehealth.org?keywords=nurse+practitioner; playwright 200 https://careers.southshorehealth.org?keyword=nurse+practitioner",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -21973,72 +22018,135 @@
    "name": "Christiana Hospital",
    "platform": "workday",
    "adapter": "workday",
-   "method": "",
+   "method": "api",
    "board": "workday|christianacare.wd5.myworkdayjobs.com|cchs",
    "board_hospitals": 2,
-   "board_listings": 0,
-   "listings": 0,
-   "candidates": 0,
+   "board_listings": 90,
+   "listings": 81,
+   "candidates": 10,
    "new": 0,
-   "known": 0,
-   "status": "error",
-   "error": "AdapterError: search 'APRN': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;          ",
+   "known": 10,
+   "status": "ok",
+   "error": null,
    "http_status": null,
-   "seconds": 92.7,
-   "requests": 7,
-   "details_fetched": 0,
-   "details_failed": 0,
+   "seconds": 43.7,
+   "requests": 20,
+   "details_fetched": 1,
+   "details_failed": 7,
    "notes": [
-    "facet discovery failed: FetchError: HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <he",
-    "search 'nurse practitioner': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'pediatric nurse practitioner': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
     "search 'advanced practice provider': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
     "search 'APRN': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
     "search 'PICU': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
     "search 'NICU': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/CCHS: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: page links to Workday christianacare.wd5 site CCHS",
-    "workday failed: AdapterError: search 'APRN': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <st",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://christianacare.wd5.myworkdayjobs.com/CCHS?q=nurse%20practitioner; playwright 200 https://christianacare.wd5.myworkdayjobs.com/CCHS?keywords=nurse+practitioner; playwright 200 https://christianacare.wd5.myworkdayjobs.com/CCHS?keyword=nurse+practitioner"
+    "detail failed https://christianacare.wd5.myworkdayjobs.com/CCHS/job/CC-Primary-Rehoboth-Beach/GYN-Nurse-Practitioner--Lewes--DE_JR94663: FetchError: HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/job/CC-Primary-Rehoboth-Beach/GYN-Nurse-Practitioner--Lewes--DE_JR94663: ",
+    "detail failed https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/Nurse-Practitioner--Urogynecology-Practice--Newark--DE_JR82876: FetchError: HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/job/Newark-DE/Nurse-Practitioner--Urogynecology-Practice--Newark--DE_JR82",
+    "detail failed https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Smyrna-DE/Memory-Care-Nurse-Practitioner-or-Physician-Assistant---Smyrna--DE_JR94668: FetchError: HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/job/Smyrna-DE/Memory-Care-Nurse-Practitioner-or-Physician-Assistant---Smy",
+    "detail failed https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/Transplant-Program-Team--NP-PA_JR82803: FetchError: HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/job/Newark-DE/Transplant-Program-Team--NP-PA_JR82803: <!DOCTYPE html> <ht",
+    "detail failed https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/Plastic-Reconstructive-Surgery-Team--NP-PA_JR94109: FetchError: HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/job/Newark-DE/Plastic-Reconstructive-Surgery-Team--NP-PA_JR94109: <!DOCTY",
+    "detail failed https://christianacare.wd5.myworkdayjobs.com/CCHS/job/30-Lawrence-Broomall/Ambulatory-Neurosciences--Neurology-Specialist---Broomall--PA_JR93088: FetchError: HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/job/30-Lawrence-Broomall/Ambulatory-Neurosciences--Neurology-Specialist--",
+    "retried from a fresh runner"
    ],
-   "samples": [],
-   "sample_listings": []
+   "samples": [
+    {
+     "title": "Emergency Medicine Nurse Practitioner",
+     "url": "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/Emergency-Medicine-Nurse-Practitioner_JR78542",
+     "posted_at": "2026-04-21",
+     "relevance": 2,
+     "setting": "peds_ed",
+     "known": true
+    },
+    {
+     "title": "NP/PA - Lead Advanced Practice Clinician - Oncology",
+     "url": "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/NP-PA---Lead-Advanced-Practice-Clinician---Oncology_JR81140",
+     "posted_at": "2026-06-30",
+     "relevance": 2,
+     "setting": "mixed",
+     "known": true
+    },
+    {
+     "title": "NP/PA - Advanced Heart Failure Team",
+     "url": "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/NP-PA---Advanced-Heart-Failure-Team_JR94979",
+     "posted_at": "2026-11-23",
+     "relevance": 2,
+     "setting": "mixed",
+     "known": true
+    }
+   ],
+   "sample_listings": [
+    {
+     "title": "Emergency Medicine Nurse Practitioner",
+     "url": "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/Emergency-Medicine-Nurse-Practitioner_JR78542",
+     "posted_at": null,
+     "location": "Newark, DE"
+    },
+    {
+     "title": "GYN Nurse Practitioner, Lewes, DE",
+     "url": "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/CC-Primary-Rehoboth-Beach/GYN-Nurse-Practitioner--Lewes--DE_JR94663",
+     "posted_at": "2026-11-07",
+     "location": "CC Primary Rehoboth Beach"
+    },
+    {
+     "title": "Nurse Practitioner, Urogynecology Practice, Newark/Smyrna, DE",
+     "url": "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/Nurse-Practitioner--Urogynecology-Practice--Newark--DE_JR82876",
+     "posted_at": "2026-12-02",
+     "location": "Newark, DE"
+    }
+   ]
   },
   {
    "slug": "christianacare-union-elkton",
    "name": "ChristianaCare, Union Hospital",
    "platform": "workday",
    "adapter": "workday",
-   "method": "",
+   "method": "api",
    "board": "workday|christianacare.wd5.myworkdayjobs.com|cchs",
    "board_hospitals": 2,
-   "board_listings": 0,
-   "listings": 0,
+   "board_listings": 90,
+   "listings": 9,
    "candidates": 0,
    "new": 0,
    "known": 0,
-   "status": "error",
-   "error": "AdapterError: search 'APRN': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;          ",
+   "status": "ok",
+   "error": null,
    "http_status": null,
-   "seconds": 92.7,
-   "requests": 7,
-   "details_fetched": 0,
-   "details_failed": 0,
+   "seconds": 43.7,
+   "requests": 20,
+   "details_fetched": 1,
+   "details_failed": 7,
    "notes": [
-    "facet discovery failed: FetchError: HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <he",
-    "search 'nurse practitioner': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'pediatric nurse practitioner': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
     "search 'advanced practice provider': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
     "search 'APRN': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
     "search 'PICU': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
     "search 'NICU': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/CCHS: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: page links to Workday christianacare.wd5 site CCHS",
-    "workday failed: AdapterError: search 'APRN': HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/jobs: <!DOCTYPE html> <html>  <head>     <st",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://christianacare.wd5.myworkdayjobs.com/CCHS?q=nurse%20practitioner; playwright 200 https://christianacare.wd5.myworkdayjobs.com/CCHS?keywords=nurse+practitioner; playwright 200 https://christianacare.wd5.myworkdayjobs.com/CCHS?keyword=nurse+practitioner"
+    "detail failed https://christianacare.wd5.myworkdayjobs.com/CCHS/job/CC-Primary-Rehoboth-Beach/GYN-Nurse-Practitioner--Lewes--DE_JR94663: FetchError: HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/job/CC-Primary-Rehoboth-Beach/GYN-Nurse-Practitioner--Lewes--DE_JR94663: ",
+    "detail failed https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/Nurse-Practitioner--Urogynecology-Practice--Newark--DE_JR82876: FetchError: HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/job/Newark-DE/Nurse-Practitioner--Urogynecology-Practice--Newark--DE_JR82",
+    "detail failed https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Smyrna-DE/Memory-Care-Nurse-Practitioner-or-Physician-Assistant---Smyrna--DE_JR94668: FetchError: HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/job/Smyrna-DE/Memory-Care-Nurse-Practitioner-or-Physician-Assistant---Smy",
+    "detail failed https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/Transplant-Program-Team--NP-PA_JR82803: FetchError: HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/job/Newark-DE/Transplant-Program-Team--NP-PA_JR82803: <!DOCTYPE html> <ht",
+    "detail failed https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/Plastic-Reconstructive-Surgery-Team--NP-PA_JR94109: FetchError: HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/job/Newark-DE/Plastic-Reconstructive-Surgery-Team--NP-PA_JR94109: <!DOCTY",
+    "detail failed https://christianacare.wd5.myworkdayjobs.com/CCHS/job/30-Lawrence-Broomall/Ambulatory-Neurosciences--Neurology-Specialist---Broomall--PA_JR93088: FetchError: HTTP 429 for https://christianacare.wd5.myworkdayjobs.com/wday/cxs/christianacare/CCHS/job/30-Lawrence-Broomall/Ambulatory-Neurosciences--Neurology-Specialist--",
+    "retried from a fresh runner"
    ],
    "samples": [],
-   "sample_listings": []
+   "sample_listings": [
+    {
+     "title": "Emergency Medicine Nurse Practitioner",
+     "url": "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/Emergency-Medicine-Nurse-Practitioner_JR78542",
+     "posted_at": null,
+     "location": "Newark, DE"
+    },
+    {
+     "title": "GYN Nurse Practitioner, Lewes, DE",
+     "url": "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/CC-Primary-Rehoboth-Beach/GYN-Nurse-Practitioner--Lewes--DE_JR94663",
+     "posted_at": "2026-11-07",
+     "location": "CC Primary Rehoboth Beach"
+    },
+    {
+     "title": "Nurse Practitioner, Urogynecology Practice, Newark/Smyrna, DE",
+     "url": "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/Nurse-Practitioner--Urogynecology-Practice--Newark--DE_JR82876",
+     "posted_at": "2026-12-02",
+     "location": "Newark, DE"
+    }
+   ]
   },
   {
    "slug": "hospital-for-special-care-new-britain",
@@ -22884,252 +22992,372 @@
    "name": "MUSC Health University Medical Center",
    "platform": "workday",
    "adapter": "workday",
-   "method": "",
+   "method": "api",
    "board": "workday|musc.wd1.myworkdayjobs.com|musc",
    "board_hospitals": 7,
-   "board_listings": 0,
-   "listings": 0,
-   "candidates": 0,
+   "board_listings": 416,
+   "listings": 126,
+   "candidates": 1,
    "new": 0,
-   "known": 0,
-   "status": "error",
-   "error": "AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; ",
+   "known": 1,
+   "status": "ok",
+   "error": null,
    "http_status": null,
-   "seconds": 125.4,
-   "requests": 8,
-   "details_fetched": 0,
+   "seconds": 79.0,
+   "requests": 75,
+   "details_fetched": 40,
    "details_failed": 0,
    "notes": [
-    "search 'nurse practitioner': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'pediatric nurse practitioner': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'advanced practice provider': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'NICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: page links to Workday musc.wd1 site MUSC",
-    "sniff: page links to Workday musc.wd1 site MUSC",
-    "sniff: followed careers link https://musc.career-pages.com/",
-    "workday failed: AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body { ",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?q=nurse%20practitioner; playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?keywords=nurse+practitioner; playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?keyword=nurse+practitioner"
+    "dropped 1 listings outside ME-SC footprint",
+    "9 low-priority listings deferred (detail budget/time); they are picked up on later runs",
+    "retried from a fresh runner"
    ],
-   "samples": [],
-   "sample_listings": []
+   "samples": [
+    {
+     "title": "Nurse Practitioner or Physician Assistant - Burn Surgery",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Burn-Surgery_R-0000071225",
+     "posted_at": "2026-11-16",
+     "relevance": 2,
+     "setting": "mixed",
+     "known": true
+    }
+   ],
+   "sample_listings": [
+    {
+     "title": "Nurse Practitioner - Peds Endocrinology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/MUSCP-Advanced-Practice-Provider--APP---NP-PA---Department-of-Pediatrics--Endocrinology_R-0000044397",
+     "posted_at": null,
+     "location": "Charleston"
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant - Neonatology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000067251-1",
+     "posted_at": null,
+     "location": "Charleston"
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant - Neonatology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000070610",
+     "posted_at": null,
+     "location": "Charleston"
+    }
+   ]
   },
   {
    "slug": "musc-shawn-jenkins-childrens-charleston",
    "name": "MUSC Shawn Jenkins Children's Hospital",
    "platform": "workday",
    "adapter": "workday",
-   "method": "",
+   "method": "api",
    "board": "workday|musc.wd1.myworkdayjobs.com|musc",
    "board_hospitals": 7,
-   "board_listings": 0,
-   "listings": 0,
-   "candidates": 0,
+   "board_listings": 416,
+   "listings": 149,
+   "candidates": 7,
    "new": 0,
-   "known": 0,
-   "status": "error",
-   "error": "AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; ",
+   "known": 7,
+   "status": "ok",
+   "error": null,
    "http_status": null,
-   "seconds": 125.4,
-   "requests": 8,
-   "details_fetched": 0,
+   "seconds": 79.0,
+   "requests": 75,
+   "details_fetched": 40,
    "details_failed": 0,
    "notes": [
-    "search 'nurse practitioner': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'pediatric nurse practitioner': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'advanced practice provider': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'NICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: page links to Workday musc.wd1 site MUSC",
-    "sniff: page links to Workday musc.wd1 site MUSC",
-    "sniff: followed careers link https://musc.career-pages.com/",
-    "workday failed: AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body { ",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?q=nurse%20practitioner; playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?keywords=nurse+practitioner; playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?keyword=nurse+practitioner"
+    "dropped 1 listings outside ME-SC footprint",
+    "9 low-priority listings deferred (detail budget/time); they are picked up on later runs",
+    "retried from a fresh runner"
    ],
-   "samples": [],
-   "sample_listings": []
+   "samples": [
+    {
+     "title": "Nurse Practitioner - Peds Endocrinology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/MUSCP-Advanced-Practice-Provider--APP---NP-PA---Department-of-Pediatrics--Endocrinology_R-0000044397",
+     "posted_at": "2026-08-13",
+     "relevance": 2,
+     "setting": "peds_specialty_outpatient",
+     "known": true
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant - Neonatology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000067251-1",
+     "posted_at": "2026-08-25",
+     "relevance": 3,
+     "setting": "nicu",
+     "known": true
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant - Neonatology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000070610",
+     "posted_at": "2026-11-04",
+     "relevance": 3,
+     "setting": "nicu",
+     "known": true
+    }
+   ],
+   "sample_listings": [
+    {
+     "title": "Nurse Practitioner - Peds Endocrinology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/MUSCP-Advanced-Practice-Provider--APP---NP-PA---Department-of-Pediatrics--Endocrinology_R-0000044397",
+     "posted_at": null,
+     "location": "Charleston"
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant - Neonatology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000067251-1",
+     "posted_at": null,
+     "location": "Charleston"
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant - Neonatology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000070610",
+     "posted_at": null,
+     "location": "Charleston"
+    }
+   ]
   },
   {
    "slug": "musc-columbia-northeast-columbia",
    "name": "MUSC Health Columbia Medical Center Northeast",
    "platform": "workday",
    "adapter": "workday",
-   "method": "",
+   "method": "api",
    "board": "workday|musc.wd1.myworkdayjobs.com|musc",
    "board_hospitals": 7,
-   "board_listings": 0,
-   "listings": 0,
-   "candidates": 0,
+   "board_listings": 416,
+   "listings": 50,
+   "candidates": 1,
    "new": 0,
-   "known": 0,
-   "status": "error",
-   "error": "AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; ",
+   "known": 1,
+   "status": "ok",
+   "error": null,
    "http_status": null,
-   "seconds": 125.4,
-   "requests": 8,
-   "details_fetched": 0,
+   "seconds": 79.0,
+   "requests": 75,
+   "details_fetched": 40,
    "details_failed": 0,
    "notes": [
-    "search 'nurse practitioner': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'pediatric nurse practitioner': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'advanced practice provider': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'NICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: page links to Workday musc.wd1 site MUSC",
-    "sniff: page links to Workday musc.wd1 site MUSC",
-    "sniff: followed careers link https://musc.career-pages.com/",
-    "workday failed: AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body { ",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?q=nurse%20practitioner; playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?keywords=nurse+practitioner; playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?keyword=nurse+practitioner"
+    "dropped 1 listings outside ME-SC footprint",
+    "9 low-priority listings deferred (detail budget/time); they are picked up on later runs",
+    "retried from a fresh runner"
    ],
-   "samples": [],
-   "sample_listings": []
+   "samples": [
+    {
+     "title": "Advanced Practice Provider | Neonatal Nurse Practitioner (NNP)| MUSC Health Columbia Medical Center Northeast - Columbia, SC",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Columbia/Advanced-Practice-Provider---Neonatal-Nurse-Practitioner--NNP---MUSC-Health-Columbia-Medical-Center-Northeast---Columbia--SC_R-0000070024",
+     "posted_at": "2026-10-21",
+     "relevance": 3,
+     "setting": "nicu",
+     "known": true
+    }
+   ],
+   "sample_listings": [
+    {
+     "title": "Nurse Practitioner - Peds Endocrinology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/MUSCP-Advanced-Practice-Provider--APP---NP-PA---Department-of-Pediatrics--Endocrinology_R-0000044397",
+     "posted_at": null,
+     "location": "Charleston"
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant - Neonatology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000067251-1",
+     "posted_at": null,
+     "location": "Charleston"
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant - Neonatology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000070610",
+     "posted_at": null,
+     "location": "Charleston"
+    }
+   ]
   },
   {
    "slug": "musc-florence-florence",
    "name": "MUSC Health Florence Medical Center",
    "platform": "workday",
    "adapter": "workday",
-   "method": "",
+   "method": "api",
    "board": "workday|musc.wd1.myworkdayjobs.com|musc",
    "board_hospitals": 7,
-   "board_listings": 0,
-   "listings": 0,
+   "board_listings": 416,
+   "listings": 34,
    "candidates": 0,
    "new": 0,
    "known": 0,
-   "status": "error",
-   "error": "AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; ",
+   "status": "ok",
+   "error": null,
    "http_status": null,
-   "seconds": 125.4,
-   "requests": 8,
-   "details_fetched": 0,
+   "seconds": 79.0,
+   "requests": 75,
+   "details_fetched": 40,
    "details_failed": 0,
    "notes": [
-    "search 'nurse practitioner': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'pediatric nurse practitioner': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'advanced practice provider': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'NICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: page links to Workday musc.wd1 site MUSC",
-    "sniff: page links to Workday musc.wd1 site MUSC",
-    "sniff: followed careers link https://musc.career-pages.com/",
-    "workday failed: AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body { ",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?q=nurse%20practitioner; playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?keywords=nurse+practitioner; playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?keyword=nurse+practitioner"
+    "dropped 1 listings outside ME-SC footprint",
+    "9 low-priority listings deferred (detail budget/time); they are picked up on later runs",
+    "retried from a fresh runner"
    ],
    "samples": [],
-   "sample_listings": []
+   "sample_listings": [
+    {
+     "title": "Nurse Practitioner - Peds Endocrinology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/MUSCP-Advanced-Practice-Provider--APP---NP-PA---Department-of-Pediatrics--Endocrinology_R-0000044397",
+     "posted_at": null,
+     "location": "Charleston"
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant - Neonatology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000067251-1",
+     "posted_at": null,
+     "location": "Charleston"
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant - Neonatology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000070610",
+     "posted_at": null,
+     "location": "Charleston"
+    }
+   ]
   },
   {
    "slug": "musc-kershaw-camden",
    "name": "MUSC Health Kershaw Medical Center",
    "platform": "workday",
    "adapter": "workday",
-   "method": "",
+   "method": "api",
    "board": "workday|musc.wd1.myworkdayjobs.com|musc",
    "board_hospitals": 7,
-   "board_listings": 0,
-   "listings": 0,
+   "board_listings": 416,
+   "listings": 7,
    "candidates": 0,
    "new": 0,
    "known": 0,
-   "status": "error",
-   "error": "AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; ",
+   "status": "ok",
+   "error": null,
    "http_status": null,
-   "seconds": 125.4,
-   "requests": 8,
-   "details_fetched": 0,
+   "seconds": 79.0,
+   "requests": 75,
+   "details_fetched": 40,
    "details_failed": 0,
    "notes": [
-    "search 'nurse practitioner': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'pediatric nurse practitioner': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'advanced practice provider': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'NICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: page links to Workday musc.wd1 site MUSC",
-    "sniff: page links to Workday musc.wd1 site MUSC",
-    "sniff: followed careers link https://musc.career-pages.com/",
-    "workday failed: AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body { ",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?q=nurse%20practitioner; playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?keywords=nurse+practitioner; playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?keyword=nurse+practitioner"
+    "dropped 1 listings outside ME-SC footprint",
+    "9 low-priority listings deferred (detail budget/time); they are picked up on later runs",
+    "retried from a fresh runner"
    ],
    "samples": [],
-   "sample_listings": []
+   "sample_listings": [
+    {
+     "title": "Nurse Practitioner - Peds Endocrinology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/MUSCP-Advanced-Practice-Provider--APP---NP-PA---Department-of-Pediatrics--Endocrinology_R-0000044397",
+     "posted_at": null,
+     "location": "Charleston"
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant - Neonatology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000067251-1",
+     "posted_at": null,
+     "location": "Charleston"
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant - Neonatology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000070610",
+     "posted_at": null,
+     "location": "Charleston"
+    }
+   ]
   },
   {
    "slug": "musc-lancaster-lancaster",
    "name": "MUSC Health Lancaster Medical Center",
    "platform": "workday",
    "adapter": "workday",
-   "method": "",
+   "method": "api",
    "board": "workday|musc.wd1.myworkdayjobs.com|musc",
    "board_hospitals": 7,
-   "board_listings": 0,
-   "listings": 0,
+   "board_listings": 416,
+   "listings": 24,
    "candidates": 0,
    "new": 0,
    "known": 0,
-   "status": "error",
-   "error": "AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; ",
+   "status": "ok",
+   "error": null,
    "http_status": null,
-   "seconds": 125.4,
-   "requests": 8,
-   "details_fetched": 0,
+   "seconds": 79.0,
+   "requests": 75,
+   "details_fetched": 40,
    "details_failed": 0,
    "notes": [
-    "search 'nurse practitioner': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'pediatric nurse practitioner': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'advanced practice provider': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'NICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: page links to Workday musc.wd1 site MUSC",
-    "sniff: page links to Workday musc.wd1 site MUSC",
-    "sniff: followed careers link https://musc.career-pages.com/",
-    "workday failed: AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body { ",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?q=nurse%20practitioner; playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?keywords=nurse+practitioner; playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?keyword=nurse+practitioner"
+    "dropped 1 listings outside ME-SC footprint",
+    "9 low-priority listings deferred (detail budget/time); they are picked up on later runs",
+    "retried from a fresh runner"
    ],
    "samples": [],
-   "sample_listings": []
+   "sample_listings": [
+    {
+     "title": "Nurse Practitioner - Peds Endocrinology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/MUSCP-Advanced-Practice-Provider--APP---NP-PA---Department-of-Pediatrics--Endocrinology_R-0000044397",
+     "posted_at": null,
+     "location": "Charleston"
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant - Neonatology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000067251-1",
+     "posted_at": null,
+     "location": "Charleston"
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant - Neonatology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000070610",
+     "posted_at": null,
+     "location": "Charleston"
+    }
+   ]
   },
   {
    "slug": "musc-orangeburg-orangeburg",
    "name": "MUSC Health Orangeburg Medical Center",
    "platform": "workday",
    "adapter": "workday",
-   "method": "",
+   "method": "api",
    "board": "workday|musc.wd1.myworkdayjobs.com|musc",
    "board_hospitals": 7,
-   "board_listings": 0,
-   "listings": 0,
+   "board_listings": 416,
+   "listings": 25,
    "candidates": 0,
    "new": 0,
    "known": 0,
-   "status": "error",
-   "error": "AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; ",
+   "status": "ok",
+   "error": null,
    "http_status": null,
-   "seconds": 125.4,
-   "requests": 8,
-   "details_fetched": 0,
+   "seconds": 79.0,
+   "requests": 75,
+   "details_fetched": 40,
    "details_failed": 0,
    "notes": [
-    "search 'nurse practitioner': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'pediatric nurse practitioner': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'advanced practice provider': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'PICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'NICU': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: page links to Workday musc.wd1 site MUSC",
-    "sniff: page links to Workday musc.wd1 site MUSC",
-    "sniff: followed careers link https://musc.career-pages.com/",
-    "workday failed: AdapterError: search 'APRN': HTTP 429 for https://musc.wd1.myworkdayjobs.com/wday/cxs/musc/MUSC/jobs: <!DOCTYPE html> <html>  <head>     <style>         body { ",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?q=nurse%20practitioner; playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?keywords=nurse+practitioner; playwright 200 https://musc.wd1.myworkdayjobs.com/MUSC?keyword=nurse+practitioner"
+    "dropped 1 listings outside ME-SC footprint",
+    "9 low-priority listings deferred (detail budget/time); they are picked up on later runs",
+    "retried from a fresh runner"
    ],
    "samples": [],
-   "sample_listings": []
+   "sample_listings": [
+    {
+     "title": "Nurse Practitioner - Peds Endocrinology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/MUSCP-Advanced-Practice-Provider--APP---NP-PA---Department-of-Pediatrics--Endocrinology_R-0000044397",
+     "posted_at": null,
+     "location": "Charleston"
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant - Neonatology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000067251-1",
+     "posted_at": null,
+     "location": "Charleston"
+    },
+    {
+     "title": "Nurse Practitioner or Physician Assistant - Neonatology",
+     "url": "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000070610",
+     "posted_at": null,
+     "location": "Charleston"
+    }
+   ]
   },
   {
    "slug": "riverside-regional-newport-news",
@@ -24357,288 +24585,377 @@
    "name": "Saint Francis Hospital and Medical Center",
    "platform": "workday",
    "adapter": "workday",
-   "method": "",
+   "method": "api",
    "board": "workday|trinityhealth.wd1.myworkdayjobs.com|jobs",
    "board_hospitals": 7,
-   "board_listings": 0,
-   "listings": 0,
+   "board_listings": 468,
+   "listings": 301,
    "candidates": 0,
    "new": 0,
    "known": 0,
-   "status": "error",
-   "error": "AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             h",
+   "status": "ok",
+   "error": null,
    "http_status": null,
-   "seconds": 129.9,
-   "requests": 7,
-   "details_fetched": 0,
+   "seconds": 39.8,
+   "requests": 37,
+   "details_fetched": 8,
    "details_failed": 0,
    "notes": [
-    "facet discovery failed: FetchError: HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head",
-    "search 'nurse practitioner': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'pediatric nurse practitioner': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'advanced practice provider': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'NICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/Jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: recognized phenom front end on jobs.trinity-health.org",
-    "sniff: followed careers link https://jobs.trinity-health.org/newengland/",
-    "sniff fallback failed: AdapterError: search 'APRN': HTTP 404 for https://jobs.trinity-health.org/us/en/search-results?keywords=APRN: <!doctype html>  <!--[if lt IE 7]>      <html class=\"lt-ie7\" lang=\"en\"> <![endif]-->  <!--[if IE 7]>    ",
-    "workday failed: AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <styl"
+    "filtered to footprint states via facet Location_Region_State_Province (excluded AL, CA, FL, GA, IA, ID, IL, IN, LA, MI, OH, OR)",
+    "retried from a fresh runner"
    ],
    "samples": [],
-   "sample_listings": []
+   "sample_listings": [
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Gaithersburg-Maryland/Mid-Level-Provider_00691783",
+     "posted_at": null,
+     "location": "Gaithersburg, Maryland"
+    },
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Healthcare-Service---Wilmington-Delaware/Nurse-Practitioner_00695553",
+     "posted_at": "2026-11-21",
+     "location": "Saint Francis Healthcare Service - Wilmington, Delaware"
+    },
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Healthcare-Service---Wilmington-Delaware/Nurse-Practitioner_00704613",
+     "posted_at": "2026-11-05",
+     "location": "Saint Francis Healthcare Service - Wilmington, Delaware"
+    }
+   ]
   },
   {
    "slug": "saint-marys-waterbury",
    "name": "Saint Mary's Hospital",
    "platform": "workday",
    "adapter": "workday",
-   "method": "",
+   "method": "api",
    "board": "workday|trinityhealth.wd1.myworkdayjobs.com|jobs",
    "board_hospitals": 7,
-   "board_listings": 0,
-   "listings": 0,
+   "board_listings": 468,
+   "listings": 12,
    "candidates": 0,
    "new": 0,
    "known": 0,
-   "status": "error",
-   "error": "AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             h",
+   "status": "ok",
+   "error": null,
    "http_status": null,
-   "seconds": 129.9,
-   "requests": 7,
-   "details_fetched": 0,
+   "seconds": 39.8,
+   "requests": 37,
+   "details_fetched": 8,
    "details_failed": 0,
    "notes": [
-    "facet discovery failed: FetchError: HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head",
-    "search 'nurse practitioner': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'pediatric nurse practitioner': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'advanced practice provider': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'NICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/Jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: recognized phenom front end on jobs.trinity-health.org",
-    "sniff: followed careers link https://jobs.trinity-health.org/newengland/",
-    "sniff fallback failed: AdapterError: search 'APRN': HTTP 404 for https://jobs.trinity-health.org/us/en/search-results?keywords=APRN: <!doctype html>  <!--[if lt IE 7]>      <html class=\"lt-ie7\" lang=\"en\"> <![endif]-->  <!--[if IE 7]>    ",
-    "workday failed: AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <styl"
+    "filtered to footprint states via facet Location_Region_State_Province (excluded AL, CA, FL, GA, IA, ID, IL, IN, LA, MI, OH, OR)",
+    "retried from a fresh runner"
    ],
    "samples": [],
-   "sample_listings": []
+   "sample_listings": [
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Gaithersburg-Maryland/Mid-Level-Provider_00691783",
+     "posted_at": null,
+     "location": "Gaithersburg, Maryland"
+    },
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Healthcare-Service---Wilmington-Delaware/Nurse-Practitioner_00695553",
+     "posted_at": "2026-11-21",
+     "location": "Saint Francis Healthcare Service - Wilmington, Delaware"
+    },
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Healthcare-Service---Wilmington-Delaware/Nurse-Practitioner_00704613",
+     "posted_at": "2026-11-05",
+     "location": "Saint Francis Healthcare Service - Wilmington, Delaware"
+    }
+   ]
   },
   {
    "slug": "st-josephs-hospital-syracuse",
    "name": "St. Joseph's Hospital Health Center",
    "platform": "workday",
    "adapter": "workday",
-   "method": "",
+   "method": "api",
    "board": "workday|trinityhealth.wd1.myworkdayjobs.com|jobs",
    "board_hospitals": 7,
-   "board_listings": 0,
+   "board_listings": 468,
    "listings": 0,
    "candidates": 0,
    "new": 0,
    "known": 0,
-   "status": "error",
-   "error": "AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             h",
+   "status": "ok",
+   "error": null,
    "http_status": null,
-   "seconds": 129.9,
-   "requests": 7,
-   "details_fetched": 0,
+   "seconds": 39.8,
+   "requests": 37,
+   "details_fetched": 8,
    "details_failed": 0,
    "notes": [
-    "facet discovery failed: FetchError: HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head",
-    "search 'nurse practitioner': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'pediatric nurse practitioner': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'advanced practice provider': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'NICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/Jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: recognized phenom front end on jobs.trinity-health.org",
-    "sniff: followed careers link https://jobs.trinity-health.org/newengland/",
-    "sniff fallback failed: AdapterError: search 'APRN': HTTP 404 for https://jobs.trinity-health.org/us/en/search-results?keywords=APRN: <!doctype html>  <!--[if lt IE 7]>      <html class=\"lt-ie7\" lang=\"en\"> <![endif]-->  <!--[if IE 7]>    ",
-    "workday failed: AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <styl"
+    "filtered to footprint states via facet Location_Region_State_Province (excluded AL, CA, FL, GA, IA, ID, IL, IN, LA, MI, OH, OR)",
+    "retried from a fresh runner"
    ],
    "samples": [],
-   "sample_listings": []
+   "sample_listings": [
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Gaithersburg-Maryland/Mid-Level-Provider_00691783",
+     "posted_at": null,
+     "location": "Gaithersburg, Maryland"
+    },
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Healthcare-Service---Wilmington-Delaware/Nurse-Practitioner_00695553",
+     "posted_at": "2026-11-21",
+     "location": "Saint Francis Healthcare Service - Wilmington, Delaware"
+    },
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Healthcare-Service---Wilmington-Delaware/Nurse-Practitioner_00704613",
+     "posted_at": "2026-11-05",
+     "location": "Saint Francis Healthcare Service - Wilmington, Delaware"
+    }
+   ]
   },
   {
    "slug": "st-peters-hospital-albany",
    "name": "St. Peter's Hospital",
    "platform": "workday",
    "adapter": "workday",
-   "method": "",
+   "method": "api",
    "board": "workday|trinityhealth.wd1.myworkdayjobs.com|jobs",
    "board_hospitals": 7,
-   "board_listings": 0,
-   "listings": 0,
+   "board_listings": 468,
+   "listings": 92,
    "candidates": 0,
    "new": 0,
    "known": 0,
-   "status": "error",
-   "error": "AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             h",
+   "status": "ok",
+   "error": null,
    "http_status": null,
-   "seconds": 129.9,
-   "requests": 7,
-   "details_fetched": 0,
+   "seconds": 39.8,
+   "requests": 37,
+   "details_fetched": 8,
    "details_failed": 0,
    "notes": [
-    "facet discovery failed: FetchError: HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head",
-    "search 'nurse practitioner': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'pediatric nurse practitioner': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'advanced practice provider': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'NICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/Jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: recognized phenom front end on jobs.trinity-health.org",
-    "sniff: followed careers link https://jobs.trinity-health.org/newengland/",
-    "sniff fallback failed: AdapterError: search 'APRN': HTTP 404 for https://jobs.trinity-health.org/us/en/search-results?keywords=APRN: <!doctype html>  <!--[if lt IE 7]>      <html class=\"lt-ie7\" lang=\"en\"> <![endif]-->  <!--[if IE 7]>    ",
-    "workday failed: AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <styl"
+    "filtered to footprint states via facet Location_Region_State_Province (excluded AL, CA, FL, GA, IA, ID, IL, IN, LA, MI, OH, OR)",
+    "retried from a fresh runner"
    ],
    "samples": [],
-   "sample_listings": []
+   "sample_listings": [
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Gaithersburg-Maryland/Mid-Level-Provider_00691783",
+     "posted_at": null,
+     "location": "Gaithersburg, Maryland"
+    },
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Healthcare-Service---Wilmington-Delaware/Nurse-Practitioner_00695553",
+     "posted_at": "2026-11-21",
+     "location": "Saint Francis Healthcare Service - Wilmington, Delaware"
+    },
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Healthcare-Service---Wilmington-Delaware/Nurse-Practitioner_00704613",
+     "posted_at": "2026-11-05",
+     "location": "Saint Francis Healthcare Service - Wilmington, Delaware"
+    }
+   ]
   },
   {
    "slug": "st-mary-medical-center-langhorne",
    "name": "St. Mary Medical Center",
    "platform": "workday",
    "adapter": "workday",
-   "method": "",
+   "method": "api",
    "board": "workday|trinityhealth.wd1.myworkdayjobs.com|jobs",
    "board_hospitals": 7,
-   "board_listings": 0,
-   "listings": 0,
+   "board_listings": 468,
+   "listings": 11,
    "candidates": 0,
    "new": 0,
    "known": 0,
-   "status": "error",
-   "error": "AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             h",
+   "status": "ok",
+   "error": null,
    "http_status": null,
-   "seconds": 129.9,
-   "requests": 7,
-   "details_fetched": 0,
+   "seconds": 39.8,
+   "requests": 37,
+   "details_fetched": 8,
    "details_failed": 0,
    "notes": [
-    "facet discovery failed: FetchError: HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head",
-    "search 'nurse practitioner': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'pediatric nurse practitioner': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'advanced practice provider': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'NICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/Jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: recognized phenom front end on jobs.trinity-health.org",
-    "sniff: followed careers link https://jobs.trinity-health.org/newengland/",
-    "sniff fallback failed: AdapterError: search 'APRN': HTTP 404 for https://jobs.trinity-health.org/us/en/search-results?keywords=APRN: <!doctype html>  <!--[if lt IE 7]>      <html class=\"lt-ie7\" lang=\"en\"> <![endif]-->  <!--[if IE 7]>    ",
-    "workday failed: AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <styl"
+    "filtered to footprint states via facet Location_Region_State_Province (excluded AL, CA, FL, GA, IA, ID, IL, IN, LA, MI, OH, OR)",
+    "retried from a fresh runner"
    ],
    "samples": [],
-   "sample_listings": []
+   "sample_listings": [
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Gaithersburg-Maryland/Mid-Level-Provider_00691783",
+     "posted_at": null,
+     "location": "Gaithersburg, Maryland"
+    },
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Healthcare-Service---Wilmington-Delaware/Nurse-Practitioner_00695553",
+     "posted_at": "2026-11-21",
+     "location": "Saint Francis Healthcare Service - Wilmington, Delaware"
+    },
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Healthcare-Service---Wilmington-Delaware/Nurse-Practitioner_00704613",
+     "posted_at": "2026-11-05",
+     "location": "Saint Francis Healthcare Service - Wilmington, Delaware"
+    }
+   ]
   },
   {
    "slug": "saint-francis-hospital-wilmington",
    "name": "Saint Francis Hospital",
    "platform": "workday",
    "adapter": "workday",
-   "method": "",
+   "method": "api",
    "board": "workday|trinityhealth.wd1.myworkdayjobs.com|jobs",
    "board_hospitals": 7,
-   "board_listings": 0,
-   "listings": 0,
+   "board_listings": 468,
+   "listings": 29,
    "candidates": 0,
    "new": 0,
    "known": 0,
-   "status": "error",
-   "error": "AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             h",
+   "status": "ok",
+   "error": null,
    "http_status": null,
-   "seconds": 129.9,
-   "requests": 7,
-   "details_fetched": 0,
+   "seconds": 39.8,
+   "requests": 37,
+   "details_fetched": 8,
    "details_failed": 0,
    "notes": [
-    "facet discovery failed: FetchError: HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head",
-    "search 'nurse practitioner': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'pediatric nurse practitioner': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'advanced practice provider': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'NICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/Jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: recognized phenom front end on jobs.trinity-health.org",
-    "sniff: followed careers link https://jobs.trinity-health.org/newengland/",
-    "sniff fallback failed: AdapterError: search 'APRN': HTTP 404 for https://jobs.trinity-health.org/us/en/search-results?keywords=APRN: <!doctype html>  <!--[if lt IE 7]>      <html class=\"lt-ie7\" lang=\"en\"> <![endif]-->  <!--[if IE 7]>    ",
-    "workday failed: AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <styl"
+    "filtered to footprint states via facet Location_Region_State_Province (excluded AL, CA, FL, GA, IA, ID, IL, IN, LA, MI, OH, OR)",
+    "retried from a fresh runner"
    ],
    "samples": [],
-   "sample_listings": []
+   "sample_listings": [
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Gaithersburg-Maryland/Mid-Level-Provider_00691783",
+     "posted_at": null,
+     "location": "Gaithersburg, Maryland"
+    },
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Healthcare-Service---Wilmington-Delaware/Nurse-Practitioner_00695553",
+     "posted_at": "2026-11-21",
+     "location": "Saint Francis Healthcare Service - Wilmington, Delaware"
+    },
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Healthcare-Service---Wilmington-Delaware/Nurse-Practitioner_00704613",
+     "posted_at": "2026-11-05",
+     "location": "Saint Francis Healthcare Service - Wilmington, Delaware"
+    }
+   ]
   },
   {
    "slug": "holy-cross-silver-spring",
    "name": "Holy Cross Hospital",
    "platform": "workday",
    "adapter": "workday",
-   "method": "",
+   "method": "api",
    "board": "workday|trinityhealth.wd1.myworkdayjobs.com|jobs",
    "board_hospitals": 7,
-   "board_listings": 0,
-   "listings": 0,
+   "board_listings": 468,
+   "listings": 23,
    "candidates": 0,
    "new": 0,
    "known": 0,
-   "status": "error",
-   "error": "AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10; search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             h",
+   "status": "ok",
+   "error": null,
    "http_status": null,
-   "seconds": 129.9,
-   "requests": 7,
-   "details_fetched": 0,
+   "seconds": 39.8,
+   "requests": 37,
+   "details_fetched": 8,
    "details_failed": 0,
    "notes": [
-    "facet discovery failed: FetchError: HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head",
-    "search 'nurse practitioner': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'pediatric nurse practitioner': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'advanced practice provider': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'PICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "search 'NICU': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/Jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
-    "sniff: recognized phenom front end on jobs.trinity-health.org",
-    "sniff: followed careers link https://jobs.trinity-health.org/newengland/",
-    "sniff fallback failed: AdapterError: search 'APRN': HTTP 404 for https://jobs.trinity-health.org/us/en/search-results?keywords=APRN: <!doctype html>  <!--[if lt IE 7]>      <html class=\"lt-ie7\" lang=\"en\"> <![endif]-->  <!--[if IE 7]>    ",
-    "workday failed: AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>     <styl"
+    "filtered to footprint states via facet Location_Region_State_Province (excluded AL, CA, FL, GA, IA, ID, IL, IN, LA, MI, OH, OR)",
+    "retried from a fresh runner"
    ],
    "samples": [],
-   "sample_listings": []
+   "sample_listings": [
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Gaithersburg-Maryland/Mid-Level-Provider_00691783",
+     "posted_at": null,
+     "location": "Gaithersburg, Maryland"
+    },
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Healthcare-Service---Wilmington-Delaware/Nurse-Practitioner_00695553",
+     "posted_at": "2026-11-21",
+     "location": "Saint Francis Healthcare Service - Wilmington, Delaware"
+    },
+    {
+     "title": "Nurse Practitioner",
+     "url": "https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Saint-Francis-Healthcare-Service---Wilmington-Delaware/Nurse-Practitioner_00704613",
+     "posted_at": "2026-11-05",
+     "location": "Saint Francis Healthcare Service - Wilmington, Delaware"
+    }
+   ]
   },
   {
    "slug": "capital-health-hopewell-pennington",
    "name": "Capital Health Medical Center - Hopewell",
-   "platform": "workday",
+   "platform": "workday->workday",
    "adapter": "workday",
-   "method": "",
+   "method": "api",
    "board": "workday|www.capitalhealth.org|start-a-career",
    "board_hospitals": 1,
-   "board_listings": 0,
-   "listings": 0,
+   "board_listings": 226,
+   "listings": 226,
    "candidates": 0,
    "new": 0,
    "known": 0,
-   "status": "error",
-   "error": "AdapterError: workday: cannot derive host/tenant from ats_config or careers URLs",
+   "status": "ok",
+   "error": null,
    "http_status": null,
-   "seconds": 37.5,
-   "requests": 0,
-   "details_fetched": 0,
-   "details_failed": 0,
+   "seconds": 45.7,
+   "requests": 44,
+   "details_fetched": 2,
+   "details_failed": 23,
    "notes": [
     "sniff: page links to Workday capitalhealth.wd1 site CapitalHealthCareers",
-    "sniff fallback failed: AdapterError: search 'APRN': HTTP 429 for https://capitalhealth.wd1.myworkdayjobs.com/wday/cxs/capitalhealth/CapitalHealthCareers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-ali",
-    "workday failed: AdapterError: workday: cannot derive host/tenant from ats_config or careers URLs",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://www.capitalhealth.org/start-a-career/benefits?q=nurse+practitioner; playwright 200 https://www.capitalhealth.org/start-a-career/benefits?keywords=nurse+practitioner; playwright 200 https://www.capitalhealth.org/start-a-career/benefits?keyword=nurse+practitioner"
+    "search 'advanced practice provider': HTTP 429 for https://capitalhealth.wd1.myworkdayjobs.com/wday/cxs/capitalhealth/CapitalHealthCareers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
+    "search 'APRN': HTTP 429 for https://capitalhealth.wd1.myworkdayjobs.com/wday/cxs/capitalhealth/CapitalHealthCareers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
+    "search 'PICU': HTTP 429 for https://capitalhealth.wd1.myworkdayjobs.com/wday/cxs/capitalhealth/CapitalHealthCareers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
+    "search 'NICU': HTTP 429 for https://capitalhealth.wd1.myworkdayjobs.com/wday/cxs/capitalhealth/CapitalHealthCareers/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 10",
+    "recovered via sniffed workday board after: AdapterError: workday: cannot derive host/tenant from ats_config or careers URLs",
+    "detail failed https://capitalhealth.wd1.myworkdayjobs.com/CapitalHealthCareers/job/LIFE/Nurse-Practitioner---PACE-Program_JR111008: FetchError: HTTP 429 for https://capitalhealth.wd1.myworkdayjobs.com/wday/cxs/capitalhealth/CapitalHealthCareers/job/LIFE/Nurse-Practitioner---PACE-Program_JR111008: <!DOCT",
+    "detail failed https://capitalhealth.wd1.myworkdayjobs.com/CapitalHealthCareers/job/Mercer-Bucks-Card-Lawrencevill/Nurse-Practitioner---Acute-Cardiology_JR111694: FetchError: HTTP 429 for https://capitalhealth.wd1.myworkdayjobs.com/wday/cxs/capitalhealth/CapitalHealthCareers/job/Mercer-Bucks-Card-Lawrencevill/Nurse-Practitioner---Acu",
+    "detail failed https://capitalhealth.wd1.myworkdayjobs.com/CapitalHealthCareers/job/Medical-Office-Building/Nurse-Practitioner-Acute-CT_JR111918: FetchError: HTTP 429 for https://capitalhealth.wd1.myworkdayjobs.com/wday/cxs/capitalhealth/CapitalHealthCareers/job/Medical-Office-Building/Nurse-Practitioner-Acute-CT_JR1",
+    "detail failed https://capitalhealth.wd1.myworkdayjobs.com/CapitalHealthCareers/job/Pennington-NJ/Nurse-Practitioner---Perioperative-Program_JR111977: FetchError: HTTP 429 for https://capitalhealth.wd1.myworkdayjobs.com/wday/cxs/capitalhealth/CapitalHealthCareers/job/Pennington-NJ/Nurse-Practitioner---Perioperative-Progra",
+    "retried from a fresh runner"
    ],
    "samples": [],
-   "sample_listings": []
+   "sample_listings": [
+    {
+     "title": "Nurse Practitioner - PACE Program",
+     "url": "https://capitalhealth.wd1.myworkdayjobs.com/CapitalHealthCareers/job/LIFE/Nurse-Practitioner---PACE-Program_JR111008",
+     "posted_at": null,
+     "location": "LIFE"
+    },
+    {
+     "title": "Nurse Practitioner - Occupational Health",
+     "url": "https://capitalhealth.wd1.myworkdayjobs.com/CapitalHealthCareers/job/CH-Occ-Health-Ctr/Nurse-Practitioner---Occupational-Health_JR111023",
+     "posted_at": null,
+     "location": "CH Occ Health Ctr"
+    },
+    {
+     "title": "Nurse Practitioner - Acute Cardiology",
+     "url": "https://capitalhealth.wd1.myworkdayjobs.com/CapitalHealthCareers/job/Mercer-Bucks-Card-Lawrencevill/Nurse-Practitioner---Acute-Cardiology_JR111694",
+     "posted_at": "2026-11-06",
+     "location": "Mercer Bucks Card Lawrencevill"
+    }
+   ]
   },
   {
    "slug": "gbmc-towson",
@@ -24906,7 +25223,7 @@
    "status": "error",
    "error": "AdapterError: workday: cannot derive host/tenant from ats_config or careers URLs",
    "http_status": null,
-   "seconds": 34.9,
+   "seconds": 56.4,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -24914,7 +25231,8 @@
     "sniff: page links to Workday virtua.wd1 site Virtua_Health_External_Career_Site",
     "sniff fallback failed: AdapterError: search 'APRN': HTTP 429 for https://virtua.wd1.myworkdayjobs.com/wday/cxs/virtua/Virtua_Health_External_Career_Site/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-ali",
     "workday failed: AdapterError: workday: cannot derive host/tenant from ats_config or careers URLs",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://www.virtua.org/Careers?q=nurse+practitioner; playwright 200 https://www.virtua.org/Careers?keywords=nurse+practitioner; playwright 200 https://www.virtua.org/Careers?keyword=nurse+practitioner"
+    "generic: pages reachable but no NP/APP job links found: playwright 200 https://www.virtua.org/Careers?q=nurse+practitioner; playwright 200 https://www.virtua.org/Careers?keywords=nurse+practitioner; playwright 200 https://www.virtua.org/Careers?keyword=nurse+practitioner",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -24935,7 +25253,7 @@
    "status": "error",
    "error": "AdapterError: workday: cannot derive host/tenant from ats_config or careers URLs",
    "http_status": null,
-   "seconds": 34.9,
+   "seconds": 56.4,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -24943,7 +25261,8 @@
     "sniff: page links to Workday virtua.wd1 site Virtua_Health_External_Career_Site",
     "sniff fallback failed: AdapterError: search 'APRN': HTTP 429 for https://virtua.wd1.myworkdayjobs.com/wday/cxs/virtua/Virtua_Health_External_Career_Site/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-ali",
     "workday failed: AdapterError: workday: cannot derive host/tenant from ats_config or careers URLs",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://www.virtua.org/Careers?q=nurse+practitioner; playwright 200 https://www.virtua.org/Careers?keywords=nurse+practitioner; playwright 200 https://www.virtua.org/Careers?keyword=nurse+practitioner"
+    "generic: pages reachable but no NP/APP job links found: playwright 200 https://www.virtua.org/Careers?q=nurse+practitioner; playwright 200 https://www.virtua.org/Careers?keywords=nurse+practitioner; playwright 200 https://www.virtua.org/Careers?keyword=nurse+practitioner",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -24964,7 +25283,7 @@
    "status": "error",
    "error": "AdapterError: workday: cannot derive host/tenant from ats_config or careers URLs",
    "http_status": null,
-   "seconds": 34.9,
+   "seconds": 56.4,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -24972,149 +25291,14 @@
     "sniff: page links to Workday virtua.wd1 site Virtua_Health_External_Career_Site",
     "sniff fallback failed: AdapterError: search 'APRN': HTTP 429 for https://virtua.wd1.myworkdayjobs.com/wday/cxs/virtua/Virtua_Health_External_Career_Site/jobs: <!DOCTYPE html> <html>  <head>     <style>         body {             text-ali",
     "workday failed: AdapterError: workday: cannot derive host/tenant from ats_config or careers URLs",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://www.virtua.org/Careers?q=nurse+practitioner; playwright 200 https://www.virtua.org/Careers?keywords=nurse+practitioner; playwright 200 https://www.virtua.org/Careers?keyword=nurse+practitioner"
+    "generic: pages reachable but no NP/APP job links found: playwright 200 https://www.virtua.org/Careers?q=nurse+practitioner; playwright 200 https://www.virtua.org/Careers?keywords=nurse+practitioner; playwright 200 https://www.virtua.org/Careers?keyword=nurse+practitioner",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
   }
  ],
- "jobs": [
-  {
-   "id": "caae6adf9a29",
-   "hospital_slug": "maine-medical-center-portland",
-   "title": "Physician Associate/Assistant or Acute Care Nurse Practitioner Cardiovascular Surgery ICU Portland",
-   "url": "https://www.careersatmainehealth.org/jobs/18528834-physician-associate-slash-assistant-or-acute-care-nurse-practitioner-cardiovascular-surgery-icu-portland",
-   "relevance": 1,
-   "setting": "unspecified",
-   "posted_at": null
-  },
-  {
-   "id": "fa792f733207",
-   "hospital_slug": "elliot-hospital-manchester",
-   "title": "Physician Assistant - Emergency Medicine EHS NE",
-   "url": "https://careers.elliot-hs.org/job/manchester/physician-assistant-emergency-medicine-ehs-ne/48540/104051399392",
-   "relevance": 2,
-   "setting": "peds_ed",
-   "posted_at": "2026-12-01"
-  },
-  {
-   "id": "a6ec7e23f766",
-   "hospital_slug": "upstate-golisano-childrens-syracuse",
-   "title": "Per Diem Pediatric Advanced Practice Provider Hospitalist",
-   "url": "https://careers.upstate.edu/jobs/per-diem-pediatric-advanced-practice-provider-hospitalist-syracuse-new-york-united-states",
-   "relevance": 3,
-   "setting": "peds_inpatient",
-   "posted_at": null
-  },
-  {
-   "id": "c959ae895eef",
-   "hospital_slug": "upstate-golisano-childrens-syracuse",
-   "title": "Pediatric Advanced Practice Provider Hospitalist",
-   "url": "https://careers.upstate.edu/jobs/pediatric-advanced-practice-provider-hospitalist-syracuse-new-york-united-states-8122ef0f-7094-4b18-8503-1ec838051ddd",
-   "relevance": 3,
-   "setting": "peds_inpatient",
-   "posted_at": null
-  },
-  {
-   "id": "3fdc1c7dd426",
-   "hospital_slug": "hassenfeld-childrens-nyu-manhattan",
-   "title": "Nurse Practitioner Manager - Outpatient Peds Hem Onc/BMT - Manhattan - 8hr Days",
-   "url": "https://jobs.nyulangone.org/job/24273672/nurse-practitioner-manager-outpatient-peds-hem-onc-bmt-manhattan-8hr-days-new-york-ny/",
-   "relevance": 3,
-   "setting": "mixed",
-   "posted_at": "2026-12-01"
-  },
-  {
-   "id": "59b3398d592a",
-   "hospital_slug": "unc-rex-raleigh",
-   "title": "Advanced Practice Provider (NP/PA) - Vascular Physicians And APPs",
-   "url": "https://jobs.unchealthcare.org/jobs/18538661-advanced-practice-provider-np-slash-pa-vascular-physicians-and-apps",
-   "relevance": 1,
-   "setting": "unspecified",
-   "posted_at": "2026-12-02"
-  },
-  {
-   "id": "d865267d5d51",
-   "hospital_slug": "maria-fareri-childrens-valhalla",
-   "title": "Psychiatric Nurse Practitioner (B1 Child/Adol Inpatient Psychiatry)",
-   "url": "https://wmchealthjobs.org/?jobs=psychiatric-nurse-practitioner-48923",
-   "relevance": 3,
-   "setting": "peds_specialty_inpatient",
-   "posted_at": null
-  },
-  {
-   "id": "3e473af962d8",
-   "hospital_slug": "emerson-hospital-concord",
-   "title": "Nurse Practitioner WD",
-   "url": "https://pm.healthcaresource.com/cs/emerson/?job=18086#/job/18086",
-   "relevance": 2,
-   "setting": "peds_inpatient",
-   "posted_at": "2026-12-02"
-  },
-  {
-   "id": "f4d9465ca4bf",
-   "hospital_slug": "caromont-belmont",
-   "title": "Nurse Practitioner",
-   "url": "https://pm.healthcaresource.com/cs/caromont/?job=33715#/job/33715",
-   "relevance": 1,
-   "setting": "unspecified",
-   "posted_at": "2026-12-02"
-  },
-  {
-   "id": "a5810bcd7a15",
-   "hospital_slug": "riverview-medical-center-red-bank",
-   "title": "NP / PA Supervisor - Cardiac Rehabilitation",
-   "url": "https://jobs.hackensackmeridianhealth.org/job/borough-of-red-bank/np-pa-supervisor-cardiac-rehabilitation/19511/104089965952",
-   "relevance": 1,
-   "setting": "unspecified",
-   "posted_at": "2026-12-02"
-  },
-  {
-   "id": "f19c4bcb1893",
-   "hospital_slug": "novant-forsyth-winston-salem",
-   "title": "Neonatal Nurse Practitioner/PA",
-   "url": "https://jobs.novanthealth.org/jobs/252293",
-   "relevance": 2,
-   "setting": "nicu",
-   "posted_at": "2026-12-02"
-  },
-  {
-   "id": "3efe2a8020fd",
-   "hospital_slug": "golisano-childrens-rochester",
-   "title": "Child & Adolescent Float Position - Psychiatric Nurse Practitioner",
-   "url": "https://rochester.wd5.myworkdayjobs.com/UR_Nursing/job/Strong-Memorial-Hospital/Child---Adolescent-Float-Position---Psychiatric-Nurse-Practitioner_R276716",
-   "relevance": 3,
-   "setting": "mixed",
-   "posted_at": "2026-12-02"
-  },
-  {
-   "id": "9f932f5a56a8",
-   "hospital_slug": "shriners-childrens-boston",
-   "title": "Advanced Practice Provider - Nurse Practitioner or Physician Assistant",
-   "url": "https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Portland-OR/Advanced-Practice-Provider---Nurse-Practitioner-or-Physician-Assistant_JR102467",
-   "relevance": 2,
-   "setting": "unspecified",
-   "posted_at": null
-  },
-  {
-   "id": "acbe16af925e",
-   "hospital_slug": "shriners-childrens-boston",
-   "title": "Advanced Practice Provider - Nurse Practitioner or Physician Assistant",
-   "url": "https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Redmond-OR/Advanced-Practice-Provider---Nurse-Practitioner-or-Physician-Assistant_JR102605",
-   "relevance": 2,
-   "setting": "unspecified",
-   "posted_at": null
-  },
-  {
-   "id": "31fb03d0790d",
-   "hospital_slug": "sturdy-memorial-attleboro",
-   "title": "Nurse Practitioner/Physician Asst - Critical Care/Emergency Department",
-   "url": "https://sturdymemorial.wd5.myworkdayjobs.com/en-US/Sturdy/job/Attleboro-MA/Nurse-Practitioner-Physician-Asst---Critical-Care-Emergency-Department_R9248?q=nurse+practitioner",
-   "relevance": 2,
-   "setting": "mixed",
-   "posted_at": "2026-12-01"
-  }
- ],
+ "jobs": [],
  "seen_again": [
   "https://albanymed.wd5.myworkdayjobs.com/Albany_Med/job/1019-New-Loudon-Road-Cohoes-NY-12047/Advanced-Practice-Provider---Internal-Medicine-General-Pediatrics_72219-1",
   "https://albanymed.wd5.myworkdayjobs.com/Albany_Med/job/22-New-Scotland-Avenue-Albany-NY-12208/Nurse-Practitioner---Peds-GI_71902",
@@ -25269,6 +25453,7 @@
   "https://careers.ecuhealth.org/us/en/job/985928/Nurse-Practitioner-Workers-Comp",
   "https://careers.elliot-hs.org/job/manchester/nurse-practitioner-neonatology-emg-ne/48540/97530882160",
   "https://careers.elliot-hs.org/job/manchester/nurse-practitioner-neonatology-emg/48540/103476059328",
+  "https://careers.elliot-hs.org/job/manchester/physician-assistant-emergency-medicine-ehs-ne/48540/104051399392",
   "https://careers.elliot-hs.org/job/manchester/physician-assistant-emergency-medicine-emg/48540/103702730512",
   "https://careers.maimo.org/jobs/11371",
   "https://careers.medstarhealth.org/jobs/159707",
@@ -25344,6 +25529,8 @@
   "https://careers.upmc.com/job/24144648/pa-or-crnp-hillman-cancer-center-shadyside-pittsburgh-pa/",
   "https://careers.upmc.com/job/24251286/neonatal-nurse-practitioner-or-neonatal-physician-assistant-magee-womens-hospital-pittsburgh-pa/",
   "https://careers.upmc.com/job/24267279/pa-or-crnp-hillman-cancer-center-shadyside-pittsburgh-pa/",
+  "https://careers.upstate.edu/jobs/pediatric-advanced-practice-provider-hospitalist-syracuse-new-york-united-states-8122ef0f-7094-4b18-8503-1ec838051ddd",
+  "https://careers.upstate.edu/jobs/per-diem-pediatric-advanced-practice-provider-hospitalist-syracuse-new-york-united-states",
   "https://careers.uvahealth.org/us/en/job/R0075030/Psychiatric-Mental-Health-Nurse-Practitioner-Autonomous-Licensed-PMH-NP-UVA-Augusta-Pediatrics-VIRTUAL-POSITION",
   "https://careers.uvahealth.org/us/en/job/R0081176/UVA-Pediatrics-Culpeper-Pediatric-Nurse-Practitioner-or-Physician-Assistant-Full-Time",
   "https://careers.uvahealth.org/us/en/job/R0081865/Advanced-Practice-Provider-APP-PA-NP-Cellular-Therapy-Stem-Cell-Transplant",
@@ -25382,6 +25569,16 @@
   "https://childrensnational.wd108.myworkdayjobs.com/CN_Careers/job/Fredericksburg/Advanced-Practice-Provider--Oncology_R-002605",
   "https://childrensnational.wd108.myworkdayjobs.com/CN_Careers/job/Shepherd-Park--Rare-Disease-Institute/Advanced-Practice-Provider--Genetics_R-002482",
   "https://childrensnational.wd108.myworkdayjobs.com/CN_Careers/job/Tech-Hill/Nurse-Practitioner--PRN--CNPA_26000060-2",
+  "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/Emergency-Medicine-Nurse-Practitioner_JR78542",
+  "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/NP-PA---Advanced-Heart-Failure-Team_JR94979",
+  "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/NP-PA---Inpatient-Neurology_JR93945",
+  "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/NP-PA---Lead-Advanced-Practice-Clinician---Oncology_JR81140",
+  "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/NP-PA---Oncology-Express-Unit_JR93333",
+  "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/NP-PA---Outpatient-Neurology--Epilepsy_JR83333",
+  "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/NP-PA---Outpatient-Neurology--Movement-Disorders_JR83543",
+  "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/NP-PA---Standard-Hospitalist_JR94316",
+  "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/NP-PA--Diagnostic-Radiology-Full-Time--ChristianaCare-Newark--DE_JR94103",
+  "https://christianacare.wd5.myworkdayjobs.com/CCHS/job/Newark-DE/NP-PA--Outpatient-Hematology-Oncology_JR93706",
   "https://css-emh-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%2810%2C92711%2C1%29.JobPostingDisplay?pagesize=1&navigation=JobPosting%5BJobPostingSet%5D%2810%2C92711%2C1%29.JobPostingDisplayNav&csk.JobBoard=EXTERNAL&csk.HROrganization=10",
   "https://css-emh-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%2810%2C93908%2C1%29.JobPostingDisplay?pagesize=1&navigation=JobPosting%5BJobPostingSet%5D%2810%2C93908%2C1%29.JobPostingDisplayNav&csk.JobBoard=EXTERNAL&csk.HROrganization=10",
   "https://css-emh-prd.inforcloudsuite.com/hcm/Jobs/form/JobPosting%5BJobPostingSet%5D%2810%2C96828%2C1%29.JobPostingDisplay?pagesize=1&navigation=JobPosting%5BJobPostingSet%5D%2810%2C96828%2C1%29.JobPostingDisplayNav&csk.JobBoard=EXTERNAL&csk.HROrganization=10",
@@ -25490,6 +25687,7 @@
   "https://jobs.hackensackmeridianhealth.org/job/borough-of-neptune-city/pa-first-assist-np-rnfa-neurosurgery-inpatient-multi-campus-night/19511/101131192992",
   "https://jobs.hackensackmeridianhealth.org/job/borough-of-neptune-city/pa-first-assist-np-rnfa-neurosurgery-inpatient-multi-campus/19511/99447072784",
   "https://jobs.hackensackmeridianhealth.org/job/borough-of-red-bank/np-manager-crisis-behavioral-health/19511/87076691584",
+  "https://jobs.hackensackmeridianhealth.org/job/borough-of-red-bank/np-pa-supervisor-cardiac-rehabilitation/19511/104089965952",
   "https://jobs.hackensackmeridianhealth.org/job/borough-of-red-bank/np-transition-part-time/19511/99973364672",
   "https://jobs.hackensackmeridianhealth.org/job/borough-of-red-bank/pa-np-vascular-access-interventional-radiology-per-diem/19511/99995000608",
   "https://jobs.hackensackmeridianhealth.org/job/hackensack/np-pediatric-bmt-hem-onc/19511/102303749616",
@@ -25534,11 +25732,13 @@
   "https://jobs.novanthealth.org/jobs/250995",
   "https://jobs.novanthealth.org/jobs/251233",
   "https://jobs.novanthealth.org/jobs/251306",
+  "https://jobs.novanthealth.org/jobs/252293",
   "https://jobs.nyulangone.org/job/23506697/per-diem-pa-or-peds-acute-care-np-picu-manhattan-11-5-hr-rotational-shifts-new-york-ny/",
   "https://jobs.nyulangone.org/job/23715879/per-diem-neonatal-np-or-pa-nicu-manhattan-11-5-hr-rotational-shifts-new-york-ny/",
   "https://jobs.nyulangone.org/job/23972806/advanced-practice-pediatric-nurse-practitioner-endocrinology-garden-city-garden-city-ny/",
   "https://jobs.nyulangone.org/job/23972813/neonatal-nurse-practitioner-or-physician-assistant-nicu-manhattan-11-5hr-rotations-new-york-ny/",
   "https://jobs.nyulangone.org/job/24229484/advanced-practice-provider-peds-nurse-practitioner-school-health-10-months-long-island-city-hs-erasmus-hs-brooklyn-ny/",
+  "https://jobs.nyulangone.org/job/24273672/nurse-practitioner-manager-outpatient-peds-hem-onc-bmt-manhattan-8hr-days-new-york-ny/",
   "https://jobs.tenethealth.com/en/sites/CX_1/job/2603028406",
   "https://jobs.unchealthcare.org/jobs/18475553-burn-advanced-practice-provider-np-slash-pa-unc-faculty-physicians",
   "https://jobs.unchealthcare.org/jobs/18475554-burn-icu-advanced-practice-provider-pa-slash-np-unc-faculty-physicians",
@@ -25552,6 +25752,7 @@
   "https://jobs.unchealthcare.org/jobs/18516644-advanced-practice-provider-pa-slash-np-uncfp-orthopaedics-app",
   "https://jobs.unchealthcare.org/jobs/18516652-emergency-medicine-advanced-practice-provider-np-slash-pa-unc-faculty-physicians",
   "https://jobs.unchealthcare.org/jobs/18516656-dermatology-advanced-practice-provider-pa-slash-np-dermatology-admin",
+  "https://jobs.unchealthcare.org/jobs/18538661-advanced-practice-provider-np-slash-pa-vascular-physicians-and-apps",
   "https://jobs.wakemed.org/jobs/30191",
   "https://jobs.wakemed.org/jobs/30324",
   "https://jobs.wakemed.org/jobs/31703",
@@ -25578,6 +25779,15 @@
   "https://montefiore.wd12.myworkdayjobs.com/MMC/job/600-East-233rd-Street/Nurse-Practitioner---Wakefield_JR232337-2",
   "https://montefiore.wd12.myworkdayjobs.com/WP/job/41-East-Post-Road/NICU-NP-Full-Time-Night-Shifts_JR232408",
   "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Advanced-Practice-Provider---PICU--Nights-_101464-1",
+  "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/MUSCP---Advanced-Practice-Provider--NP-PA----Pediatrics--Neonatology_R-0000071095-1",
+  "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/MUSCP-Advanced-Practice-Provider--APP---NP-PA---Department-of-Pediatrics--Endocrinology_R-0000044397",
+  "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Burn-Surgery_R-0000071225",
+  "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000067251-1",
+  "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000070610",
+  "https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000070612-1",
+  "https://musc.wd1.myworkdayjobs.com/MUSC/job/Columbia/Advanced-Practice-Provider---Neonatal-Nurse-Practitioner--NNP---MUSC-Health-Columbia-Medical-Center-Northeast---Columbia--SC_R-0000070024",
+  "https://musc.wd1.myworkdayjobs.com/MUSC/job/MUSC-Health-Bluffton-Medical-Pavilion/PRN-NP-PA---MUSC-Children-s-Health-Pediatric-Urgent-Care--Bluffton--SC_R-0000070423",
+  "https://musc.wd1.myworkdayjobs.com/MUSC/job/North-Charleston/Nurse-Practitioner-or-Physician-Assistant---Pediatrics-Primary-Care-at-Northwoods_R-0000070958",
   "https://pm.healthcaresource.com/cs/KIDSPEACE/?job=13698#/job/13698",
   "https://pm.healthcaresource.com/cs/KIDSPEACE/?job=14102#/job/14102",
   "https://pm.healthcaresource.com/cs/auburnhospital/?job=1518#/job/1518",
@@ -25585,6 +25795,8 @@
   "https://pm.healthcaresource.com/cs/caromont/?job=31484#/job/31484",
   "https://pm.healthcaresource.com/cs/caromont/?job=33115#/job/33115",
   "https://pm.healthcaresource.com/cs/caromont/?job=33391#/job/33391",
+  "https://pm.healthcaresource.com/cs/caromont/?job=33715#/job/33715",
+  "https://pm.healthcaresource.com/cs/emerson/?job=18086#/job/18086",
   "https://pm.healthcaresource.com/cs/granvillemedical/?job=3960#/job/3960",
   "https://pm.healthcaresource.com/cs/granvillemedical/?job=3962#/job/3962",
   "https://pm.healthcaresource.com/cs/granvillemedical/?job=4015#/job/4015",
@@ -25593,6 +25805,7 @@
   "https://providers-dartmouth-hitchcock.icims.com/jobs/42294/neurosurgery-advanced-practice-provider---inpatient/job",
   "https://recruiting.ultipro.com/WYC1000WHMC/JobBoard/5e6bf310-55e9-45dd-8252-85e4c670f433/OpportunityDetail?opportunityId=5da81502-9d4f-485b-ac0d-c0071285eebf",
   "https://recruiting.ultipro.com/WYC1000WHMC/JobBoard/5e6bf310-55e9-45dd-8252-85e4c670f433/OpportunityDetail?opportunityId=706231b1-110c-42f1-92c8-46967c72ae0f",
+  "https://rochester.wd5.myworkdayjobs.com/UR_Nursing/job/Strong-Memorial-Hospital/Child---Adolescent-Float-Position---Psychiatric-Nurse-Practitioner_R276716",
   "https://rochester.wd5.myworkdayjobs.com/UR_Nursing/job/Strong-Memorial-Hospital/Development-and-Behavioral-Pediatrics---Pediatric-Nurse-Practitioner-Family-Nurse-Practitioner--Psychiatric-Mental-Health-Nurse-Practitioner-Physician-Assistant_R275967",
   "https://rochester.wd5.myworkdayjobs.com/UR_Nursing/job/Strong-Memorial-Hospital/NICU-Newborn-Nursery----Nurse-Practitioner--NNP--PNP----Physician-Assistant--PA-_R269899",
   "https://rochester.wd5.myworkdayjobs.com/UR_Nursing/job/Strong-Memorial-Hospital/Pediatric-Cardiac-Surgery---Family-Pediatric-Nurse-Practitioner-Physician-Assistant_R275052",
@@ -25606,8 +25819,11 @@
   "https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Boston-MA/Nurse-Practitioner_JR102642",
   "https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Boston-MA/Pediatric-Nurse-Practitioner_JR102709",
   "https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Philadelphia-PA/Nurse-Practitioner---Pre-Admission-Testing_JR100535",
+  "https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Portland-OR/Advanced-Practice-Provider---Nurse-Practitioner-or-Physician-Assistant_JR102467",
+  "https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Redmond-OR/Advanced-Practice-Provider---Nurse-Practitioner-or-Physician-Assistant_JR102605",
   "https://sluhn.wd1.myworkdayjobs.com/SLUHNAP/job/Center-Valley-PA---5425-Lanark-Road/Nurse-Practitioner-or-Physician-Assistant---Pediatric-Gastroenterology--Center-Valley-_R140849",
   "https://sluhn.wd1.myworkdayjobs.com/SLUHNAP/job/Easton-PA---2200-St-Lukes-Blvd/Nurse-Practitioner-or-Physician-Assistant---Pediatrics-Primary-Care--Anderson-_R143196-1",
+  "https://sturdymemorial.wd5.myworkdayjobs.com/en-US/Sturdy/job/Attleboro-MA/Nurse-Practitioner-Physician-Asst---Critical-Care-Emergency-Department_R9248?q=nurse+practitioner",
   "https://talent.firsthealth.org/jobs/19405",
   "https://talent.firsthealth.org/jobs/19647",
   "https://uvmhealthcareers.org/jobs/nurse-practitioner-physician-assistant/",
@@ -25619,6 +25835,7 @@
   "https://wd5.myworkdaysite.com/recruiting/prismahealth/PrismaHealthCorporate/job/Greenville-SC/Nurse-Practitioner---Pediatrics-Acute-Care_R1148559",
   "https://wd5.myworkdaysite.com/recruiting/prismahealth/PrismaHealthCorporate/job/Greenville-SC/Nurse-Practitioner---Physician-Assistant---Psychiatry-Child---Adlolescent_R1143631",
   "https://wd5.myworkdaysite.com/recruiting/prismahealth/PrismaHealthCorporate/job/Greenville-SC/Nurse-Practitioner---Physician-Assistant---Psychiatry-Child---Adolescent---Part-time_R1143632",
+  "https://wmchealthjobs.org/?jobs=psychiatric-nurse-practitioner-48923",
   "https://www.careersatmainehealth.org/jobs/15162752-physician-associate-slash-acute-care-nurse-practitioner-critical-care-per-diem",
   "https://www.careersatmainehealth.org/jobs/16290621-fellowship-physician-associate-slash-acute-care-nurse-practitioner-surgical-critical-care",
   "https://www.careersatmainehealth.org/jobs/17000400-nurse-practitioner-or-physician-associate-neurology",
@@ -25649,6 +25866,7 @@
   "https://www.careersatmainehealth.org/jobs/18516454-app-associate-medical-director-point-of-care-ultrasound",
   "https://www.careersatmainehealth.org/jobs/18518366-physician-associatet-or-acute-care-nurse-practitioner-cardiology-inpatient",
   "https://www.careersatmainehealth.org/jobs/18518560-physician-associate-slash-acute-care-nurse-practitioner-york-hospital-general-surgery",
+  "https://www.careersatmainehealth.org/jobs/18528834-physician-associate-slash-assistant-or-acute-care-nurse-practitioner-cardiovascular-surgery-icu-portland",
   "https://www.careersatmainehealth.org/jobs/18529048-physician-associate-or-acute-care-nurse-practitioner-breast-surgery",
   "https://www.chkdcareers.org/jobs/2085621-internal-traveler-nnp-slash-npa",
   "https://www.chkdcareers.org/jobs/2215763-pediatric-general-surgery-np-or-pa",
@@ -25681,15 +25899,231 @@
  "closed": [],
  "totals": {
   "hospitals": 509,
-  "checked": 430,
-  "unreachable": 79,
-  "listings": 31359,
-  "candidates": 576,
+  "checked": 448,
+  "unreachable": 61,
+  "listings": 33242,
+  "candidates": 600,
   "new_candidates": 15,
-  "seconds": 10508.3
+  "seconds": 12195.6
  },
  "browser": "chrome-headed",
  "ledger": "data/hospitals.json",
  "wall_seconds": 1790.6,
- "compacted": true
+ "compacted": true,
+ "job_index": [
+  {
+   "id": "caae6adf9a29",
+   "hospital_slug": "maine-medical-center-portland",
+   "title": "Physician Associate/Assistant or Acute Care Nurse Practitioner Cardiovascular Surgery ICU Portland",
+   "url": "https://www.careersatmainehealth.org/jobs/18528834-physician-associate-slash-assistant-or-acute-care-nurse-practitioner-cardiovascular-surgery-icu-portland",
+   "relevance": 1,
+   "setting": "unspecified",
+   "posted_at": null
+  },
+  {
+   "id": "fa792f733207",
+   "hospital_slug": "elliot-hospital-manchester",
+   "title": "Physician Assistant - Emergency Medicine EHS NE",
+   "url": "https://careers.elliot-hs.org/job/manchester/physician-assistant-emergency-medicine-ehs-ne/48540/104051399392",
+   "relevance": 2,
+   "setting": "peds_ed",
+   "posted_at": "2026-12-01"
+  },
+  {
+   "id": "a6ec7e23f766",
+   "hospital_slug": "upstate-golisano-childrens-syracuse",
+   "title": "Per Diem Pediatric Advanced Practice Provider Hospitalist",
+   "url": "https://careers.upstate.edu/jobs/per-diem-pediatric-advanced-practice-provider-hospitalist-syracuse-new-york-united-states",
+   "relevance": 3,
+   "setting": "peds_inpatient",
+   "posted_at": null
+  },
+  {
+   "id": "c959ae895eef",
+   "hospital_slug": "upstate-golisano-childrens-syracuse",
+   "title": "Pediatric Advanced Practice Provider Hospitalist",
+   "url": "https://careers.upstate.edu/jobs/pediatric-advanced-practice-provider-hospitalist-syracuse-new-york-united-states-8122ef0f-7094-4b18-8503-1ec838051ddd",
+   "relevance": 3,
+   "setting": "peds_inpatient",
+   "posted_at": null
+  },
+  {
+   "id": "3fdc1c7dd426",
+   "hospital_slug": "hassenfeld-childrens-nyu-manhattan",
+   "title": "Nurse Practitioner Manager - Outpatient Peds Hem Onc/BMT - Manhattan - 8hr Days",
+   "url": "https://jobs.nyulangone.org/job/24273672/nurse-practitioner-manager-outpatient-peds-hem-onc-bmt-manhattan-8hr-days-new-york-ny/",
+   "relevance": 3,
+   "setting": "mixed",
+   "posted_at": "2026-12-01"
+  },
+  {
+   "id": "59b3398d592a",
+   "hospital_slug": "unc-rex-raleigh",
+   "title": "Advanced Practice Provider (NP/PA) - Vascular Physicians And APPs",
+   "url": "https://jobs.unchealthcare.org/jobs/18538661-advanced-practice-provider-np-slash-pa-vascular-physicians-and-apps",
+   "relevance": 1,
+   "setting": "unspecified",
+   "posted_at": "2026-12-02"
+  },
+  {
+   "id": "d865267d5d51",
+   "hospital_slug": "maria-fareri-childrens-valhalla",
+   "title": "Psychiatric Nurse Practitioner (B1 Child/Adol Inpatient Psychiatry)",
+   "url": "https://wmchealthjobs.org/?jobs=psychiatric-nurse-practitioner-48923",
+   "relevance": 3,
+   "setting": "peds_specialty_inpatient",
+   "posted_at": null
+  },
+  {
+   "id": "3e473af962d8",
+   "hospital_slug": "emerson-hospital-concord",
+   "title": "Nurse Practitioner WD",
+   "url": "https://pm.healthcaresource.com/cs/emerson/?job=18086#/job/18086",
+   "relevance": 2,
+   "setting": "peds_inpatient",
+   "posted_at": "2026-12-02"
+  },
+  {
+   "id": "f4d9465ca4bf",
+   "hospital_slug": "caromont-belmont",
+   "title": "Nurse Practitioner",
+   "url": "https://pm.healthcaresource.com/cs/caromont/?job=33715#/job/33715",
+   "relevance": 1,
+   "setting": "unspecified",
+   "posted_at": "2026-12-02"
+  },
+  {
+   "id": "a5810bcd7a15",
+   "hospital_slug": "riverview-medical-center-red-bank",
+   "title": "NP / PA Supervisor - Cardiac Rehabilitation",
+   "url": "https://jobs.hackensackmeridianhealth.org/job/borough-of-red-bank/np-pa-supervisor-cardiac-rehabilitation/19511/104089965952",
+   "relevance": 1,
+   "setting": "unspecified",
+   "posted_at": "2026-12-02"
+  },
+  {
+   "id": "f19c4bcb1893",
+   "hospital_slug": "novant-forsyth-winston-salem",
+   "title": "Neonatal Nurse Practitioner/PA",
+   "url": "https://jobs.novanthealth.org/jobs/252293",
+   "relevance": 2,
+   "setting": "nicu",
+   "posted_at": "2026-12-02"
+  },
+  {
+   "id": "3efe2a8020fd",
+   "hospital_slug": "golisano-childrens-rochester",
+   "title": "Child & Adolescent Float Position - Psychiatric Nurse Practitioner",
+   "url": "https://rochester.wd5.myworkdayjobs.com/UR_Nursing/job/Strong-Memorial-Hospital/Child---Adolescent-Float-Position---Psychiatric-Nurse-Practitioner_R276716",
+   "relevance": 3,
+   "setting": "mixed",
+   "posted_at": "2026-12-02"
+  },
+  {
+   "id": "9f932f5a56a8",
+   "hospital_slug": "shriners-childrens-boston",
+   "title": "Advanced Practice Provider - Nurse Practitioner or Physician Assistant",
+   "url": "https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Portland-OR/Advanced-Practice-Provider---Nurse-Practitioner-or-Physician-Assistant_JR102467",
+   "relevance": 2,
+   "setting": "unspecified",
+   "posted_at": null
+  },
+  {
+   "id": "acbe16af925e",
+   "hospital_slug": "shriners-childrens-boston",
+   "title": "Advanced Practice Provider - Nurse Practitioner or Physician Assistant",
+   "url": "https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Redmond-OR/Advanced-Practice-Provider---Nurse-Practitioner-or-Physician-Assistant_JR102605",
+   "relevance": 2,
+   "setting": "unspecified",
+   "posted_at": null
+  },
+  {
+   "id": "31fb03d0790d",
+   "hospital_slug": "sturdy-memorial-attleboro",
+   "title": "Nurse Practitioner/Physician Asst - Critical Care/Emergency Department",
+   "url": "https://sturdymemorial.wd5.myworkdayjobs.com/en-US/Sturdy/job/Attleboro-MA/Nurse-Practitioner-Physician-Asst---Critical-Care-Emergency-Department_R9248?q=nurse+practitioner",
+   "relevance": 2,
+   "setting": "mixed",
+   "posted_at": "2026-12-01"
+  }
+ ],
+ "retry": {
+  "started_at": "2026-12-03T01:00:34Z",
+  "finished_at": "2026-12-03T01:08:32Z",
+  "retried": [
+   "catholic-medical-center-manchester",
+   "portsmouth-regional-portsmouth",
+   "reston-hospital-center-reston",
+   "stonesprings-hospital-dulles",
+   "chippenham-richmond",
+   "henrico-doctors-richmond",
+   "johnston-willis-richmond",
+   "lewisgale-medical-center-salem",
+   "spotsylvania-regional-fredericksburg",
+   "mission-childrens-asheville",
+   "summerville-medical-center-summerville",
+   "trident-medical-center-north-charleston",
+   "grand-strand-medical-center-myrtle-beach",
+   "colleton-medical-center-walterboro",
+   "niagara-falls-memorial-medical-center-niagara-falls",
+   "geisinger-janet-weis-childrens-danville",
+   "hsc-pediatric-center-washington",
+   "bradley-hospital-east-providence",
+   "hasbro-childrens-providence",
+   "mcleod-childrens-florence",
+   "mcleod-regional-florence",
+   "sbh-health-system-bronx",
+   "brooklyn-hospital-center-brooklyn",
+   "medina-memorial-hospital-medina",
+   "spartanburg-medical-center-spartanburg",
+   "washington-regional-plymouth",
+   "bryn-mawr-hospital-bryn-mawr",
+   "lankenau-medical-center-wynnewood",
+   "paoli-hospital-paoli",
+   "riddle-hospital-media",
+   "south-shore-hospital-weymouth",
+   "christiana-hospital-newark-de",
+   "christianacare-union-elkton",
+   "musc-university-medical-center-charleston",
+   "musc-shawn-jenkins-childrens-charleston",
+   "musc-columbia-northeast-columbia",
+   "musc-florence-florence",
+   "musc-kershaw-camden",
+   "musc-lancaster-lancaster",
+   "musc-orangeburg-orangeburg",
+   "saint-francis-hartford",
+   "saint-marys-waterbury",
+   "st-josephs-hospital-syracuse",
+   "st-peters-hospital-albany",
+   "st-mary-medical-center-langhorne",
+   "saint-francis-hospital-wilmington",
+   "holy-cross-silver-spring",
+   "capital-health-hopewell-pennington",
+   "virtua-mount-holly-hospital-mount-holly",
+   "virtua-our-lady-of-lourdes-camden",
+   "virtua-voorhees-hospital-voorhees"
+  ],
+  "fixed": [
+   "geisinger-janet-weis-childrens-danville",
+   "christiana-hospital-newark-de",
+   "christianacare-union-elkton",
+   "musc-university-medical-center-charleston",
+   "musc-shawn-jenkins-childrens-charleston",
+   "musc-columbia-northeast-columbia",
+   "musc-florence-florence",
+   "musc-kershaw-camden",
+   "musc-lancaster-lancaster",
+   "musc-orangeburg-orangeburg",
+   "saint-francis-hartford",
+   "saint-marys-waterbury",
+   "st-josephs-hospital-syracuse",
+   "st-peters-hospital-albany",
+   "st-mary-medical-center-langhorne",
+   "saint-francis-hospital-wilmington",
+   "holy-cross-silver-spring",
+   "capital-health-hopewell-pennington"
+  ],
+  "jobs_added": 0,
+  "wall_seconds": 478.7
+ }
 }
