@@ -1,0 +1,441 @@
+## adventist-shady-grove-rockville  [generic->workday / workday / api]  status=ok
+   note: sniff: HTTP 403 for https://www.adventisthealthcare.com/careers/: forbidden (bot block?)
+   note: sniff: page links to Workday adventisthealthcare.wd1 site AdventistHealthCareCareers
+   (no candidate jobs)
+   first board listings: Cardiology, Nurse Practitioner VPT (Rockville, MD) || Nurse Practitioner (NP), Evening Shift, Neurosurgery (Rockville, MD) || Nurse Practitioner, Per Diem Day Shift, Cardiac (Silver Spring, MD)
+
+## adventist-white-oak-silver-spring  [generic->workday / workday / api]  status=ok
+   note: sniff: HTTP 403 for https://www.adventisthealthcare.com/careers/: forbidden (bot block?)
+   note: sniff: page links to Workday adventisthealthcare.wd1 site AdventistHealthCareCareers
+   (no candidate jobs)
+   first board listings: Cardiology, Nurse Practitioner VPT (Rockville, MD) || Nurse Practitioner (NP), Evening Shift, Neurosurgery (Rockville, MD) || Nurse Practitioner, Per Diem Day Shift, Cardiac (Silver Spring, MD)
+
+## bryn-mawr-hospital-bryn-mawr  [taleo / taleo / ]  status=error
+   ERROR: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: career section page: HTTP 404 for https://careers.mainlinehealth.org/careersection/ext/jobsearch.ftl?lang=en: <!DOCTYPE html><html lang="en"><head> 	<meta http-equiv="refresh" content="0; URL=/404" /> 	</head><body></body></html>
+   note: search 'nurse practitioner': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'pediatric nurse practitioner': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'advanced practice provider': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'PICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: sniff: page links to Taleo mainline.taleo.net section 2
+   note: taleo failed: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Executio
+   note: generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp
+   (no candidate jobs)
+
+## capital-health-hopewell-pennington  [workday->workday / workday / api]  status=ok
+   note: sniff: page links to Workday capitalhealth.wd1 site CapitalHealthCareers
+   note: recovered via sniffed workday board after: AdapterError: workday: cannot derive host/tenant from ats_config or careers URLs
+   (no candidate jobs)
+   first board listings: Nurse Practitioner - PACE Program (LIFE) || Nurse Practitioner - Occupational Health (CH Occ Health Ctr) || Nurse Practitioner Acute CT (Medical Office Building)
+
+## catholic-medical-center-manchester  [careersite / careersite / ]  status=error
+   ERROR: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: jobs.json 'nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'pediatric nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'advanced practice provider': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'APRN': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'PICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)
+   note: sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang="en" data-astro-cid-4wdtffzm><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta nam
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/pages/catholic-medical-center?bid=5260: bot challenge (Cloudflare)
+   note: generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j
+   (no candidate jobs)
+
+## cedar-hill-regional-washington  [generic->jibe / jibe / api]  status=ok
+   note: sniff: recognized jibe front end on jobs.uhsinc.com
+   note: dropped 1713 listings outside ME-SC footprint
+   (no candidate jobs)
+   first board listings: NURSE PRACTITIONER (MADERA, California) || Nurse Practitioner (JACKSONVILLE, North Carolina) || NURSE PRACTITIONER (SHIPPENSBURG, Pennsylvania)
+
+## chippenham-richmond  [careersite / careersite / ]  status=error
+   ERROR: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: jobs.json 'nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'pediatric nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'advanced practice provider': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'APRN': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'PICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)
+   note: sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang="en" data-astro-cid-4wdtffzm><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta nam
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/pages/catholic-medical-center?bid=5260: bot challenge (Cloudflare)
+   note: generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j
+   (no candidate jobs)
+
+## colleton-medical-center-walterboro  [careersite / careersite / ]  status=error
+   ERROR: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: jobs.json 'nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'pediatric nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'advanced practice provider': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'APRN': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'PICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)
+   note: sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang="en" data-astro-cid-4wdtffzm><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta nam
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/pages/catholic-medical-center?bid=5260: bot challenge (Cloudflare)
+   note: generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j
+   (no candidate jobs)
+
+## grand-strand-medical-center-myrtle-beach  [careersite / careersite / ]  status=error
+   ERROR: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: jobs.json 'nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'pediatric nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'advanced practice provider': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'APRN': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'PICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)
+   note: sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang="en" data-astro-cid-4wdtffzm><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta nam
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/pages/catholic-medical-center?bid=5260: bot challenge (Cloudflare)
+   note: generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j
+   (no candidate jobs)
+
+## gw-university-hospital-washington  [generic->jibe / jibe / api]  status=ok
+   note: sniff: recognized jibe front end on jobs.uhsinc.com
+   note: dropped 1713 listings outside ME-SC footprint
+   (no candidate jobs)
+   first board listings: NURSE PRACTITIONER (MADERA, California) || Nurse Practitioner (JACKSONVILLE, North Carolina) || NURSE PRACTITIONER (SHIPPENSBURG, Pennsylvania)
+
+## henrico-doctors-richmond  [careersite / careersite / ]  status=error
+   ERROR: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: jobs.json 'nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'pediatric nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'advanced practice provider': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'APRN': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'PICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)
+   note: sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang="en" data-astro-cid-4wdtffzm><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta nam
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/pages/catholic-medical-center?bid=5260: bot challenge (Cloudflare)
+   note: generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j
+   (no candidate jobs)
+
+## holy-cross-silver-spring  [workday / workday / api]  status=ok
+   note: filtered to footprint states via facet Location_Region_State_Province (excluded AL, CA, FL, GA, IA, ID, IL, IN, LA, MI, OH, OR)
+   (no candidate jobs)
+   first board listings: Nurse Practitioner (Gaithersburg, Maryland) || Nurse Practitioner (Saint Francis Healthcare Service - Wilmington, Delaware) || Nurse Practitioner (Saint Francis Healthcare Service - Wilmington, Delaware)
+
+## hsc-pediatric-center-washington  [generic / generic / ]  status=error
+   ERROR: AdapterError: generic: no page reachable: None https://www.hschealth.org/careers; playwright TimeoutError: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://www.hschealth.org/careers?q=nurse+practitioner https://www.hschealth.org/careers?q=nurse+practitioner; playwright TimeoutError: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://www.hschealth.org/careers?keywords=nurse+pract https://www.hschealth.org/careers?keywords=nurse+practitioner; playwright Error: Pag
+   note: sniff: HTTP None for https://www.hschealth.org/careers: ConnectTimeout: HTTPSConnectionPool(host='www.hschealth.org', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hschealth.org', port=443) at 0x7f294c74b890>,
+   (no candidate jobs)
+
+## johnston-willis-richmond  [careersite / careersite / ]  status=error
+   ERROR: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: jobs.json 'nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'pediatric nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'advanced practice provider': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'APRN': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'PICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)
+   note: sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang="en" data-astro-cid-4wdtffzm><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta nam
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/pages/catholic-medical-center?bid=5260: bot challenge (Cloudflare)
+   note: generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j
+   (no candidate jobs)
+
+## lankenau-medical-center-wynnewood  [taleo / taleo / ]  status=error
+   ERROR: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: career section page: HTTP 404 for https://careers.mainlinehealth.org/careersection/ext/jobsearch.ftl?lang=en: <!DOCTYPE html><html lang="en"><head> 	<meta http-equiv="refresh" content="0; URL=/404" /> 	</head><body></body></html>
+   note: search 'nurse practitioner': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'pediatric nurse practitioner': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'advanced practice provider': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'PICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: sniff: page links to Taleo mainline.taleo.net section 2
+   note: taleo failed: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Executio
+   note: generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp
+   (no candidate jobs)
+
+## lewisgale-medical-center-salem  [careersite / careersite / ]  status=error
+   ERROR: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: jobs.json 'nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'pediatric nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'advanced practice provider': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'APRN': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'PICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)
+   note: sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang="en" data-astro-cid-4wdtffzm><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta nam
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/pages/catholic-medical-center?bid=5260: bot challenge (Cloudflare)
+   note: generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j
+   (no candidate jobs)
+
+## mcleod-childrens-florence  [generic / generic / ]  status=error
+   ERROR: AdapterError: generic: no page reachable: 403 https://jobs.mcleodhealth.org/; playwright 403 https://jobs.mcleodhealth.org/; playwright 403 https://jobs.mcleodhealth.org/?q=nurse+practitioner; playwright 403 https://jobs.mcleodhealth.org/?keywords=nurse+practitioner
+   note: sniff: HTTP 403 for https://jobs.mcleodhealth.org/: bot challenge (Cloudflare)
+   (no candidate jobs)
+
+## mcleod-regional-florence  [generic / generic / ]  status=error
+   ERROR: AdapterError: generic: no page reachable: 403 https://jobs.mcleodhealth.org/; playwright 403 https://jobs.mcleodhealth.org/; playwright 403 https://jobs.mcleodhealth.org/?q=nurse+practitioner; playwright 403 https://jobs.mcleodhealth.org/?keywords=nurse+practitioner
+   note: sniff: HTTP 403 for https://jobs.mcleodhealth.org/: bot challenge (Cloudflare)
+   (no candidate jobs)
+
+## mission-childrens-asheville  [careersite / careersite / ]  status=error
+   ERROR: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: jobs.json 'nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'pediatric nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'advanced practice provider': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'APRN': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'PICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)
+   note: sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang="en" data-astro-cid-4wdtffzm><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta nam
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/pages/catholic-medical-center?bid=5260: bot challenge (Cloudflare)
+   note: generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j
+   (no candidate jobs)
+
+## musc-columbia-northeast-columbia  [workday / workday / api]  status=ok
+   note: dropped 1 listings outside ME-SC footprint
+   note: 10 low-priority listings deferred (detail budget/time); they are picked up on later runs
+   * [3/nicu] Advanced Practice Provider | Neonatal Nurse Practitioner (NNP)| MUSC Health Columbia Medical Center Northeast - Columbia, SC | posted 2026-10-21 | https://musc.wd1.myworkdayjobs.com/MUSC/job/Columbia/Advanced-Practice-Provider---Neonatal-Nurse-Practitioner--NNP---MUSC-Health-Columbia-Medical-Center-Northeast---Columbia--SC_R-0000070024  (known)
+   first board listings: Nurse Practitioner - Peds Endocrinology (Charleston) || Nurse Practitioner or Physician Assistant - Neonatology (Charleston) || Nurse Practitioner or Physician Assistant - Neonatology (Charleston)
+
+## musc-florence-florence  [workday / workday / api]  status=ok
+   note: dropped 1 listings outside ME-SC footprint
+   note: 10 low-priority listings deferred (detail budget/time); they are picked up on later runs
+   (no candidate jobs)
+   first board listings: Nurse Practitioner - Peds Endocrinology (Charleston) || Nurse Practitioner or Physician Assistant - Neonatology (Charleston) || Nurse Practitioner or Physician Assistant - Neonatology (Charleston)
+
+## musc-kershaw-camden  [workday / workday / api]  status=ok
+   note: dropped 1 listings outside ME-SC footprint
+   note: 10 low-priority listings deferred (detail budget/time); they are picked up on later runs
+   (no candidate jobs)
+   first board listings: Nurse Practitioner - Peds Endocrinology (Charleston) || Nurse Practitioner or Physician Assistant - Neonatology (Charleston) || Nurse Practitioner or Physician Assistant - Neonatology (Charleston)
+
+## musc-lancaster-lancaster  [workday / workday / api]  status=ok
+   note: dropped 1 listings outside ME-SC footprint
+   note: 10 low-priority listings deferred (detail budget/time); they are picked up on later runs
+   (no candidate jobs)
+   first board listings: Nurse Practitioner - Peds Endocrinology (Charleston) || Nurse Practitioner or Physician Assistant - Neonatology (Charleston) || Nurse Practitioner or Physician Assistant - Neonatology (Charleston)
+
+## musc-orangeburg-orangeburg  [workday / workday / api]  status=ok
+   note: dropped 1 listings outside ME-SC footprint
+   note: 10 low-priority listings deferred (detail budget/time); they are picked up on later runs
+   (no candidate jobs)
+   first board listings: Nurse Practitioner - Peds Endocrinology (Charleston) || Nurse Practitioner or Physician Assistant - Neonatology (Charleston) || Nurse Practitioner or Physician Assistant - Neonatology (Charleston)
+
+## musc-shawn-jenkins-childrens-charleston  [workday / workday / api]  status=ok
+   note: dropped 1 listings outside ME-SC footprint
+   note: 10 low-priority listings deferred (detail budget/time); they are picked up on later runs
+   * [2/peds_specialty_outpatient] Nurse Practitioner - Peds Endocrinology | posted 2026-08-13 | https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/MUSCP-Advanced-Practice-Provider--APP---NP-PA---Department-of-Pediatrics--Endocrinology_R-0000044397  (known)
+   * [3/nicu] Nurse Practitioner or Physician Assistant - Neonatology | posted 2026-08-25 | https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000067251-1  (known)
+   * [3/nicu] Nurse Practitioner or Physician Assistant - Neonatology | posted 2026-11-04 | https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Neonatology_R-0000070610  (known)
+   first board listings: Nurse Practitioner - Peds Endocrinology (Charleston) || Nurse Practitioner or Physician Assistant - Neonatology (Charleston) || Nurse Practitioner or Physician Assistant - Neonatology (Charleston)
+
+## musc-university-medical-center-charleston  [workday / workday / api]  status=ok
+   note: dropped 1 listings outside ME-SC footprint
+   note: 10 low-priority listings deferred (detail budget/time); they are picked up on later runs
+   * [2/mixed] Nurse Practitioner or Physician Assistant - Burn Surgery | posted 2026-11-16 | https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/Nurse-Practitioner-or-Physician-Assistant---Burn-Surgery_R-0000071225  (known)
+   first board listings: Nurse Practitioner - Peds Endocrinology (Charleston) || Nurse Practitioner or Physician Assistant - Neonatology (Charleston) || Nurse Practitioner or Physician Assistant - Neonatology (Charleston)
+
+## niagara-falls-memorial-medical-center-niagara-falls  [generic / generic / ]  status=error
+   ERROR: AdapterError: generic: no page reachable: None https://careers.nfmmc.org/; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.nfmmc.org/?s=nurse+practitioner
+Call log:
+  - navigating to "ht https://careers.nfmmc.org/?s=nurse+practitioner; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.nfmmc.org/?q=nurse+practitioner
+Call log:
+  - navigating to "ht https://careers.nfmmc.org/?q=nurse+practitioner; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http
+   note: sniff: HTTP None for https://careers.nfmmc.org/?s=nurse+practitioner: ConnectionError: HTTPSConnectionPool(host='careers.nfmmc.org', port=443): Max retries exceeded with url: /?s=nurse+practitioner (Caused by NameResolutionError("HTTPSConnection(host='careers.nfmmc.org', port=443): Fail
+   (no candidate jobs)
+
+## paoli-hospital-paoli  [taleo / taleo / ]  status=error
+   ERROR: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: career section page: HTTP 404 for https://careers.mainlinehealth.org/careersection/ext/jobsearch.ftl?lang=en: <!DOCTYPE html><html lang="en"><head> 	<meta http-equiv="refresh" content="0; URL=/404" /> 	</head><body></body></html>
+   note: search 'nurse practitioner': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'pediatric nurse practitioner': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'advanced practice provider': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'PICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: sniff: page links to Taleo mainline.taleo.net section 2
+   note: taleo failed: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Executio
+   note: generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp
+   (no candidate jobs)
+
+## portsmouth-regional-portsmouth  [careersite / careersite / ]  status=error
+   ERROR: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: jobs.json 'nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'pediatric nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'advanced practice provider': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'APRN': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'PICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)
+   note: sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang="en" data-astro-cid-4wdtffzm><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta nam
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/pages/catholic-medical-center?bid=5260: bot challenge (Cloudflare)
+   note: generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j
+   (no candidate jobs)
+
+## reston-hospital-center-reston  [careersite / careersite / ]  status=error
+   ERROR: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: jobs.json 'nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'pediatric nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'advanced practice provider': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'APRN': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'PICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)
+   note: sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang="en" data-astro-cid-4wdtffzm><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta nam
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/pages/catholic-medical-center?bid=5260: bot challenge (Cloudflare)
+   note: generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j
+   (no candidate jobs)
+
+## riddle-hospital-media  [taleo / taleo / ]  status=error
+   ERROR: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: career section page: HTTP 404 for https://careers.mainlinehealth.org/careersection/ext/jobsearch.ftl?lang=en: <!DOCTYPE html><html lang="en"><head> 	<meta http-equiv="refresh" content="0; URL=/404" /> 	</head><body></body></html>
+   note: search 'nurse practitioner': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'pediatric nurse practitioner': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'advanced practice provider': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'PICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation
+   note: sniff: page links to Taleo mainline.taleo.net section 2
+   note: taleo failed: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Executio
+   note: generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp
+   (no candidate jobs)
+
+## saint-francis-hartford  [workday / workday / api]  status=ok
+   note: filtered to footprint states via facet Location_Region_State_Province (excluded AL, CA, FL, GA, IA, ID, IL, IN, LA, MI, OH, OR)
+   (no candidate jobs)
+   first board listings: Nurse Practitioner (Gaithersburg, Maryland) || Nurse Practitioner (Saint Francis Healthcare Service - Wilmington, Delaware) || Nurse Practitioner (Saint Francis Healthcare Service - Wilmington, Delaware)
+
+## saint-francis-hospital-wilmington  [workday / workday / api]  status=ok
+   note: filtered to footprint states via facet Location_Region_State_Province (excluded AL, CA, FL, GA, IA, ID, IL, IN, LA, MI, OH, OR)
+   (no candidate jobs)
+   first board listings: Nurse Practitioner (Gaithersburg, Maryland) || Nurse Practitioner (Saint Francis Healthcare Service - Wilmington, Delaware) || Nurse Practitioner (Saint Francis Healthcare Service - Wilmington, Delaware)
+
+## saint-marys-waterbury  [workday / workday / api]  status=ok
+   note: filtered to footprint states via facet Location_Region_State_Province (excluded AL, CA, FL, GA, IA, ID, IL, IN, LA, MI, OH, OR)
+   (no candidate jobs)
+   first board listings: Nurse Practitioner (Gaithersburg, Maryland) || Nurse Practitioner (Saint Francis Healthcare Service - Wilmington, Delaware) || Nurse Practitioner (Saint Francis Healthcare Service - Wilmington, Delaware)
+
+## spartanburg-medical-center-spartanburg  [generic / generic / ]  status=error
+   ERROR: AdapterError: generic: no page reachable: 403 https://www.spartanburgregional.com/careers?q=nurse+practitioner; playwright 403 https://www.spartanburgregional.com/careers?q=nurse+practitioner; playwright 403 https://www.spartanburgregional.com/careers?keywords=nurse+practitioner; playwright 403 https://www.spartanburgregional.com/careers?keyword=nurse+practitioner
+   note: sniff: HTTP 403 for https://www.spartanburgregional.com/careers: bot challenge (Cloudflare)
+   (no candidate jobs)
+
+## spotsylvania-regional-fredericksburg  [careersite / careersite / ]  status=error
+   ERROR: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: jobs.json 'nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'pediatric nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'advanced practice provider': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'APRN': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'PICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)
+   note: sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang="en" data-astro-cid-4wdtffzm><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta nam
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/pages/catholic-medical-center?bid=5260: bot challenge (Cloudflare)
+   note: generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j
+   (no candidate jobs)
+
+## st-josephs-hospital-syracuse  [workday / workday / api]  status=ok
+   note: filtered to footprint states via facet Location_Region_State_Province (excluded AL, CA, FL, GA, IA, ID, IL, IN, LA, MI, OH, OR)
+   (no candidate jobs)
+   first board listings: Nurse Practitioner (Gaithersburg, Maryland) || Nurse Practitioner (Saint Francis Healthcare Service - Wilmington, Delaware) || Nurse Practitioner (Saint Francis Healthcare Service - Wilmington, Delaware)
+
+## st-mary-medical-center-langhorne  [workday / workday / api]  status=ok
+   note: filtered to footprint states via facet Location_Region_State_Province (excluded AL, CA, FL, GA, IA, ID, IL, IN, LA, MI, OH, OR)
+   (no candidate jobs)
+   first board listings: Nurse Practitioner (Gaithersburg, Maryland) || Nurse Practitioner (Saint Francis Healthcare Service - Wilmington, Delaware) || Nurse Practitioner (Saint Francis Healthcare Service - Wilmington, Delaware)
+
+## st-peters-hospital-albany  [workday / workday / api]  status=ok
+   note: filtered to footprint states via facet Location_Region_State_Province (excluded AL, CA, FL, GA, IA, ID, IL, IN, LA, MI, OH, OR)
+   (no candidate jobs)
+   first board listings: Nurse Practitioner (Gaithersburg, Maryland) || Nurse Practitioner (Saint Francis Healthcare Service - Wilmington, Delaware) || Nurse Practitioner (Saint Francis Healthcare Service - Wilmington, Delaware)
+
+## stonesprings-hospital-dulles  [careersite / careersite / ]  status=error
+   ERROR: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: jobs.json 'nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'pediatric nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'advanced practice provider': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'APRN': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'PICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)
+   note: sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang="en" data-astro-cid-4wdtffzm><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta nam
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/pages/catholic-medical-center?bid=5260: bot challenge (Cloudflare)
+   note: generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j
+   (no candidate jobs)
+
+## summerville-medical-center-summerville  [careersite / careersite / ]  status=error
+   ERROR: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: jobs.json 'nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'pediatric nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'advanced practice provider': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'APRN': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'PICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)
+   note: sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang="en" data-astro-cid-4wdtffzm><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta nam
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/pages/catholic-medical-center?bid=5260: bot challenge (Cloudflare)
+   note: generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j
+   (no candidate jobs)
+
+## tidalhealth-nanticoke-seaford  [generic / generic / playwright]  status=ok
+   note: sniff: HTTP 403 for https://www.tidalhealth.org/careers: bot challenge (Cloudflare)
+   note: detail failed https://www.tidalhealth.org/careers/physician-provider-careers: FetchError: HTTP 403 for https://www.tidalhealth.org/careers/physician-provider-careers: playwright
+   (no candidate jobs)
+   first board listings: Physician & APP Create your ideal practice in a physician-led, professionally managed, multi-specialty group where providers enjoy a sense of family and connection with their colleagues. ()
+
+## tidalhealth-peninsula-regional-salisbury  [generic / generic / playwright]  status=ok
+   note: sniff: HTTP 403 for https://www.tidalhealth.org/careers: bot challenge (Cloudflare)
+   note: detail failed https://www.tidalhealth.org/careers/physician-provider-careers: FetchError: HTTP 403 for https://www.tidalhealth.org/careers/physician-provider-careers: playwright
+   (no candidate jobs)
+   first board listings: Physician & APP Create your ideal practice in a physician-led, professionally managed, multi-specialty group where providers enjoy a sense of family and connection with their colleagues. ()
+
+## trident-medical-center-north-charleston  [careersite / careersite / ]  status=error
+   ERROR: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: jobs.json 'nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'pediatric nurse practitioner': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'advanced practice provider': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'APRN': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'PICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!--<![endif]--><head>\n<title>At'
+   note: html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)
+   note: sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang="en" data-astro-cid-4wdtffzm><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta nam
+   note: sniff: HTTP 403 for https://careers.hcahealthcare.com/pages/catholic-medical-center?bid=5260: bot challenge (Cloudflare)
+   note: generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j
+   (no candidate jobs)
+
+## washington-regional-plymouth  [generic / generic / ]  status=error
+   ERROR: AdapterError: generic: no page reachable: None https://www.washingtonregional.org/careers/; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.washingtonregional.org/careers/?q=nurse+practitioner
+Call log:
+  -  https://www.washingtonregional.org/careers/?q=nurse+practitioner; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.washingtonregional.org/careers/?keywords=nurse+practitioner
+Call lo https://www.washingtonregional.org/careers/?keywords=nurse+practitioner; playw
+   note: sniff: HTTP None for https://www.washingtonregional.org/careers/: ConnectionError: HTTPSConnectionPool(host='www.washingtonregional.org', port=443): Max retries exceeded with url: /careers/ (Caused by NameResolutionError("HTTPSConnection(host='www.washingtonregional.org', port=443):
+   (no candidate jobs)

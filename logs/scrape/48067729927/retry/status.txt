@@ -1,0 +1,52 @@
+run 2026-12-08 wall=486.2s ledger=data/hospitals.json browser=chrome-headed
+
+hospital                                             platform               method           board  list  cand  new   secs  status / error
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+adventist-shady-grove-rockville                      generic->workday       api                162   114     0    0   62.2  ok
+adventist-white-oak-silver-spring                    generic->workday       api                162    48     0    0   62.2  ok
+capital-health-hopewell-pennington                   workday->workday       api                360   360     0    0   63.1  ok
+cedar-hill-regional-washington                       generic->jibe          api               1846     0     0    0   65.4  ok
+gw-university-hospital-washington                    generic->jibe          api               1846   133     0    0   65.4  ok
+holy-cross-silver-spring                             workday                api                462    22     0    0   37.4  ok
+musc-columbia-northeast-columbia                     workday                api                413    55     1    0   76.0  ok
+musc-florence-florence                               workday                api                413    35     0    0   76.0  ok
+musc-kershaw-camden                                  workday                api                413     6     0    0   76.0  ok
+musc-lancaster-lancaster                             workday                api                413    22     0    0   76.0  ok
+musc-orangeburg-orangeburg                           workday                api                413    27     0    0   76.0  ok
+musc-shawn-jenkins-childrens-charleston              workday                api                413   151     7    0   76.0  ok
+musc-university-medical-center-charleston            workday                api                413   116     1    0   76.0  ok
+saint-francis-hartford                               workday                api                462   290     0    0   37.4  ok
+saint-francis-hospital-wilmington                    workday                api                462    28     0    0   37.4  ok
+saint-marys-waterbury                                workday                api                462    12     0    0   37.4  ok
+st-josephs-hospital-syracuse                         workday                api                462     0     0    0   37.4  ok
+st-mary-medical-center-langhorne                     workday                api                462    11     0    0   37.4  ok
+st-peters-hospital-albany                            workday                api                462    99     0    0   37.4  ok
+tidalhealth-nanticoke-seaford                        generic                playwright           1     1     0    0   93.6  ok
+tidalhealth-peninsula-regional-salisbury             generic                playwright           1     0     0    0   93.6  ok
+bryn-mawr-hospital-bryn-mawr                         taleo                                       0     0     0    0  185.2  error: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title
+catholic-medical-center-manchester                   careersite                                  0     0     0    0  243.3  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+chippenham-richmond                                  careersite                                  0     0     0    0  243.3  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+colleton-medical-center-walterboro                   careersite                                  0     0     0    0  243.3  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+grand-strand-medical-center-myrtle-beach             careersite                                  0     0     0    0  243.3  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+henrico-doctors-richmond                             careersite                                  0     0     0    0  243.3  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+hsc-pediatric-center-washington                      generic                                     0     0     0    0  423.8  error: AdapterError: generic: no page reachable: None https://www.hschealth.org/careers; playwright TimeoutError: Page.goto: Timeout 45000ms exceeded.
+Call l
+johnston-willis-richmond                             careersite                                  0     0     0    0  243.3  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+lankenau-medical-center-wynnewood                    taleo                                       0     0     0    0  185.2  error: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title
+lewisgale-medical-center-salem                       careersite                                  0     0     0    0  243.3  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+mcleod-childrens-florence                            generic                                     0     0     0    0  105.9  error: AdapterError: generic: no page reachable: 403 https://jobs.mcleodhealth.org/; playwright 403 https://jobs.mcleodhealth.org/; playwright 403 https://jo
+mcleod-regional-florence                             generic                                     0     0     0    0  105.9  error: AdapterError: generic: no page reachable: 403 https://jobs.mcleodhealth.org/; playwright 403 https://jobs.mcleodhealth.org/; playwright 403 https://jo
+mission-childrens-asheville                          careersite                                  0     0     0    0  243.3  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+niagara-falls-memorial-medical-center-niagara-falls  generic                                     0     0     0    0   56.3  error: AdapterError: generic: no page reachable: None https://careers.nfmmc.org/; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.
+paoli-hospital-paoli                                 taleo                                       0     0     0    0  185.2  error: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title
+portsmouth-regional-portsmouth                       careersite                                  0     0     0    0  243.3  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+reston-hospital-center-reston                        careersite                                  0     0     0    0  243.3  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+riddle-hospital-media                                taleo                                       0     0     0    0  185.2  error: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title
+spartanburg-medical-center-spartanburg               generic                                     0     0     0    0   80.4  error: AdapterError: generic: no page reachable: 403 https://www.spartanburgregional.com/careers?q=nurse+practitioner; playwright 403 https://www.spartanburg
+spotsylvania-regional-fredericksburg                 careersite                                  0     0     0    0  243.3  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+stonesprings-hospital-dulles                         careersite                                  0     0     0    0  243.3  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+summerville-medical-center-summerville               careersite                                  0     0     0    0  243.3  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+trident-medical-center-north-charleston              careersite                                  0     0     0    0  243.3  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+washington-regional-plymouth                         generic                                     0     0     0    0   51.9  error: AdapterError: generic: no page reachable: None https://www.washingtonregional.org/careers/; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+hospitals=45 ok=21 not_ok=24 board_listings=3244 candidates=9 new_candidates=0
