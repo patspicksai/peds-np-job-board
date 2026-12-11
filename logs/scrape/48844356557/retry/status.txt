@@ -1,0 +1,48 @@
+run 2026-12-11 wall=567.7s ledger=data/hospitals.json browser=chrome-headed
+
+hospital                                             platform               method           board  list  cand  new   secs  status / error
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+aiken-regional-aiken                                 generic->jibe          api               1888   131     0    0   86.6  ok
+brigham-and-womens-boston                            workday                api                614   250     1    0   82.1  ok
+cedar-hill-regional-washington                       generic->jibe          api               1888     0     0    0   71.7  ok
+chesapeake-regional-chesapeake                       ultipro                api                244   244     0    0   21.6  ok
+cooley-dickinson-northampton                         workday                api                614    31     0    0   82.1  ok
+erie-county-medical-center-buffalo                   ultipro                api                174   174     0    0   12.2  ok
+gw-university-hospital-washington                    generic->jibe          api               1888   131     1    0   71.7  ok
+mass-general-for-children-boston                     workday                api                614   246     2    0   82.1  ok
+newton-wellesley-hospital-newton                     workday                api                614    31     0    0   82.1  ok
+salem-hospital-salem                                 workday                api                614    33     0    0   82.1  ok
+st-johns-episcopal-far-rockaway                      ultipro                api                 53    53     0    0    6.2  ok
+tidalhealth-nanticoke-seaford                        generic                playwright           1     1     0    0  102.7  ok
+tidalhealth-peninsula-regional-salisbury             generic                playwright           1     0     0    0  102.7  ok
+virtua-mount-holly-hospital-mount-holly              workday->workday       api                362   190     0    0   61.0  ok
+virtua-our-lady-of-lourdes-camden                    workday->workday       api                362    80     0    0   61.0  ok
+virtua-voorhees-hospital-voorhees                    workday->workday       api                362    92     0    0   61.0  ok
+wentworth-douglass-dover                             workday                api                614    23     0    0   82.1  ok
+catholic-medical-center-manchester                   careersite                                  0     0     0    0  299.0  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+chippenham-richmond                                  careersite                                  0     0     0    0  299.0  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+colleton-medical-center-walterboro                   careersite                                  0     0     0    0  299.0  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+grand-strand-medical-center-myrtle-beach             careersite                                  0     0     0    0  299.0  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+henrico-doctors-richmond                             careersite                                  0     0     0    0  299.0  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+hsc-pediatric-center-washington                      generic                                     0     0     0    0  421.8  error: AdapterError: generic: no page reachable: None https://www.hschealth.org/careers; playwright TimeoutError: Page.goto: Timeout 45000ms exceeded.
+Call l
+johnston-willis-richmond                             careersite                                  0     0     0    0  299.0  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+lewisgale-medical-center-salem                       careersite                                  0     0     0    0  299.0  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+mcleod-childrens-florence                            generic                                     0     0     0    0  145.6  error: AdapterError: generic: no page reachable: 403 https://jobs.mcleodhealth.org/; playwright 403 https://jobs.mcleodhealth.org/; playwright 403 https://jo
+mcleod-regional-florence                             generic                                     0     0     0    0  145.6  error: AdapterError: generic: no page reachable: 403 https://jobs.mcleodhealth.org/; playwright 403 https://jobs.mcleodhealth.org/; playwright 403 https://jo
+medina-memorial-hospital-medina                      generic                playwright           0     0     0    0   85.5  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+mission-childrens-asheville                          careersite                                  0     0     0    0  299.0  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+mt-washington-pediatric-baltimore                    generic                playwright           0     0     0    0   81.6  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+nathan-littauer-hospital-gloversville                generic                playwright           0     0     0    0  103.8  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+niagara-falls-memorial-medical-center-niagara-falls  generic                                     0     0     0    0   74.7  error: AdapterError: generic: no page reachable: None https://careers.nfmmc.org/; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.
+portsmouth-regional-portsmouth                       careersite                                  0     0     0    0  299.0  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+reston-hospital-center-reston                        careersite                                  0     0     0    0  299.0  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+spartanburg-medical-center-spartanburg               generic                                     0     0     0    0   75.2  error: AdapterError: generic: no page reachable: 403 https://www.spartanburgregional.com/careers?q=nurse+practitioner; playwright 403 https://www.spartanburg
+spotsylvania-regional-fredericksburg                 careersite                                  0     0     0    0  299.0  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+st-marys-hospital-for-children-bayside               generic                playwright           0     0     0    0   87.6  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+stonesprings-hospital-dulles                         careersite                                  0     0     0    0  299.0  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+summerville-medical-center-summerville               careersite                                  0     0     0    0  299.0  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+trident-medical-center-north-charleston              careersite                                  0     0     0    0  299.0  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+washington-regional-plymouth                         generic                                     0     0     0    0   66.1  error: AdapterError: generic: no page reachable: None https://www.washingtonregional.org/careers/; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at
+-------------------------------------------------------------------------------------------------------------------------------------------------------
+hospitals=41 ok=17 not_ok=24 board_listings=5224 candidates=4 new_candidates=0
