@@ -2,7 +2,7 @@
  "run_id": "2026-12-12",
  "mode": "automated",
  "started_at": "2026-12-12T16:54:20Z",
- "finished_at": "2026-12-12T17:22:13Z",
+ "finished_at": "2026-12-12T17:30:24Z",
  "dry_run": false,
  "no_details": false,
  "keywords": [
@@ -552,7 +552,7 @@
   "dosher-southport": "careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board",
   "suny-downstate-university-hospital-brooklyn": "AdapterError: generic: no page reachable: 404 https://www.downstate.edu/careers/; playwright 404 https://www.downstate.edu/careers/?q=nurse+practitioner; playwright 404 https://www.downstate.edu/careers/?keywords=nurse+practitioner; playwright 404 https://www.downstate.edu/careers/?keyword=nurse+practitioner",
   "franciscan-childrens-brighton": "careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board",
-  "hsc-pediatric-center-washington": "AdapterError: generic: no page reachable: None https://www.hschealth.org/careers; playwright TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.hschealth.org/careers?q=nurse+practitioner https://www.hschealth.org/careers?q=nurse+practitioner; playwright TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.hschealth.org/careers?keywords=nurse+pract https://www.hschealth.org/careers?keywords=nurse+practitioner; playwright TimeoutErr",
+  "hsc-pediatric-center-washington": "AdapterError: generic: no page reachable: None https://www.hschealth.org/careers; playwright TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.hschealth.org/careers?q=nurse+practitioner https://www.hschealth.org/careers?q=nurse+practitioner; playwright TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.hschealth.org/careers?keywords=nurse+pract https://www.hschealth.org/careers?keywords=nurse+practitioner; playwright Error: Pag",
   "howard-university-hospital-washington": "careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board",
   "iredell-memorial-statesville": "careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board",
   "pappas-rehabilitation-canton": "AdapterError: generic: no page reachable: 404 https://www.mass.gov/orgs/pappas-rehabilitation-hospital-for-children; playwright 404 https://www.mass.gov/orgs/pappas-rehabilitation-hospital-for-children?q=nurse+practitioner; playwright 404 https://www.mass.gov/orgs/pappas-rehabilitation-hospital-for-children?keywords=nurse+practitioner; playwright 404 https://www.mass.gov/orgs/pappas-rehabilitation-hospital-for-children?keyword=nurse+practitioner",
@@ -600,7 +600,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 454.5,
+   "seconds": 229.4,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -615,7 +615,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -636,7 +636,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 454.5,
+   "seconds": 229.4,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -651,7 +651,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -672,7 +672,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 454.5,
+   "seconds": 229.4,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -687,7 +687,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -708,7 +708,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 454.5,
+   "seconds": 229.4,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -723,7 +723,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -744,7 +744,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 454.5,
+   "seconds": 229.4,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -759,7 +759,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -780,7 +780,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 454.5,
+   "seconds": 229.4,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -795,7 +795,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -816,7 +816,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 454.5,
+   "seconds": 229.4,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -831,7 +831,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -852,7 +852,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 454.5,
+   "seconds": 229.4,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -867,7 +867,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -888,7 +888,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 454.5,
+   "seconds": 229.4,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -903,7 +903,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -924,7 +924,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 454.5,
+   "seconds": 229.4,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -939,7 +939,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -960,7 +960,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 454.5,
+   "seconds": 229.4,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -975,7 +975,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -996,7 +996,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 454.5,
+   "seconds": 229.4,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -1011,7 +1011,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -1032,7 +1032,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 454.5,
+   "seconds": 229.4,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -1047,7 +1047,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -1068,7 +1068,7 @@
    "status": "error",
    "error": "AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class=\"no-js\" lang=\"en-US\"><!--<![endif]--><head>\\n<title>At'; html search 'nurse practitioner': HTTP 403 Attention Required! | Cloudflare; html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
    "http_status": null,
-   "seconds": 454.5,
+   "seconds": 229.4,
    "requests": 0,
    "details_fetched": 0,
    "details_failed": 0,
@@ -1083,7 +1083,7 @@
     "html search 'pediatric nurse practitioner': HTTP 403 Attention Required! | Cloudflare",
     "sniff: HTTP 403 for https://careers.hcahealthcare.com/search/jobs: bot challenge (Cloudflare)",
     "sniff: HTTP 429 for http://www.catholicmedicalcenter.org: <!DOCTYPE html><html lang=\"en\" data-astro-cid-4wdtffzm><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta nam",
-    "generic fallback failed: AdapterError: generic: no page reachable: 403 https://careers.hcahealthcare.com/search/jobs?q=nurse+practitioner&location=Manchester%2C+NH%2C+United+States; playwright 403 https://careers.hcahealthcare.com/search/j"
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -2891,12 +2891,13 @@
    "status": "error",
    "error": "AdapterError: generic: no page reachable: None https://careers.nfmmc.org/; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.nfmmc.org/?s=nurse+practitioner\nCall log:\n  - navigating to \"ht https://careers.nfmmc.org/?s=nurse+practitioner; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.nfmmc.org/?q=nurse+practitioner\nCall log:\n  - navigating to \"ht https://careers.nfmmc.org/?q=nurse+practitioner; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at http",
    "http_status": null,
-   "seconds": 79.9,
+   "seconds": 48.9,
    "requests": 6,
    "details_fetched": 0,
    "details_failed": 0,
    "notes": [
-    "sniff: HTTP None for https://careers.nfmmc.org/?s=nurse+practitioner: ConnectionError: HTTPSConnectionPool(host='careers.nfmmc.org', port=443): Max retries exceeded with url: /?s=nurse+practitioner (Caused by NameResolutionError(\"HTTPSConnection(host='careers.nfmmc.org', port=443): Fail"
+    "sniff: HTTP None for https://careers.nfmmc.org/?s=nurse+practitioner: ConnectionError: HTTPSConnectionPool(host='careers.nfmmc.org', port=443): Max retries exceeded with url: /?s=nurse+practitioner (Caused by NameResolutionError(\"HTTPSConnection(host='careers.nfmmc.org', port=443): Fail",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -4404,14 +4405,15 @@
    "new": 0,
    "known": 0,
    "status": "error",
-   "error": "AdapterError: generic: no page reachable: None https://www.hschealth.org/careers; playwright TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.hschealth.org/careers?q=nurse+practitioner https://www.hschealth.org/careers?q=nurse+practitioner; playwright TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.hschealth.org/careers?keywords=nurse+pract https://www.hschealth.org/careers?keywords=nurse+practitioner; playwright TimeoutErr",
+   "error": "AdapterError: generic: no page reachable: None https://www.hschealth.org/careers; playwright TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.hschealth.org/careers?q=nurse+practitioner https://www.hschealth.org/careers?q=nurse+practitioner; playwright TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.hschealth.org/careers?keywords=nurse+pract https://www.hschealth.org/careers?keywords=nurse+practitioner; playwright Error: Pag",
    "http_status": null,
-   "seconds": 424.6,
+   "seconds": 421.3,
    "requests": 5,
    "details_fetched": 0,
    "details_failed": 0,
    "notes": [
-    "sniff: HTTP None for https://www.hschealth.org/careers: ConnectTimeout: HTTPSConnectionPool(host='www.hschealth.org', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hschealth.org', port=443) at 0x7f01b6ea1610>,"
+    "sniff: HTTP None for https://www.hschealth.org/careers: ConnectTimeout: HTTPSConnectionPool(host='www.hschealth.org', port=443): Max retries exceeded with url: /careers (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.hschealth.org', port=443) at 0x7f3e849b2ab0>,",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -8272,12 +8274,13 @@
    "status": "error",
    "error": "AdapterError: generic: no page reachable: 403 https://www.spartanburgregional.com/careers?q=nurse+practitioner; playwright 403 https://www.spartanburgregional.com/careers?q=nurse+practitioner; playwright 403 https://www.spartanburgregional.com/careers?keywords=nurse+practitioner; playwright 403 https://www.spartanburgregional.com/careers?keyword=nurse+practitioner",
    "http_status": null,
-   "seconds": 63.2,
+   "seconds": 104.2,
    "requests": 1,
    "details_fetched": 0,
    "details_failed": 0,
    "notes": [
-    "sniff: HTTP 403 for https://www.spartanburgregional.com/careers: bot challenge (Cloudflare)"
+    "sniff: HTTP 403 for https://www.spartanburgregional.com/careers: bot challenge (Cloudflare)",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -8369,12 +8372,13 @@
    "status": "error",
    "error": "AdapterError: generic: no page reachable: 403 https://www.tidalhealth.org/careers?q=nurse+practitioner; playwright 403 https://www.tidalhealth.org/careers?q=nurse+practitioner; playwright 403 https://www.tidalhealth.org/careers?keywords=nurse+practitioner; playwright 403 https://www.tidalhealth.org/careers?keyword=nurse+practitioner",
    "http_status": null,
-   "seconds": 170.9,
+   "seconds": 97.9,
    "requests": 1,
    "details_fetched": 0,
    "details_failed": 0,
    "notes": [
-    "sniff: HTTP 403 for https://www.tidalhealth.org/careers: bot challenge (Cloudflare)"
+    "sniff: HTTP 403 for https://www.tidalhealth.org/careers: bot challenge (Cloudflare)",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -8395,12 +8399,13 @@
    "status": "error",
    "error": "AdapterError: generic: no page reachable: 403 https://www.tidalhealth.org/careers?q=nurse+practitioner; playwright 403 https://www.tidalhealth.org/careers?q=nurse+practitioner; playwright 403 https://www.tidalhealth.org/careers?keywords=nurse+practitioner; playwright 403 https://www.tidalhealth.org/careers?keyword=nurse+practitioner",
    "http_status": null,
-   "seconds": 170.9,
+   "seconds": 97.9,
    "requests": 1,
    "details_fetched": 0,
    "details_failed": 0,
    "notes": [
-    "sniff: HTTP 403 for https://www.tidalhealth.org/careers: bot challenge (Cloudflare)"
+    "sniff: HTTP 403 for https://www.tidalhealth.org/careers: bot challenge (Cloudflare)",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -8850,12 +8855,13 @@
    "status": "error",
    "error": "AdapterError: generic: no page reachable: None https://www.washingtonregional.org/careers/; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.washingtonregional.org/careers/?q=nurse+practitioner\nCall log:\n  -  https://www.washingtonregional.org/careers/?q=nurse+practitioner; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.washingtonregional.org/careers/?keywords=nurse+practitioner\nCall lo https://www.washingtonregional.org/careers/?keywords=nurse+practitioner; playw",
    "http_status": null,
-   "seconds": 46.3,
+   "seconds": 48.8,
    "requests": 5,
    "details_fetched": 0,
    "details_failed": 0,
    "notes": [
-    "sniff: HTTP None for https://www.washingtonregional.org/careers/: ConnectionError: HTTPSConnectionPool(host='www.washingtonregional.org', port=443): Max retries exceeded with url: /careers/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.washingtonregional.org', port=443):"
+    "sniff: HTTP None for https://www.washingtonregional.org/careers/: ConnectionError: HTTPSConnectionPool(host='www.washingtonregional.org', port=443): Max retries exceeded with url: /careers/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.washingtonregional.org', port=443):",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -19288,7 +19294,7 @@
    "status": "error",
    "error": "AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation",
    "http_status": null,
-   "seconds": 155.5,
+   "seconds": 203.7,
    "requests": 1,
    "details_fetched": 0,
    "details_failed": 0,
@@ -19302,7 +19308,8 @@
     "search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation",
     "sniff: page links to Taleo mainline.taleo.net section 2",
     "taleo failed: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Executio",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&keywords=nurse+practitioner; playwrigh"
+    "generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&keywords=nurse+practitioner; playwrigh",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -19323,7 +19330,7 @@
    "status": "error",
    "error": "AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation",
    "http_status": null,
-   "seconds": 155.5,
+   "seconds": 203.7,
    "requests": 1,
    "details_fetched": 0,
    "details_failed": 0,
@@ -19337,7 +19344,8 @@
     "search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation",
     "sniff: page links to Taleo mainline.taleo.net section 2",
     "taleo failed: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Executio",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&keywords=nurse+practitioner; playwrigh"
+    "generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&keywords=nurse+practitioner; playwrigh",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -19358,7 +19366,7 @@
    "status": "error",
    "error": "AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation",
    "http_status": null,
-   "seconds": 155.5,
+   "seconds": 203.7,
    "requests": 1,
    "details_fetched": 0,
    "details_failed": 0,
@@ -19372,7 +19380,8 @@
     "search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation",
     "sniff: page links to Taleo mainline.taleo.net section 2",
     "taleo failed: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Executio",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&keywords=nurse+practitioner; playwrigh"
+    "generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&keywords=nurse+practitioner; playwrigh",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -19393,7 +19402,7 @@
    "status": "error",
    "error": "AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation",
    "http_status": null,
-   "seconds": 155.5,
+   "seconds": 203.7,
    "requests": 1,
    "details_fetched": 0,
    "details_failed": 0,
@@ -19407,7 +19416,8 @@
     "search 'NICU': Error: Page.title: Execution context was destroyed, most likely because of a navigation",
     "sniff: page links to Taleo mainline.taleo.net section 2",
     "taleo failed: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title: Executio",
-    "generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&keywords=nurse+practitioner; playwrigh"
+    "generic: pages reachable but no NP/APP job links found: playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&q=nurse+practitioner; playwright 200 https://careers.mainlinehealth.org/?utm_source=corporate_site&amp%3Butm_medium=referral&amp%3Butm_campaign=internal_navigation&keywords=nurse+practitioner; playwrigh",
+    "retried from a fresh runner"
    ],
    "samples": [],
    "sample_listings": []
@@ -25351,134 +25361,7 @@
    ]
   }
  ],
- "jobs": [
-  {
-   "id": "70596b236647",
-   "hospital_slug": "peconic-bay-medical-center-riverhead",
-   "title": "Nurse Practitioner-Neonatal",
-   "url": "https://jobs.northwell.edu/job-3/23818448/nurse-practitioner-neonatal-riverhead-ny/",
-   "relevance": 3,
-   "setting": "nicu",
-   "posted_at": "2026-12-08"
-  },
-  {
-   "id": "45cf067ea8fa",
-   "hospital_slug": "maine-medical-center-biddeford",
-   "title": "Physician Associate/ Acute Care Nurse Practitioner SCU/ICU Per Diem",
-   "url": "https://www.careersatmainehealth.org/jobs/18563770-physician-associate-slash-acute-care-nurse-practitioner-scu-slash-icu-per-diem",
-   "relevance": 1,
-   "setting": "unspecified",
-   "posted_at": null
-  },
-  {
-   "id": "9cd2956995c8",
-   "hospital_slug": "maine-medical-center-portland",
-   "title": "Physician Associate/Acute Care Nurse Practitioner Cardiovascular Surgery ICU Rotating",
-   "url": "https://www.careersatmainehealth.org/jobs/18367513-physician-associate-slash-acute-care-nurse-practitioner-cardiovascular-surgery-icu-rotating",
-   "relevance": 1,
-   "setting": "unspecified",
-   "posted_at": null
-  },
-  {
-   "id": "ffe1c0f4ff4a",
-   "hospital_slug": "barbara-bush-childrens-portland",
-   "title": "Experienced Family Medicine NP or PA in Beautiful Portland, Maine",
-   "url": "https://www.careersatmainehealth.org/jobs/18557020-experienced-family-medicine-np-or-pa-in-beautiful-portland-maine",
-   "relevance": 1,
-   "setting": "unspecified",
-   "posted_at": null
-  },
-  {
-   "id": "4cc1a8bc615f",
-   "hospital_slug": "barbara-bush-childrens-portland",
-   "title": "Physician Associate or Acute Care Nurse Practitioner - IEC Therapy - Cancer Care South Portland",
-   "url": "https://www.careersatmainehealth.org/jobs/18571618-physician-associate-or-acute-care-nurse-practitioner-iec-therapy-cancer-care-south-portland",
-   "relevance": 1,
-   "setting": "unspecified",
-   "posted_at": null
-  },
-  {
-   "id": "3221e46688ab",
-   "hospital_slug": "upmc-childrens-pittsburgh",
-   "title": "PA or CRNP, UPP Neurosurgery - UPMC Presbyterian",
-   "url": "https://careers.upmc.com/job/24291833/pa-or-crnp-upp-neurosurgery-upmc-presbyterian-pittsburgh-pa/",
-   "relevance": 2,
-   "setting": "peds_specialty_outpatient",
-   "posted_at": "2026-12-11"
-  },
-  {
-   "id": "f13511a367ba",
-   "hospital_slug": "upstate-golisano-childrens-syracuse",
-   "title": "Nurse Practitioner - Peds After Hours",
-   "url": "https://careers.upstate.edu/jobs/nurse-practitioner-peds-after-hours-syracuse-new-york-united-states",
-   "relevance": 2,
-   "setting": "unspecified",
-   "posted_at": null
-  },
-  {
-   "id": "a6ec7e23f766",
-   "hospital_slug": "upstate-golisano-childrens-syracuse",
-   "title": "Per Diem Pediatric Advanced Practice Provider Hospitalist",
-   "url": "https://careers.upstate.edu/jobs/per-diem-pediatric-advanced-practice-provider-hospitalist-syracuse-new-york-united-states",
-   "relevance": 3,
-   "setting": "peds_inpatient",
-   "posted_at": null
-  },
-  {
-   "id": "c959ae895eef",
-   "hospital_slug": "upstate-golisano-childrens-syracuse",
-   "title": "Pediatric Advanced Practice Provider Hospitalist",
-   "url": "https://careers.upstate.edu/jobs/pediatric-advanced-practice-provider-hospitalist-syracuse-new-york-united-states-8122ef0f-7094-4b18-8503-1ec838051ddd",
-   "relevance": 3,
-   "setting": "peds_inpatient",
-   "posted_at": null
-  },
-  {
-   "id": "c18c819895d5",
-   "hospital_slug": "south-brooklyn-health-brooklyn",
-   "title": "Nurse Practitioner (Health Equity for Adolescents in the Legal System Program)",
-   "url": "https://providercareers.nychealthandhospitals.org/job/e6c12cbd-554a-f111-af6d-7864a04fb725",
-   "relevance": 2,
-   "setting": "unspecified",
-   "posted_at": null
-  },
-  {
-   "id": "fc7ab74fb39d",
-   "hospital_slug": "atrium-union-monroe",
-   "title": "Emergency Medicine Nurse Practitioner or Physician Assistant - Atrium Union",
-   "url": "https://careers.aah.org/job/24312196/emergency-medicine-nurse-practitioner-or-physician-assistant-atrium-union-monroe-nc/",
-   "relevance": 2,
-   "setting": "peds_ed",
-   "posted_at": "2026-12-11"
-  },
-  {
-   "id": "7abd0a806e68",
-   "hospital_slug": "atrium-carolinas-medical-center-charlotte",
-   "title": "Inpatient or Outpatient GI - PRN NP/PA",
-   "url": "https://careers.aah.org/job/24311364/inpatient-or-outpatient-gi-prn-np-pa-charlotte-nc/",
-   "relevance": 1,
-   "setting": "unspecified",
-   "posted_at": "2026-12-04"
-  },
-  {
-   "id": "f64d54825628",
-   "hospital_slug": "atrium-cabarrus-concord",
-   "title": "Critical Care - NP/PA - Full-TIme",
-   "url": "https://careers.aah.org/job/24311663/critical-care-np-pa-full-time-concord-nc/",
-   "relevance": 1,
-   "setting": "unspecified",
-   "posted_at": "2026-10-06"
-  },
-  {
-   "id": "26af5bc4d8ec",
-   "hospital_slug": "st-lukes-childrens-bethlehem",
-   "title": "Nurse Practitioner or Physician Assistant - Pediatrics Primary Care (Pocono)",
-   "url": "https://sluhn.wd1.myworkdayjobs.com/SLUHNAP/job/East-Stroudsburg-PA---125-Smithfield-Lane/Nurse-Practitioner-or-Physician-Assistant---Pediatrics-Primary-Care--Pocono-_R149053",
-   "relevance": 2,
-   "setting": "peds_primary_care",
-   "posted_at": "2026-12-11"
-  }
- ],
+ "jobs": [],
  "seen_again": [
   "https://albanymed.wd5.myworkdayjobs.com/Albany_Med/job/1019-New-Loudon-Road-Cohoes-NY-12047/Advanced-Practice-Provider---Internal-Medicine-General-Pediatrics_72219-1",
   "https://albanymed.wd5.myworkdayjobs.com/Albany_Med/job/22-New-Scotland-Avenue-Albany-NY-12208/Nurse-Practitioner---Peds-GI_71902",
@@ -25530,6 +25413,9 @@
   "https://careers.aah.org/job/24253732/orthopedic-urgent-care-prn-pa-np-charlotte-nc/",
   "https://careers.aah.org/job/24287110/physician-assistant-or-family-nurse-practitioner-urgent-care-kernersville-nc-kernersville-nc/",
   "https://careers.aah.org/job/24310899/work-campus-care-full-time-np-pa-pageland-sc/",
+  "https://careers.aah.org/job/24311364/inpatient-or-outpatient-gi-prn-np-pa-charlotte-nc/",
+  "https://careers.aah.org/job/24311663/critical-care-np-pa-full-time-concord-nc/",
+  "https://careers.aah.org/job/24312196/emergency-medicine-nurse-practitioner-or-physician-assistant-atrium-union-monroe-nc/",
   "https://careers.carenewengland.org/jobs/7664",
   "https://careers.carenewengland.org/jobs/8176",
   "https://careers.carenewengland.org/jobs/8276",
@@ -25715,7 +25601,11 @@
   "https://careers.upmc.com/job/24251286/neonatal-nurse-practitioner-or-neonatal-physician-assistant-magee-womens-hospital-pittsburgh-pa/",
   "https://careers.upmc.com/job/24267279/pa-or-crnp-hillman-cancer-center-shadyside-pittsburgh-pa/",
   "https://careers.upmc.com/job/24274493/pa-or-crnp-oncology-shadyside-pittsburgh-pa/",
+  "https://careers.upmc.com/job/24291833/pa-or-crnp-upp-neurosurgery-upmc-presbyterian-pittsburgh-pa/",
   "https://careers.upmc.com/job/24296042/pa-or-crnp-upmc-sports-medicine-pittsburgh-pa/",
+  "https://careers.upstate.edu/jobs/nurse-practitioner-peds-after-hours-syracuse-new-york-united-states",
+  "https://careers.upstate.edu/jobs/pediatric-advanced-practice-provider-hospitalist-syracuse-new-york-united-states-8122ef0f-7094-4b18-8503-1ec838051ddd",
+  "https://careers.upstate.edu/jobs/per-diem-pediatric-advanced-practice-provider-hospitalist-syracuse-new-york-united-states",
   "https://careers.uvahealth.org/us/en/job/R0075030/Psychiatric-Mental-Health-Nurse-Practitioner-Autonomous-Licensed-PMH-NP-UVA-Augusta-Pediatrics-VIRTUAL-POSITION",
   "https://careers.uvahealth.org/us/en/job/R0081176/UVA-Pediatrics-Culpeper-Pediatric-Nurse-Practitioner-or-Physician-Assistant-Full-Time",
   "https://careers.uvahealth.org/us/en/job/R0081865/Advanced-Practice-Provider-APP-PA-NP-Cellular-Therapy-Stem-Cell-Transplant",
@@ -25890,6 +25780,7 @@
   "https://jobs.hackensackmeridianhealth.org/job/hackensack/np-pediatric-pain-and-palliative-care/19511/90038971856",
   "https://jobs.hackensackmeridianhealth.org/job/manahawkin/np-wound-care-per-diem-weekdays/19511/88949392768",
   "https://jobs.hopkinsmedicine.org/job/99660/neonatal-nurse-practitioner-np-i-specialty-nicu-nurse-practitioner-us-md-baltimore-johns-hopkins-hospital/",
+  "https://jobs.northwell.edu/job-3/23818448/nurse-practitioner-neonatal-riverhead-ny/",
   "https://jobs.novanthealth.org/jobs/203401",
   "https://jobs.novanthealth.org/jobs/217209",
   "https://jobs.novanthealth.org/jobs/222538",
@@ -26004,6 +25895,7 @@
   "https://pm.healthcaresource.com/cs/granvillemedical/?job=4389#/job/4389",
   "https://pm.healthcaresource.com/cs/granvillemedical/?job=4599#/job/4599",
   "https://providercareers.nychealthandhospitals.org/job/8340f6c7-e6d2-f111-9377-b4cadd57faa5",
+  "https://providercareers.nychealthandhospitals.org/job/e6c12cbd-554a-f111-af6d-7864a04fb725",
   "https://providers-dartmouth-hitchcock.icims.com/jobs/42294/neurosurgery-advanced-practice-provider---inpatient/job",
   "https://recruiting.ultipro.com/MER1012MERH/JobBoard/23a054d5-dd9d-4a01-ba62-0bc75b4673d6/OpportunityDetail?opportunityId=b84a482b-3743-49fc-834c-09a1a3624e26",
   "https://recruiting.ultipro.com/WYC1000WHMC/JobBoard/5e6bf310-55e9-45dd-8252-85e4c670f433/OpportunityDetail?opportunityId=5da81502-9d4f-485b-ac0d-c0071285eebf",
@@ -26025,6 +25917,7 @@
   "https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Boston-MA/Pediatric-Nurse-Practitioner_JR102709",
   "https://shrinerschildrens.wd12.myworkdayjobs.com/Shriners/job/Philadelphia-PA/Nurse-Practitioner---Pre-Admission-Testing_JR100535",
   "https://sluhn.wd1.myworkdayjobs.com/SLUHNAP/job/Center-Valley-PA---5425-Lanark-Road/Nurse-Practitioner-or-Physician-Assistant---Pediatric-Gastroenterology--Center-Valley-_R140849",
+  "https://sluhn.wd1.myworkdayjobs.com/SLUHNAP/job/East-Stroudsburg-PA---125-Smithfield-Lane/Nurse-Practitioner-or-Physician-Assistant---Pediatrics-Primary-Care--Pocono-_R149053",
   "https://sluhn.wd1.myworkdayjobs.com/SLUHNAP/job/Easton-PA---2200-St-Lukes-Blvd/Nurse-Practitioner-or-Physician-Assistant---Pediatrics-Primary-Care--Anderson-_R143196-1",
   "https://sturdymemorial.wd5.myworkdayjobs.com/Sturdy/job/Attleboro-MA/Nurse-Practitioner-Physician-Asst---Critical-Care-Emergency-Department_R9727",
   "https://talent.firsthealth.org/jobs/19405",
@@ -26062,6 +25955,7 @@
   "https://www.careersatmainehealth.org/jobs/18319621-neonatal-intensive-care-unit-nicu-advanced-practice-provider",
   "https://www.careersatmainehealth.org/jobs/18327128-physician-associate-slash-acute-care-nurse-practitioner-orthopedic-trauma-and-fracture-care",
   "https://www.careersatmainehealth.org/jobs/18347506-physician-associate-or-acute-care-nurse-practitioner-inpatient-endocrinology-and-diabetes",
+  "https://www.careersatmainehealth.org/jobs/18367513-physician-associate-slash-acute-care-nurse-practitioner-cardiovascular-surgery-icu-rotating",
   "https://www.careersatmainehealth.org/jobs/18385028-physician-associate-slash-acute-care-nurse-practitioner-per-diem-gastroenterology",
   "https://www.careersatmainehealth.org/jobs/18434625-physician-associate-slash-acute-care-nurse-practitioner-thoracic-surgery",
   "https://www.careersatmainehealth.org/jobs/18460004-psychiatric-nurse-practitioner-slash-physician-associate-child-and-adolescent-services",
@@ -26070,7 +25964,10 @@
   "https://www.careersatmainehealth.org/jobs/18518366-physician-associatet-or-acute-care-nurse-practitioner-cardiology-inpatient",
   "https://www.careersatmainehealth.org/jobs/18518560-physician-associate-slash-acute-care-nurse-practitioner-york-hospital-general-surgery",
   "https://www.careersatmainehealth.org/jobs/18529048-physician-associate-or-acute-care-nurse-practitioner-breast-surgery",
+  "https://www.careersatmainehealth.org/jobs/18557020-experienced-family-medicine-np-or-pa-in-beautiful-portland-maine",
   "https://www.careersatmainehealth.org/jobs/18560652-nurse-practitioner-or-physician-associate-urology-brunswick",
+  "https://www.careersatmainehealth.org/jobs/18563770-physician-associate-slash-acute-care-nurse-practitioner-scu-slash-icu-per-diem",
+  "https://www.careersatmainehealth.org/jobs/18571618-physician-associate-or-acute-care-nurse-practitioner-iec-therapy-cancer-care-south-portland",
   "https://www.chkdcareers.org/jobs/2085621-internal-traveler-nnp-slash-npa",
   "https://www.chkdcareers.org/jobs/2215763-pediatric-general-surgery-np-or-pa",
   "https://www.chkdcareers.org/jobs/2230694-app-nnp-apprentice",
@@ -26116,10 +26013,171 @@
   "listings": 38367,
   "candidates": 641,
   "new_candidates": 14,
-  "seconds": 9925.8
+  "seconds": 11080.0
  },
  "browser": "chrome-headed",
  "ledger": "data/hospitals.json",
  "wall_seconds": 1673.4,
- "compacted": true
+ "compacted": true,
+ "job_index": [
+  {
+   "id": "70596b236647",
+   "hospital_slug": "peconic-bay-medical-center-riverhead",
+   "title": "Nurse Practitioner-Neonatal",
+   "url": "https://jobs.northwell.edu/job-3/23818448/nurse-practitioner-neonatal-riverhead-ny/",
+   "relevance": 3,
+   "setting": "nicu",
+   "posted_at": "2026-12-08"
+  },
+  {
+   "id": "45cf067ea8fa",
+   "hospital_slug": "maine-medical-center-biddeford",
+   "title": "Physician Associate/ Acute Care Nurse Practitioner SCU/ICU Per Diem",
+   "url": "https://www.careersatmainehealth.org/jobs/18563770-physician-associate-slash-acute-care-nurse-practitioner-scu-slash-icu-per-diem",
+   "relevance": 1,
+   "setting": "unspecified",
+   "posted_at": null
+  },
+  {
+   "id": "9cd2956995c8",
+   "hospital_slug": "maine-medical-center-portland",
+   "title": "Physician Associate/Acute Care Nurse Practitioner Cardiovascular Surgery ICU Rotating",
+   "url": "https://www.careersatmainehealth.org/jobs/18367513-physician-associate-slash-acute-care-nurse-practitioner-cardiovascular-surgery-icu-rotating",
+   "relevance": 1,
+   "setting": "unspecified",
+   "posted_at": null
+  },
+  {
+   "id": "ffe1c0f4ff4a",
+   "hospital_slug": "barbara-bush-childrens-portland",
+   "title": "Experienced Family Medicine NP or PA in Beautiful Portland, Maine",
+   "url": "https://www.careersatmainehealth.org/jobs/18557020-experienced-family-medicine-np-or-pa-in-beautiful-portland-maine",
+   "relevance": 1,
+   "setting": "unspecified",
+   "posted_at": null
+  },
+  {
+   "id": "4cc1a8bc615f",
+   "hospital_slug": "barbara-bush-childrens-portland",
+   "title": "Physician Associate or Acute Care Nurse Practitioner - IEC Therapy - Cancer Care South Portland",
+   "url": "https://www.careersatmainehealth.org/jobs/18571618-physician-associate-or-acute-care-nurse-practitioner-iec-therapy-cancer-care-south-portland",
+   "relevance": 1,
+   "setting": "unspecified",
+   "posted_at": null
+  },
+  {
+   "id": "3221e46688ab",
+   "hospital_slug": "upmc-childrens-pittsburgh",
+   "title": "PA or CRNP, UPP Neurosurgery - UPMC Presbyterian",
+   "url": "https://careers.upmc.com/job/24291833/pa-or-crnp-upp-neurosurgery-upmc-presbyterian-pittsburgh-pa/",
+   "relevance": 2,
+   "setting": "peds_specialty_outpatient",
+   "posted_at": "2026-12-11"
+  },
+  {
+   "id": "f13511a367ba",
+   "hospital_slug": "upstate-golisano-childrens-syracuse",
+   "title": "Nurse Practitioner - Peds After Hours",
+   "url": "https://careers.upstate.edu/jobs/nurse-practitioner-peds-after-hours-syracuse-new-york-united-states",
+   "relevance": 2,
+   "setting": "unspecified",
+   "posted_at": null
+  },
+  {
+   "id": "a6ec7e23f766",
+   "hospital_slug": "upstate-golisano-childrens-syracuse",
+   "title": "Per Diem Pediatric Advanced Practice Provider Hospitalist",
+   "url": "https://careers.upstate.edu/jobs/per-diem-pediatric-advanced-practice-provider-hospitalist-syracuse-new-york-united-states",
+   "relevance": 3,
+   "setting": "peds_inpatient",
+   "posted_at": null
+  },
+  {
+   "id": "c959ae895eef",
+   "hospital_slug": "upstate-golisano-childrens-syracuse",
+   "title": "Pediatric Advanced Practice Provider Hospitalist",
+   "url": "https://careers.upstate.edu/jobs/pediatric-advanced-practice-provider-hospitalist-syracuse-new-york-united-states-8122ef0f-7094-4b18-8503-1ec838051ddd",
+   "relevance": 3,
+   "setting": "peds_inpatient",
+   "posted_at": null
+  },
+  {
+   "id": "c18c819895d5",
+   "hospital_slug": "south-brooklyn-health-brooklyn",
+   "title": "Nurse Practitioner (Health Equity for Adolescents in the Legal System Program)",
+   "url": "https://providercareers.nychealthandhospitals.org/job/e6c12cbd-554a-f111-af6d-7864a04fb725",
+   "relevance": 2,
+   "setting": "unspecified",
+   "posted_at": null
+  },
+  {
+   "id": "fc7ab74fb39d",
+   "hospital_slug": "atrium-union-monroe",
+   "title": "Emergency Medicine Nurse Practitioner or Physician Assistant - Atrium Union",
+   "url": "https://careers.aah.org/job/24312196/emergency-medicine-nurse-practitioner-or-physician-assistant-atrium-union-monroe-nc/",
+   "relevance": 2,
+   "setting": "peds_ed",
+   "posted_at": "2026-12-11"
+  },
+  {
+   "id": "7abd0a806e68",
+   "hospital_slug": "atrium-carolinas-medical-center-charlotte",
+   "title": "Inpatient or Outpatient GI - PRN NP/PA",
+   "url": "https://careers.aah.org/job/24311364/inpatient-or-outpatient-gi-prn-np-pa-charlotte-nc/",
+   "relevance": 1,
+   "setting": "unspecified",
+   "posted_at": "2026-12-04"
+  },
+  {
+   "id": "f64d54825628",
+   "hospital_slug": "atrium-cabarrus-concord",
+   "title": "Critical Care - NP/PA - Full-TIme",
+   "url": "https://careers.aah.org/job/24311663/critical-care-np-pa-full-time-concord-nc/",
+   "relevance": 1,
+   "setting": "unspecified",
+   "posted_at": "2026-10-06"
+  },
+  {
+   "id": "26af5bc4d8ec",
+   "hospital_slug": "st-lukes-childrens-bethlehem",
+   "title": "Nurse Practitioner or Physician Assistant - Pediatrics Primary Care (Pocono)",
+   "url": "https://sluhn.wd1.myworkdayjobs.com/SLUHNAP/job/East-Stroudsburg-PA---125-Smithfield-Lane/Nurse-Practitioner-or-Physician-Assistant---Pediatrics-Primary-Care--Pocono-_R149053",
+   "relevance": 2,
+   "setting": "peds_primary_care",
+   "posted_at": "2026-12-11"
+  }
+ ],
+ "retry": {
+  "started_at": "2026-12-12T17:23:22Z",
+  "finished_at": "2026-12-12T17:30:24Z",
+  "retried": [
+   "catholic-medical-center-manchester",
+   "portsmouth-regional-portsmouth",
+   "reston-hospital-center-reston",
+   "stonesprings-hospital-dulles",
+   "chippenham-richmond",
+   "henrico-doctors-richmond",
+   "johnston-willis-richmond",
+   "lewisgale-medical-center-salem",
+   "spotsylvania-regional-fredericksburg",
+   "mission-childrens-asheville",
+   "summerville-medical-center-summerville",
+   "trident-medical-center-north-charleston",
+   "grand-strand-medical-center-myrtle-beach",
+   "colleton-medical-center-walterboro",
+   "niagara-falls-memorial-medical-center-niagara-falls",
+   "hsc-pediatric-center-washington",
+   "spartanburg-medical-center-spartanburg",
+   "tidalhealth-nanticoke-seaford",
+   "tidalhealth-peninsula-regional-salisbury",
+   "washington-regional-plymouth",
+   "bryn-mawr-hospital-bryn-mawr",
+   "lankenau-medical-center-wynnewood",
+   "paoli-hospital-paoli",
+   "riddle-hospital-media"
+  ],
+  "fixed": [],
+  "jobs_added": 0,
+  "wall_seconds": 421.5
+ }
 }
