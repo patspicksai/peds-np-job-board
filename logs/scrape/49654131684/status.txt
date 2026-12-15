@@ -1,0 +1,517 @@
+run 2026-12-15 wall=1842.5s ledger=data/hospitals.json browser=chrome-headed
+
+hospital                                                 platform               method           board  list  cand  new   secs  status / error
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+adventhealth-hendersonville                              generic->symphony      api               1299    42     0    0   27.8  ok
+ahn-saint-vincent-erie                                   generic->workday       api                197   132     0    0  127.6  ok
+ahn-west-penn-hospital-pittsburgh                        generic->workday       api                197    54     3    0  127.6  ok
+ahn-wexford-hospital-wexford                             generic->workday       api                197    11     2    0  127.6  ok
+aiken-regional-aiken                                     generic->jibe          api               1919   132     0    0   63.1  ok
+anna-jaques-hospital-newburyport                         workday                requests            13     0     0    0   40.6  ok
+arnot-ogden-medical-center-elmira                        workday                api                163    97     0    0   12.8  ok
+ascension-saint-agnes-baltimore                          oracle_cloud           api                640    18     1    0   38.1  ok
+atlanticare-mainland-pomona                              oracle_cloud           api                257   257     0    0   51.5  ok
+atrium-anson-wadesboro                                   workday->symphony      api-legacy        1627     5     0    0   36.6  ok
+atrium-cabarrus-concord                                  workday->symphony      api-legacy        1627    54     5    0   36.6  ok
+atrium-carolinas-medical-center-charlotte                workday->symphony      api-legacy        1627   236    23    0   36.6  ok
+atrium-cleveland-shelby                                  workday->symphony      api-legacy        1627    26     0    0   36.6  ok
+atrium-kings-mountain                                    workday->symphony      api-legacy        1627     7     0    0   36.6  ok
+atrium-lake-norman-cornelius                             workday->symphony      api-legacy        1627    13     0    0   36.6  ok
+atrium-lincoln-lincolnton                                workday->symphony      api-legacy        1627    15     1    0   36.6  ok
+atrium-mercy-charlotte                                   workday->symphony      api-legacy        1627     0     0    0   36.6  ok
+atrium-pineville-charlotte                               workday->symphony      api-legacy        1627     0     1    0   36.6  ok
+atrium-stanly-albemarle                                  workday->symphony      api-legacy        1627    11     0    0   36.6  ok
+atrium-union-monroe                                      workday->symphony      api-legacy        1627    26     4    0   36.6  ok
+atrium-union-west-matthews                               workday->symphony      api-legacy        1627    14     0    0   36.6  ok
+atrium-university-city-charlotte                         workday->symphony      api-legacy        1627     0     0    0   36.6  ok
+auburn-community-hospital-auburn                         healthcaresource       api                 40    40     2    0   40.2  ok
+awfb-high-point                                          workday->symphony      api-legacy        1627    31     0    0   36.6  ok
+backus-hospital-norwich                                  phenom                 requests+api       230    16     0    0   55.1  ok
+barbara-bush-childrens-portland                          careersite             playwright-fetch   163    89     6    0  556.0  ok
+bayshore-medical-center-holmdel                          icims                  talentbrew:api     816    35     0    0   56.3  ok
+baystate-childrens-springfield                           workday                api                311   311     0    0   21.5  ok
+beebe-healthcare-lewes                                   generic->jibe          api                 60    60     0    0   23.2  ok
+bellevue-hospital-manhattan                              generic->symphony      api-legacy         805   334     0    0   19.3  ok
+berkshire-medical-center-pittsfield                      healthcaresource       api                 60    60     0    0   20.1  ok
+beth-israel-deaconess-boston                             workday                requests            13     7     0    0   40.6  ok
+betty-cameron-childrens-wilmington                       icims                  jibe:api           533     4     0    0   54.9  ok
+beverly-hospital-beverly                                 workday                requests            13     0     0    0   40.6  ok
+bid-plymouth-plymouth                                    workday                requests            13     5     0    0   40.6  ok
+blythedale-childrens-valhalla                            icims->icims           requests             1     1     0    0    6.2  ok
+bon-secours-mary-immaculate-newport-news                 phenom                 requests+api       592    11     0    0   25.4  ok
+bon-secours-memorial-regional-mechanicsville             phenom                 requests+api       592   147     0    0   25.4  ok
+bon-secours-southside-petersburg                         phenom                 requests+api       592    14     0    0   25.4  ok
+bon-secours-st-francis-charleston                        phenom                 requests+api       330   103     0    0   21.8  ok
+bon-secours-st-francis-eastside-greenville               phenom                 requests+api       592    26     0    0   25.4  ok
+bon-secours-st-francis-midlothian                        phenom                 requests+api       592    49     0    0   25.4  ok
+bon-secours-st-marys-richmond                            phenom                 requests+api       592    36     0    0   25.4  ok
+boston-childrens-boston                                  generic->symphony      api                 54    53    19    3    7.5  ok
+boston-medical-center-boston                             workday->workday       api                 79    57     0    0   83.1  ok
+boston-medical-center-brighton                           workday->workday       api                 79     7     0    0   83.1  ok
+boston-medical-center-south-brockton                     workday->workday       api                 79    15     0    0   83.1  ok
+bradley-hospital-east-providence                         generic->workday       api                419     4     0    0   70.7  ok
+brenner-childrens-winston-salem                          workday->symphony      api-legacy        1627    85     2    1   36.6  ok
+brigham-and-womens-boston                                workday                api                221    96     1    0  129.0  ok
+bristol-myers-squibb-childrens-new-brunswick             generic                requests            60    21     3    0   50.1  ok
+brockton-hospital-brockton                               healthcaresource       api                 53    53     0    0   10.0  ok
+bronxcare-hospital-bronx                                 icims                  requests            44    44     0    0    6.2  ok
+brookdale-hospital-brooklyn                              generic->jibe          api                 67    67     0    0   13.3  ok
+cape-cod-hospital-hyannis                                taleo                  api                 20    20     0    0   59.4  ok
+cape-fear-valley-fayetteville                            workday                api                 28     0     0    0   12.4  ok
+capital-health-hopewell-pennington                       workday->workday       api                171   171     0    0   44.0  ok
+carilion-childrens-roanoke                               workday                api                 65    65     0    0   24.4  ok
+carolina-pines-hartsville                                generic->talentbrew    api                754    79     0    0   33.5  ok
+carolinaeast-new-bern                                    generic->talentbrew    api                212   212     5    0   17.9  ok
+caromont-belmont                                         healthcaresource       api                 64     1     1    0    7.2  ok
+caromont-regional-gastonia                               healthcaresource       api                 64    63     3    0    7.2  ok
+carroll-hospital-westminster                             careersite             playwright-fetch    56     6     0    0  126.8  ok
+catawba-valley-hickory                                   oracle_cloud           api                106   106     0    0   18.3  ok
+cayuga-medical-center-ithaca                             workday                api                163    66     0    0   12.8  ok
+centra-lynchburg-general-lynchburg                       oracle_cloud           api                242   242     0    0   55.4  ok
+centra-virginia-baptist-lynchburg                        oracle_cloud           api                242     0     0    0   55.4  ok
+central-carolina-sanford                                 oracle_cloud           api                513    83     0    0   26.9  ok
+central-maine-medical-center-lewiston                    icims                  requests           116    43     0    0   39.3  ok
+central-vermont-medical-center-berlin                    generic                requests             9     0     0    0   12.2  ok
+centrastate-medical-center-freehold                      icims                  requests            21    21     1    0    6.4  ok
+cfv-betsy-johnson-dunn                                   workday                api                 28    28     0    0   12.4  ok
+cfv-central-harnett-lillington                           workday                api                 28     0     0    0   12.4  ok
+charlton-memorial-fall-river                             icims->icims           requests             9     7     0    0   11.5  ok
+chenango-memorial-hospital-norwich                       workday->workday       api                 87    56     0    0   30.5  ok
+chesapeake-regional-chesapeake                           ultipro                api                221   221     0    0   19.5  ok
+cheshire-medical-center-keene                            icims                  requests           177    13     0    0   57.6  ok
+chester-county-hospital-west-chester                     careersite             playwright-fetch   191    15     0    0  170.8  ok
+childrens-hospital-montefiore-bronx                      generic->workday       api                121   121     2    0   25.1  ok
+childrens-hospital-of-nj-newark-beth-israel              generic                requests            60     5     2    0   50.1  ok
+childrens-national-washington                            workday                api                278   278    24    0   25.5  ok
+childrens-specialized-new-brunswick                      generic                requests            60     0     0    0   50.1  ok
+chilton-medical-center-pompton-plains                    oracle_cloud           api                290    12     0    0   57.6  ok
+chop-king-of-prussia                                     phenom                 requests+api       296    28     4    0   24.3  ok
+chop-philadelphia                                        phenom                 requests+api       296   268    37    1   24.3  ok
+chor-vcu-richmond                                        phenom                 requests+api       410   410     2    0   35.1  ok
+christiana-hospital-newark-de                            workday                api                142   127    12    0   28.0  ok
+christianacare-union-elkton                              workday                api                142    15     0    0   28.0  ok
+clara-maass-medical-center-belleville                    generic                requests            60     3     2    0   50.1  ok
+cohen-childrens-new-hyde-park                            oracle_cloud           api                176    57     0    0   27.4  ok
+columbia-memorial-hospital-hudson                        workday                api                 41     0     0    0   67.8  ok
+community-medical-center-toms-river                      generic                requests            60     5     6    1   50.1  ok
+concord-hospital-concord                                 generic->workday       api                 63    63     0    0   30.0  ok
+cone-alamance-regional-burlington                        phenom                 requests+api       509   164     0    0   49.9  ok
+cone-moses-cone-greensboro                               phenom                 requests+api       509   345     2    0   49.9  ok
+conemaugh-memorial-medical-center-johnstown              oracle_cloud           api                513     6     0    0   26.9  ok
+connecticut-childrens-hartford                           oracle_cloud           api                188   188    19    0   18.5  ok
+conway-medical-center-conway                             healthcaresource       api                 57    57     0    0    5.1  ok
+cooley-dickinson-northampton                             workday                api                221    15     0    0  129.0  ok
+cooper-university-hospital-camden                        generic->talentbrew    api                680   680     1    0   70.8  ok
+cooperman-barnabas-medical-center-livingston             generic                requests            60     5     1    0   50.1  ok
+crouse-hospital-syracuse                                 healthcaresource       api                 42    42     0    0   21.0  ok
+danbury-hospital-danbury                                 careersite             requests            18    18     0    0  234.1  ok
+dartmouth-health-childrens-lebanon                       icims                  requests           177   144     1    0   57.6  ok
+duke-childrens-durham                                    phenom                 requests+api       481   125    13    0   32.5  ok
+duke-health-lake-norman-mooresville                      phenom                 requests+api       481    43     4    0   32.5  ok
+duke-raleigh                                             phenom                 requests+api       481    72    10    0   32.5  ok
+duke-regional-durham                                     phenom                 requests+api       481     0     0    0   32.5  ok
+duke-university-hospital-durham                          phenom                 requests+api       481   241    42    0   32.5  ok
+duker-childrens-albany                                   workday                api                 41    41     5    0   67.8  ok
+east-cooper-medical-center-mount-pleasant                icims                  jibe:api           533    10     0    0   54.9  ok
+ecu-beaufort-washington                                  phenom                 requests+api       309    20     0    0   22.6  ok
+ecu-bertie-windsor                                       phenom                 requests+api       309     5     0    0   22.6  ok
+ecu-chowan-edenton                                       phenom                 requests+api       309    18     0    0   22.6  ok
+ecu-duplin-kenansville                                   phenom                 requests+api       309    12     0    0   22.6  ok
+ecu-edgecombe-tarboro                                    phenom                 requests+api       309     8     0    0   22.6  ok
+ecu-roanoke-chowan-ahoskie                               phenom                 requests+api       309    49     0    0   22.6  ok
+elliot-hospital-manchester                               generic->talentbrew    api                234   230     4    0   31.3  ok
+ellis-hospital-schenectady                               healthcaresource       api                 90    90     0    0   30.4  ok
+emerson-hospital-concord                                 healthcaresource       api                 56    56     0    0   31.3  ok
+erie-county-medical-center-buffalo                       ultipro                api                164   164     0    0   12.2  ok
+firsthealth-moore-regional-pinehurst                     icims                  jibe:api           116   116     3    1   35.2  ok
+flushing-hospital-queens                                 generic                playwright           7     5     0    0  164.0  ok
+frederick-health-hospital-frederick                      ultipro                api                170   170     0    0   42.1  ok
+garnet-health-medical-center-middletown                  generic->jibe          api                 27    27     1    0   13.0  ok
+gbmc-towson                                              workday->workday       api                 39    39     0    0   18.0  ok
+geisinger-community-medical-center-scranton              generic->talentbrew    api                674   441     0    0   73.4  ok
+geisinger-janet-weis-childrens-danville                  generic->talentbrew    api                672   672     5    0   76.3  ok
+geisinger-wyoming-valley-wilkes-barre                    generic->talentbrew    api                674   233     0    0   73.4  ok
+glens-falls-hospital-glens-falls                         workday                api                 41     0     0    0   67.8  ok
+golisano-childrens-buffalo                               infor                  api                 16     7     1    0   20.8  ok
+golisano-childrens-rochester                             workday                api                 76    76     9    0  104.4  ok
+golisano-childrens-uvm-burlington                        generic                requests             9     9     1    0   12.2  ok
+good-samaritan-hospital-suffern                          generic                requests            15     3     0    0   24.8  ok
+good-samaritan-university-hospital-west-islip            jibe                   api                336   138     0    0   49.3  ok
+goryeb-childrens-morristown                              oracle_cloud           api                290   222     6    0   57.6  ok
+granville-medical-center-oxford                          healthcaresource       api                 76    76     5    0    5.1  ok
+greenwich-hospital-greenwich                             generic->jibe          api                357    18     1    0   51.2  ok
+guthrie-cortland-medical-center-cortland                 oracle_cloud           api                260   125     0    0   14.7  ok
+guthrie-lourdes-hospital-binghamton                      oracle_cloud           api                260    48     0    0   14.7  ok
+guthrie-robert-packer-hospital-sayre                     oracle_cloud           api                260   187     0    0   14.2  ok
+hampstead-hospital-hampstead                             icims                  requests           114   114     0    0   49.3  ok
+hartford-hospital-hartford                               phenom                 requests+api       230   108     0    0   55.1  ok
+hasbro-childrens-providence                              generic->workday       api                419   415     3    0   70.7  ok
+hassenfeld-childrens-nyu-manhattan                       generic->symphony      api-legacy         805   160     3    0   19.3  ok
+healthalliance-hospital-kingston                         generic                requests            15     2     0    0   24.8  ok
+hemby-childrens-charlotte                                icims                  jibe:api           533   132     1    0   54.9  ok
+hilton-head-hospital-hilton-head-island                  icims                  jibe:api           533    13     0    0   54.9  ok
+hoboken-university-medical-center-hoboken                icims                  requests            17    17     0    0   11.4  ok
+holy-redeemer-hospital-meadowbrook                       generic->jibe          api                 66    66     0    0    8.3  ok
+hospital-for-special-care-new-britain                    workday                api                 12    12     1    0    7.4  ok
+hospital-for-special-surgery-manhattan                   workday                api                 62    62     0    0   17.2  ok
+hospital-of-central-connecticut-new-britain              phenom                 requests+api       230    11     0    0   55.1  ok
+hospital-of-the-university-of-pennsylvania-philadelphia  careersite             playwright-fetch   191   131     0    0  170.8  ok
+huntington-hospital-huntington                           oracle_cloud           api                176     3     0    0   27.4  ok
+inova-alexandria-alexandria                              oracle_cloud           api                315    55     0    0   40.2  ok
+inova-fair-oaks-fairfax                                  oracle_cloud           api                315     0     0    0   40.2  ok
+inova-lj-murphy-childrens-falls-church                   oracle_cloud           api                315   216     3    0   40.2  ok
+inova-loudoun-leesburg                                   oracle_cloud           api                315    44     0    0   40.2  ok
+inspira-medical-center-mullica-hill                      oracle_cloud           api                101    89     0    0   15.8  ok
+inspira-medical-center-vineland                          oracle_cloud           api                101    12     0    0   15.8  ok
+interfaith-medical-center-brooklyn                       generic->jibe          api                 67     0     0    0   13.3  ok
+jamaica-hospital-queens                                  generic                playwright           7     2     0    0  164.0  ok
+jefferson-abington-hospital-abington                     workday                api                352     5     0    0   70.1  ok
+jefferson-einstein-montgomery-east-norriton              workday                api                352    93     2    0   70.1  ok
+jefferson-einstein-philadelphia                          workday                api                352   254     0    0   70.1  ok
+jefferson-washington-township-sewell                     workday                api                352     0     0    0   70.1  ok
+jersey-city-medical-center-jersey-city                   generic                requests            60     7     2    0   50.1  ok
+jersey-shore-university-medical-center-neptune           icims                  talentbrew:api     816   137     2    1   56.3  ok
+jfk-university-medical-center-edison                     icims                  talentbrew:api     816   101     0    0   56.3  ok
+johns-hopkins-bayview-baltimore                          hopkins                requests            64    10     0    0   52.1  ok
+johns-hopkins-childrens-baltimore                        hopkins                requests            64    12     1    0   52.1  ok
+johns-hopkins-howard-county-columbia                     hopkins                requests            64     3     0    0   52.1  ok
+jones-memorial-hospital-wellsville                       workday                api                 76     0     0    0  104.4  ok
+joseph-m-sanzari-childrens-hackensack                    icims                  talentbrew:api     816   141     1    0   56.3  ok
+k-hovnanian-childrens-neptune                            icims                  talentbrew:api     816   257     0    0   56.3  ok
+kennedy-krieger-baltimore                                icims                  requests             1     1     0    0    5.3  ok
+kent-hospital-warwick                                    jibe                   api                 63    33     0    0   17.2  ok
+kidspeace-orefield                                       healthcaresource       api                 12    12     2    0    5.1  ok
+kravis-childrens-mount-sinai-manhattan                   generic->jibe          api                486   148     5    0   55.3  ok
+lancaster-general-hospital-lancaster                     careersite             playwright-fetch   191    27     0    0  170.8  ok
+lawrence-hospital-lawrence                               healthcaresource       api                193   193     0    0   22.0  ok
+lawrence-memorial-new-london                             generic->jibe          api                357    23     0    0   51.2  ok
+lehigh-valley-hospital-hazleton                          workday                api                 78     5     2    0   41.1  ok
+lehigh-valley-hospital-pocono-east-stroudsburg           workday                api                 78    11     0    0   41.1  ok
+lehigh-valley-reilly-childrens-allentown                 workday                api                 78    62     1    0   41.1  ok
+lenox-hill-hospital-manhattan                            oracle_cloud           api                176    23     0    0   27.4  ok
+levine-childrens-charlotte                               workday->symphony      api-legacy        1627   108     5    0   36.6  ok
+lexington-medical-center-west-columbia                   successfactors->succes requests            40    40     0    0   36.8  ok
+lij-forest-hills-queens                                  oracle_cloud           api                176    14     0    0   27.4  ok
+lij-valley-stream-valley-stream                          oracle_cloud           api                176     0     0    0   27.4  ok
+long-island-jewish-medical-center-new-hyde-park          oracle_cloud           api                176    17     0    0   27.4  ok
+lowell-general-hospital-lowell                           phenom                 requests+api       353    67     0    0   50.7  ok
+luminis-anne-arundel-annapolis                           generic->talentbrew    api                276   276     0    0   27.5  ok
+maimonides-childrens-brooklyn                            jibe                   api                 16    16     1    0    8.2  ok
+maine-medical-center-biddeford                           careersite             playwright-fetch   163    17     2    0  556.0  ok
+maine-medical-center-portland                            careersite             playwright-fetch   163    24    15    0  556.0  ok
+mainegeneral-medical-center-augusta                      workday->workday       api                 56    56     2    0   28.7  ok
+manchester-memorial-manchester                           phenom                 requests+api       230    47     0    0   55.1  ok
+maria-fareri-childrens-valhalla                          generic                requests            15     8     1    0   24.8  ok
+maria-parham-henderson                                   oracle_cloud           api                513     1     0    0   26.9  ok
+mary-washington-fredericksburg                           generic->workday       api                 53    29     0    0  102.5  ok
+mass-general-for-children-boston                         workday                api                221    77     2    0  129.0  ok
+mather-hospital-port-jefferson                           oracle_cloud           api                176     0     0    0   27.4  ok
+maynard-childrens-greenville                             phenom                 requests+api       309   184     1    0   22.6  ok
+medstar-franklin-square-baltimore                        jibe                   api                292    88     2    0   52.5  ok
+medstar-georgetown-washington                            jibe                   api                292   169     0    0   52.5  ok
+medstar-montgomery-olney                                 jibe                   api                292     6     0    0   52.5  ok
+medstar-southern-maryland-clinton                        jibe                   api                292    10     0    0   52.5  ok
+medstar-st-marys-leonardtown                             jibe                   api                292    19     0    0   52.5  ok
+medstar-washington-hospital-center-washington            jibe                   api                292     0     0    0   52.5  ok
+melrosewakefield-hospital-melrose                        phenom                 requests+api       353    29     0    0   50.7  ok
+memorial-sloan-kettering-manhattan                       workday->workday       api                 43    43     1    0   16.6  ok
+mercy-hospital-buffalo                                   infor                  api                 20    20     0    0   22.2  ok
+mercy-hospital-rockville-centre                          jibe                   api                336    65     3    0   49.3  ok
+mercy-medical-center-baltimore                           generic->jibe          api                221   221     0    0   31.5  ok
+meritus-medical-center-hagerstown                        ultipro                api                221   221     1    0   44.2  ok
+mid-coast-hospital-brunswick                             careersite             playwright-fetch   163     7     4    0  556.0  ok
+middlesex-hospital-middletown                            infor                  api                 11    11     1    0   12.5  ok
+midhudson-regional-hospital-poughkeepsie                 generic                requests            15     2     0    0   24.8  ok
+midstate-medical-center-meriden                          phenom                 requests+api       230     5     0    0   55.1  ok
+millard-fillmore-suburban-williamsville                  infor                  api                 16     7     0    0   20.8  ok
+monmouth-medical-center-southern-campus-lakewood         generic                requests            60     3     3    0   50.1  ok
+montefiore-einstein-weiler-bronx                         workday->workday       api                121   121     0    0   25.0  ok
+montefiore-new-rochelle                                  workday->workday       api                121     0     0    0   25.0  ok
+montefiore-nyack-hospital-nyack                          workday->workday       api                121     0     0    0   25.0  ok
+montefiore-st-lukes-cornwall-newburgh                    workday->workday       api                121     0     0    0   25.0  ok
+montefiore-wakefield-bronx                               workday->workday       api                121     0     0    0   25.0  ok
+mount-auburn-hospital-cambridge                          workday                requests            13     1     0    0   40.6  ok
+mount-nittany-medical-center-state-college               generic->oracle_cloud  api                154   154     0    0   18.6  ok
+mount-sinai-brooklyn-brooklyn                            generic->jibe          api                486    23     0    0   55.3  ok
+mount-sinai-morningside-manhattan                        generic->jibe          api                486   307     1    0   55.3  ok
+mount-sinai-south-nassau-oceanside                       generic->jibe          api                486     7     0    0   55.3  ok
+mount-sinai-west-manhattan                               generic->jibe          api                486     0     0    0   55.3  ok
+mountainside-medical-center-montclair                    icims                  talentbrew:api     816     0     0    0   56.3  ok
+musc-columbia-northeast-columbia                         workday                api                172    26     1    0   60.3  ok
+musc-florence-florence                                   workday                api                172    14     0    0   60.3  ok
+musc-kershaw-camden                                      workday                api                172     3     0    0   60.3  ok
+musc-lancaster-lancaster                                 workday                api                172    11     0    0   60.3  ok
+musc-orangeburg-orangeburg                               workday                api                172     7     0    0   60.3  ok
+musc-shawn-jenkins-childrens-charleston                  workday                api                172    70     6    0   60.3  ok
+musc-university-medical-center-charleston                workday                api                172    41     1    0   60.3  ok
+nemours-childrens-delaware-wilmington                    oracle_cloud           api                344   180    23    1   29.4  ok
+newton-medical-center-newton                             oracle_cloud           api                290    17     0    0   57.6  ok
+newton-wellesley-hospital-newton                         workday                api                221    11     0    0  129.0  ok
+north-shore-university-hospital-manhasset                oracle_cloud           api                176    14     0    0   27.4  ok
+northern-light-acadia-bangor                             infor                  api                 29     2     2    0   29.3  ok
+northern-light-ar-gould-presque-isle                     infor                  api                 29     3     0    0   29.3  ok
+northern-light-emmc-bangor                               infor                  api                 29    14     3    0   29.3  ok
+northern-light-mercy-portland                            infor                  api                 29    10     3    0   29.3  ok
+northern-westchester-hospital-mount-kisco                oracle_cloud           api                176     2     0    0   27.4  ok
+norwalk-hospital-norwalk                                 careersite             requests            18     0     0    0  234.1  ok
+novant-ballantyne-charlotte                              icims                  jibe:api           533     1     2    1   54.9  ok
+novant-brunswick-bolivia                                 icims                  jibe:api           533    12     3    0   54.9  ok
+novant-forsyth-winston-salem                             icims                  jibe:api           533    91     1    0   54.9  ok
+novant-huntersville                                      icims                  jibe:api           533    18     2    0   54.9  ok
+novant-matthews                                          icims                  jibe:api           533     5     1    1   54.9  ok
+novant-mint-hill-charlotte                               icims                  jibe:api           533     2     2    0   54.9  ok
+novant-new-hanover-regional-wilmington                   icims                  jibe:api           533   112    21    6   54.9  ok
+novant-pender-burgaw                                     icims                  jibe:api           533     1     0    0   54.9  ok
+novant-presbyterian-charlotte                            icims                  jibe:api           533   117    19    2   54.9  ok
+novant-rowan-salisbury                                   icims                  jibe:api           533    15     0    0   54.9  ok
+novant-scotts-hill-wilmington                            icims                  jibe:api           533     0     0    0   54.9  ok
+nyp-allen-manhattan                                      phenom                 requests+api       127    74     0    0   49.8  ok
+nyp-brooklyn-methodist-brooklyn                          phenom                 requests+api       127    39     1    0   49.8  ok
+nyp-hudson-valley-cortlandt-manor                        phenom                 requests+api       127     0     0    0   49.8  ok
+nyp-komansky-childrens-manhattan                         phenom                 requests+api       127    14     4    0   49.8  ok
+nyp-lower-manhattan-manhattan                            phenom                 requests+api       127     0     0    0   49.8  ok
+nyp-morgan-stanley-childrens-manhattan                   phenom                 requests+api       127     0     0    0   49.8  ok
+nyp-queens-flushing                                      phenom                 requests+api       127     0     0    0   49.8  ok
+nyp-westchester-bronxville                               phenom                 requests+api       127     0     0    0   49.8  ok
+nyu-langone-hospital-brooklyn                            generic->symphony      api-legacy         805   105     1    0   19.3  ok
+nyu-langone-hospital-long-island-mineola                 generic->symphony      api-legacy         805   100     0    0   19.3  ok
+nyu-langone-hospital-suffolk-patchogue                   generic->symphony      api-legacy         805    64     0    0   19.3  ok
+ocean-university-medical-center-brick                    icims                  talentbrew:api     816    86     0    0   56.3  ok
+olean-general-hospital-olean                             infor                  api                 16     2     0    0   20.8  ok
+onslow-memorial-jacksonville                             generic                playwright          24     0     0    0  282.3  ok
+outer-banks-hospital-nags-head                           phenom                 requests+api       309    13     0    0   22.6  ok
+overlook-medical-center-summit                           oracle_cloud           api                290    39     0    0   57.6  ok
+pascack-valley-medical-center-westwood                   icims                  talentbrew:api     816     0     0    0   56.3  ok
+peconic-bay-medical-center-riverhead                     oracle_cloud           api                176     5     0    0   27.4  ok
+pen-bay-hospital-rockport                                careersite             playwright-fetch   163    13     0    0  556.0  ok
+penn-highlands-dubois-dubois                             infor                  api                 20    20     0    0   25.3  ok
+penn-medicine-princeton-medical-center-plainsboro        careersite             playwright-fetch   191    13     0    0  170.8  ok
+penn-state-childrens-hershey                             generic                requests             1     1     1    0    9.3  ok
+penn-state-health-holy-spirit-camp-hill                  generic                requests             1     0     0    0    9.3  ok
+penn-state-health-st-joseph-reading                      generic                requests             1     0     0    0    9.3  ok
+pennsylvania-hospital-philadelphia                       careersite             playwright-fetch   191     5     0    0  170.8  ok
+person-memorial-roxboro                                  oracle_cloud           api                513     1     0    0   26.9  ok
+phelps-hospital-sleepy-hollow                            oracle_cloud           api                176     0     0    0   27.4  ok
+piedmont-fort-mill-fort-mill                             oracle_cloud           api                554    15     0    0   33.6  ok
+piedmont-medical-center-rock-hill                        oracle_cloud           api                554    32     0    0   33.6  ok
+prisma-baptist-columbia                                  phenom->workday        api                440     0     0    0   88.0  ok
+prisma-childrens-midlands-columbia                       phenom->workday        api                440    98     4    0   88.0  ok
+prisma-childrens-upstate-greenville                      phenom->workday        api                440    15     4    0   88.0  ok
+prisma-greenville-memorial-greenville                    phenom->workday        api                440   140     0    0   88.0  ok
+prisma-richland-columbia                                 phenom->workday        api                440   152     0    0   88.0  ok
+prisma-tuomey-sumter                                     phenom->workday        api                440    26     0    0   88.0  ok
+putnam-hospital-carmel                                   oracle_cloud           api                176     6     0    0   27.4  ok
+reading-hospital-west-reading                            jibe                   api                122   122     0    0    5.2  ok
+richmond-university-medical-center-staten-island         workday                api                 21    21     0    0   10.9  ok
+riverside-regional-newport-news                          workday                api                 77    77     1    0   45.0  ok
+riverview-medical-center-red-bank                        icims                  talentbrew:api     816    32     4    0   56.3  ok
+rochester-general-hospital-rochester                     workday                api                123   109     0    0   55.1  ok
+roper-hospital-charleston                                phenom                 requests+api       330   227     0    0   21.8  ok
+roswell-park-buffalo                                     workday                api                  9     9     0    0   11.8  ok
+rutland-regional-rutland                                 healthcaresource       api                 24    24     0    0    7.1  ok
+rwj-university-hospital-somerset-somerville              generic                requests            60     3     1    0   50.1  ok
+saint-clares-denville                                    icims                  requests           116     3     0    0   39.3  ok
+saint-vincent-hospital-worcester                         oracle_cloud           api                554    45     1    0   33.6  ok
+salem-hospital-salem                                     workday                api                221    14     0    0  129.0  ok
+samaritan-medical-center-watertown                       workday                api                 14    14     0    0   11.2  ok
+saratoga-hospital-saratoga-springs                       workday                api                 41     0     0    0   67.8  ok
+scotland-memorial-laurinburg                             workday->symphony      api-legacy        1627     0     0    0   36.6  ok
+self-regional-greenwood                                  ultipro                api                223   223     0    0   23.8  ok
+sentara-albemarle-elizabeth-city                         workday->symphony      api-legacy         957    37     0    0   56.0  ok
+sentara-careplex-hampton                                 workday->symphony      api-legacy         957    66     0    0   56.0  ok
+sentara-leigh-norfolk                                    workday->symphony      api-legacy         957     0     0    0   56.0  ok
+sentara-martha-jefferson-charlottesville                 workday->symphony      api-legacy         957    48     0    0   56.0  ok
+sentara-norfolk-general-norfolk                          workday->symphony      api-legacy         957   570     3    0   56.0  ok
+sentara-northern-virginia-woodbridge                     workday->symphony      api-legacy         957     0     0    0   56.0  ok
+sentara-princess-anne-virginia-beach                     workday->symphony      api-legacy         957   187     0    0   56.0  ok
+sentara-rmh-harrisonburg                                 workday->symphony      api-legacy         957    49     0    0   56.0  ok
+shore-medical-center-somers-point                        generic->oracle_cloud  api                 22    22     0    0    7.9  ok
+shriners-childrens-boston                                workday                api                 94    15     2    0   13.4  ok
+shriners-childrens-greenville                            workday                api                 94     4     0    0   13.4  ok
+shriners-childrens-philadelphia                          workday                api                 94     3     1    1   13.4  ok
+sibley-memorial-washington                               hopkins                requests            64     0     0    0   52.1  ok
+sinai-samuelson-childrens-baltimore                      careersite             playwright-fetch    56    50     0    0  126.8  ok
+sisters-of-charity-hospital-buffalo                      infor                  api                 20     0     0    0   22.2  ok
+south-shore-hospital-weymouth                            workday->workday       api                182   182     0    0   32.7  ok
+south-shore-university-hospital-bay-shore                oracle_cloud           api                176     0     0    0   27.4  ok
+southern-nh-medical-center-nashua                        generic->talentbrew    api                234     4     0    0   31.3  ok
+southern-ocean-medical-center-manahawkin                 icims                  talentbrew:api     816    27     1    0   56.3  ok
+southwestern-vermont-medical-center-bennington           icims                  requests           177    20     0    0   57.6  ok
+sovah-danville-danville                                  oracle_cloud           api                513     8     0    0   26.9  ok
+spartanburg-medical-center-spartanburg                   generic                playwright           1     1     1    0   32.7  ok
+spring-harbor-westbrook                                  careersite             playwright-fetch   163     9     5    0  556.0  ok
+st-catherine-of-siena-smithtown                          jibe                   api                336    82     0    0   49.3  ok
+st-charles-hospital-port-jefferson                       jibe                   api                336    17     1    0   49.3  ok
+st-christophers-childrens-philadelphia                   generic->jibe          api                122   122     4    0   10.0  ok
+st-francis-hospital-roslyn                               jibe                   api                336    22    10    1   49.3  ok
+st-johns-episcopal-far-rockaway                          ultipro                api                 59    59     0    0    6.2  ok
+st-johns-riverside-yonkers                               icims                  requests             3     3     0    0    5.3  ok
+st-joseph-hospital-bethpage                              jibe                   api                336    12     0    0   49.3  ok
+st-joseph-hospital-nashua                                generic->symphony      api                105    71     0    0    7.0  ok
+st-josephs-childrens-paterson                            icims                  talentbrew:api     327   327     0    0   19.3  ok
+st-lukes-anderson-campus-easton                          workday                playwright           6     0     0    0   61.4  ok
+st-lukes-childrens-bethlehem                             workday                playwright           6     6     0    0   61.4  ok
+st-lukes-grand-view-sellersville                         workday                playwright           6     0     0    0   61.4  ok
+st-lukes-hospital-new-bedford                            icims->icims           requests             9     2     0    0   11.5  ok
+st-marys-regional-lewiston                               generic->symphony      api                105    34     0    0    7.0  ok
+st-vincents-bridgeport                                   phenom                 requests+api       230    43     0    0   55.1  ok
+stafford-hospital-stafford                               generic->workday       api                 53    24     1    0  102.5  ok
+stamford-hospital-stamford                               oracle_cloud           api                128   128     0    0   26.3  ok
+staten-island-university-hospital-staten-island          oracle_cloud           api                176    13     0    0   27.4  ok
+stony-brook-childrens-stony-brook                        taleo                  api                  5     5     0    0    5.1  ok
+stony-brook-southampton-hospital-southampton             taleo                  api                  5     0     0    0    5.1  ok
+sturdy-memorial-attleboro                                workday                playwright           8     8     1    1   62.1  ok
+suburban-hospital-bethesda                               hopkins                requests            64    14     0    0   52.1  ok
+temple-university-hospital-philadelphia                  generic->icims         requests             3     3     0    0    5.8  ok
+thomas-jefferson-university-hospital-philadelphia        workday                api                352     0     0    0   70.1  ok
+tidelands-georgetown-georgetown                          generic->workday       api                 25    12     0    0   71.4  ok
+tidelands-waccamaw-murrells-inlet                        generic->workday       api                 25    13     0    0   71.4  ok
+trinitas-regional-medical-center-elizabeth               generic                requests            60     5     1    0   50.1  ok
+tufts-medical-center-boston                              phenom                 requests+api       353   257     0    0   50.7  ok
+uconn-john-dempsey-farmington                            oracle_cloud           api                123    31     0    0   14.3  ok
+uhs-wilson-medical-center-johnson-city                   workday->workday       api                 87    31     0    0   30.5  ok
+um-baltimore-washington-glen-burnie                      phenom->phenom         requests+api       510   190     8    0   75.3  ok
+um-capital-region-largo                                  phenom->phenom         requests+api       510    54     2    0   75.3  ok
+um-charles-regional-la-plata                             phenom->phenom         requests+api       510    19     0    0   75.3  ok
+um-childrens-baltimore                                   phenom->phenom         requests+api       510    51     1    0   75.3  ok
+um-shore-easton                                          phenom->phenom         requests+api       510    77     1    0   75.3  ok
+um-st-joseph-towson                                      phenom->phenom         requests+api       510    57     2    0   75.3  ok
+um-upper-chesapeake-bel-air                              phenom->phenom         requests+api       510    62     0    0   75.3  ok
+umass-memorial-childrens-worcester                       workday->workday       api                254   254     4    1   48.2  ok
+ummc-batavia                                             workday                api                123     2     1    0   55.1  ok
+unc-blue-ridge-morganton                                 generic                playwright          24     0     0    0  282.3  ok
+unc-chatham-siler-city                                   generic                playwright          24     0     0    0  282.3  ok
+unc-childrens-chapel-hill                                generic                playwright          24     7     1    0  282.3  ok
+unc-hillsborough                                         generic                playwright          24     0     0    0  282.3  ok
+unc-johnston-clayton                                     generic                playwright          24     0     0    0  282.3  ok
+unc-johnston-smithfield                                  generic                playwright          24     1     1    0  282.3  ok
+unc-lenoir-kinston                                       generic                playwright          24     2     2    0  282.3  ok
+unc-medical-center-chapel-hill                           generic                playwright          24    11    11    0  282.3  ok
+unc-nash-rocky-mount                                     generic                playwright          24     1     0    0  282.3  ok
+unc-rex-holly-springs                                    generic                playwright          24     0     0    0  282.3  ok
+unc-rex-raleigh                                          generic                playwright          24     1     1    0  282.3  ok
+unc-southeastern-lumberton                               generic                playwright          24     1     0    0  282.3  ok
+unc-wayne-goldsboro                                      generic                playwright          24     0     0    0  282.3  ok
+unc-youth-behavioral-health-butner                       generic                playwright          24     0     0    0  282.3  ok
+unity-hospital-rochester                                 workday                api                123    12     1    1   55.1  ok
+university-hospital-newark                               icims                  requests             9     9     1    0   11.4  ok
+unterberg-childrens-long-branch                          generic                requests            60     3     3    1   50.1  ok
+upmc-altoona-altoona                                     generic->symphony      api                637    30     1    0   17.4  ok
+upmc-chautauqua-jamestown                                generic->symphony      api                637    15     0    0   17.4  ok
+upmc-childrens-pittsburgh                                generic->symphony      api                637   376    36    0   17.4  ok
+upmc-hamot-erie                                          generic->symphony      api                637    43     2    0   17.4  ok
+upmc-harrisburg-harrisburg                               generic->symphony      api                637   108     2    0   17.4  ok
+upmc-magee-womens-pittsburgh                             generic->symphony      api                637     0     0    0   17.4  ok
+upmc-western-maryland-cumberland                         generic->symphony      api                637     9     1    0   17.4  ok
+upmc-williamsport-williamsport                           generic->symphony      api                637    30     0    0   17.4  ok
+upstate-golisano-childrens-syracuse                      generic                requests            31    31     3    0   39.7  ok
+uva-childrens-charlottesville                            phenom                 requests+api       480   372    14    0   57.4  ok
+uva-haymarket-haymarket                                  phenom                 requests+api       480    25     0    0   57.4  ok
+uva-prince-william-manassas                              phenom                 requests+api       480    83     0    0   57.4  ok
+uvm-cvph-plattsburgh                                     generic                playwright           1     1     1    0   45.5  ok
+valley-hospital-paramus                                  generic->symphony      api-legacy         279   279     1    0   10.4  ok
+vassar-brothers-medical-center-poughkeepsie              oracle_cloud           api                176    22     0    0   27.4  ok
+vhc-health-arlington                                     generic->icims         requests           280   280     0    0   53.5  ok
+virtua-mount-holly-hospital-mount-holly                  workday->workday       api                137    68     0    0   35.1  ok
+virtua-our-lady-of-lourdes-camden                        workday->workday       api                137    26     0    0   35.1  ok
+virtua-voorhees-hospital-voorhees                        workday->workday       api                137    43     0    0   35.1  ok
+wakemed-cary                                             jibe                   api                155    23     2    0   16.3  ok
+wakemed-childrens-raleigh                                jibe                   api                155    35     1    0   16.3  ok
+wakemed-north-raleigh                                    jibe                   api                155     0     2    0   16.3  ok
+wakemed-raleigh-campus-raleigh                           jibe                   api                155    97    13    0   16.3  ok
+waterbury-hospital-waterbury                             oracle_cloud           api                123    92     2    0   14.3  ok
+wellspan-york-hospital-york                              generic                playwright          53    53     3    0  182.7  ok
+wentworth-douglass-dover                                 workday                api                221     8     0    0  129.0  ok
+white-plains-hospital-white-plains                       generic->workday       api                 83    83     1    0   30.0  ok
+wilson-medical-center                                    oracle_cloud           api                513     3     0    0   26.9  ok
+winchester-hospital-winchester                           workday                requests            13     0     0    0   40.6  ok
+winchester-medical-center-winchester                     generic->workday       api                 96    88     0    0   26.9  ok
+women-and-infants-providence                             jibe                   api                 63    30     3    0   17.2  ok
+wyckoff-heights-medical-center-brooklyn                  generic                playwright           4     4     2    0   32.2  ok
+wynn-hospital-utica                                      successfactors         requests            21    21     0    0   12.8  ok
+ynhch-bridgeport                                         generic->jibe          api                357    71     0    0   51.2  ok
+ynhch-new-haven                                          generic->jibe          api                357   245     1    0   51.2  ok
+york-hospital-york                                       careersite             playwright-fetch   163     4     0    0  556.0  ok
+adirondack-medical-center-saranac-lake                   generic                playwright           0     0     0    0   50.6  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+adventist-shady-grove-rockville                          generic                playwright           0     0     0    0  151.8  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+adventist-white-oak-silver-spring                        generic                playwright           0     0     0    0  151.8  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+anmed-medical-center-anderson                            generic                playwright           0     0     0    0   24.2  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+augusta-health-fishersville                              generic                playwright           0     0     0    0   47.0  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+bayhealth-kent-campus-dover                              infor                  api                  0     0     0    0   29.1  zero_results: board reachable but returned 0 listings for every keyword (check search URL / adapter)
+beaufort-memorial-beaufort                               generic                playwright           0     0     0    0   18.1  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+brattleboro-retreat-brattleboro                          generic                playwright           0     0     0    0   51.8  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+brooklyn-hospital-center-brooklyn                        generic                playwright           0     0     0    0   70.9  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+bryn-mawr-hospital-bryn-mawr                             taleo                                       0     0     0    0  155.8  error: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title
+carteret-health-care-morehead-city                       generic                playwright           0     0     0    0  102.5  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+carthage-area-hospital-carthage                          generic                                     0     0     0    0   29.4  error: AdapterError: generic: no page reachable: 404 https://www.carthagehospital.com/careers/; playwright 404 https://www.carthagehospital.com/careers/?q=nu
+catholic-medical-center-manchester                       careersite                                  0     0     0    0  385.5  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+cedar-hill-regional-washington                           generic                                     0     0     0    0  170.8  error: AdapterError: generic: no page reachable: 403 https://www.gwhospital.com/careers?q=nurse+practitioner; playwright 403 https://www.gwhospital.com/caree
+childrens-home-of-pittsburgh                             generic                playwright           0     0     0    0   22.3  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+chippenham-richmond                                      careersite                                  0     0     0    0  385.5  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+chkd-norfolk                                             generic->careersite                         0     0     0    0    4.7  error: FetchError: HTTP 202 for https://www.chkdcareers.org/search/jobs.json?q=nurse+practitioner
+colleton-medical-center-walterboro                       careersite                                  0     0     0    0  385.5  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+columbus-regional-whiteville                             generic                playwright           0     0     0    0   84.7  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+cumberland-hospital-new-kent                             generic                                     0     0     0    0   21.5  error: AdapterError: generic: no page reachable: 404 https://www.cumberlandhospital.com/careers; playwright 404 https://www.cumberlandhospital.com/careers?q=
+dosher-southport                                         generic                playwright           0     0     0    0   90.3  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+elmhurst-hospital-queens                                 generic                playwright           0     0     0    0   89.8  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+englewood-hospital-englewood                             successfactors         requests             0     0     0    0   48.5  zero_results: board reachable but returned 0 listings for every keyword (check search URL / adapter)
+franciscan-childrens-brighton                            generic                playwright           0     0     0    0   59.0  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+grand-strand-medical-center-myrtle-beach                 careersite                                  0     0     0    0  385.5  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+gw-university-hospital-washington                        generic                                     0     0     0    0  170.8  error: AdapterError: generic: no page reachable: 403 https://www.gwhospital.com/careers?q=nurse+practitioner; playwright 403 https://www.gwhospital.com/caree
+harlem-hospital-manhattan                                generic                playwright           0     0     0    0   89.8  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+henrico-doctors-richmond                                 careersite                                  0     0     0    0  385.5  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+holy-cross-silver-spring                                 workday                                     0     0     0    0  113.0  error: AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>
+holy-name-medical-center-teaneck                         generic                playwright           0     0     0    0   90.4  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+howard-university-hospital-washington                    generic                                     0     0     0    0  421.0  error: AdapterError: generic: no page reachable: None https://huhealthcarecareers.com/; playwright TimeoutError: Page.goto: Timeout 45000ms exceeded.
+Call lo
+hsc-pediatric-center-washington                          generic                                     0     0     0    0  431.5  error: AdapterError: generic: no page reachable: None https://www.hschealth.org/careers; playwright TimeoutError: Page.goto: Timeout 45000ms exceeded.
+Call l
+iredell-memorial-statesville                             generic                playwright           0     0     0    0   66.1  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+jacobi-medical-center-bronx                              generic                playwright           0     0     0    0   89.8  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+johnston-willis-richmond                                 careersite                                  0     0     0    0  385.5  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+kings-county-hospital-brooklyn                           generic                playwright           0     0     0    0   89.8  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+lankenau-medical-center-wynnewood                        taleo                                       0     0     0    0  155.8  error: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title
+lewisgale-medical-center-salem                           careersite                                  0     0     0    0  385.5  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+lincoln-hospital-bronx                                   generic                playwright           0     0     0    0   89.8  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+mcleod-childrens-florence                                generic                                     0     0     0    0  140.4  error: AdapterError: generic: no page reachable: 403 https://jobs.mcleodhealth.org/; playwright 403 https://jobs.mcleodhealth.org/; playwright 403 https://jo
+mcleod-regional-florence                                 generic                                     0     0     0    0  140.4  error: AdapterError: generic: no page reachable: 403 https://jobs.mcleodhealth.org/; playwright 403 https://jobs.mcleodhealth.org/; playwright 403 https://jo
+medina-memorial-hospital-medina                          generic                                     0     0     0    0   29.3  error: AdapterError: generic: no page reachable: 202 https://orleanscommunityhealth.org/careers/; playwright Error: Page.title: Execution context was destroy
+metropolitan-hospital-manhattan                          generic                playwright           0     0     0    0   89.8  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+mission-childrens-asheville                              careersite                                  0     0     0    0  385.5  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+moses-taylor-hospital-scranton                           generic                playwright           0     0     0    0   80.7  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+mt-washington-pediatric-baltimore                        generic                playwright           0     0     0    0   35.4  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+nassau-university-medical-center-east-meadow             generic                playwright           0     0     0    0   57.4  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+nathan-littauer-hospital-gloversville                    generic                playwright           0     0     0    0   90.3  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+niagara-falls-memorial-medical-center-niagara-falls      generic                                     0     0     0    0   67.9  error: AdapterError: generic: no page reachable: None https://careers.nfmmc.org/; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.
+north-central-bronx-hospital-bronx                       generic                playwright           0     0     0    0   89.8  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+oneida-health-hospital-oneida                            generic                playwright           0     0     0    0   74.0  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+oswego-hospital-oswego                                   generic                playwright           0     0     0    0   90.9  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+paoli-hospital-paoli                                     taleo                                       0     0     0    0  155.8  error: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title
+pappas-rehabilitation-canton                             generic                                     0     0     0    0   50.0  error: AdapterError: generic: no page reachable: 404 https://www.mass.gov/orgs/pappas-rehabilitation-hospital-for-children; playwright 404 https://www.mass.g
+portsmouth-regional-portsmouth                           careersite                                  0     0     0    0  385.5  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+queens-hospital-center-jamaica                           generic                playwright           0     0     0    0   89.8  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+reston-hospital-center-reston                            careersite                                  0     0     0    0  385.5  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+riddle-hospital-media                                    taleo                                       0     0     0    0  155.8  error: AdapterError: search 'APRN': Error: Page.title: Execution context was destroyed, most likely because of a navigation; search 'PICU': Error: Page.title
+rome-health-rome                                         generic                playwright           0     0     0    0   78.3  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+saint-francis-hartford                                   workday                                     0     0     0    0  113.0  error: AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>
+saint-francis-hospital-wilmington                        workday                                     0     0     0    0  113.0  error: AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>
+saint-marys-waterbury                                    workday                                     0     0     0    0  113.0  error: AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>
+saint-peters-university-hospital-new-brunswick           generic                playwright           0     0     0    0   29.2  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+sbh-health-system-bronx                                  generic                playwright           0     0     0    0   61.4  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+south-brooklyn-health-brooklyn                           generic                playwright           0     0     0    0   89.8  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+spotsylvania-regional-fredericksburg                     careersite                                  0     0     0    0  385.5  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+st-josephs-hospital-syracuse                             workday                                     0     0     0    0  113.0  error: AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>
+st-josephs-medical-center-yonkers                        generic                playwright           0     0     0    0   56.1  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+st-mary-medical-center-langhorne                         workday                                     0     0     0    0  113.0  error: AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>
+st-marys-hospital-for-children-bayside                   generic                playwright           0     0     0    0   81.2  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+st-peters-hospital-albany                                workday                                     0     0     0    0  113.0  error: AdapterError: search 'APRN': HTTP 429 for https://trinityhealth.wd1.myworkdayjobs.com/wday/cxs/trinityhealth/Jobs/jobs: <!DOCTYPE html> <html>  <head>
+stonesprings-hospital-dulles                             careersite                                  0     0     0    0  385.5  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+summerville-medical-center-summerville                   careersite                                  0     0     0    0  385.5  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+suny-downstate-university-hospital-brooklyn              generic                                     0     0     0    0   53.2  error: AdapterError: generic: no page reachable: 404 https://www.downstate.edu/careers/; playwright 404 https://www.downstate.edu/careers/?q=nurse+practition
+tidalhealth-nanticoke-seaford                            generic                                     0     0     0    0  152.4  error: AdapterError: generic: no page reachable: 403 https://www.tidalhealth.org/careers?q=nurse+practitioner; playwright 403 https://www.tidalhealth.org/car
+tidalhealth-peninsula-regional-salisbury                 generic                                     0     0     0    0  152.4  error: AdapterError: generic: no page reachable: 403 https://www.tidalhealth.org/careers?q=nurse+practitioner; playwright 403 https://www.tidalhealth.org/car
+trident-medical-center-north-charleston                  careersite                                  0     0     0    0  385.5  error: AdapterError: careersite: every jobs.json search failed in the browser: jobs.json 'NICU': HTTP 403 '<!DOCTYPE html><html class="no-js" lang="en-US"><!
+washington-regional-plymouth                             generic                                     0     0     0    0   59.1  error: AdapterError: generic: no page reachable: None https://www.washingtonregional.org/careers/; playwright Error: Page.goto: net::ERR_NAME_NOT_RESOLVED at
+woodhull-hospital-brooklyn                               generic                playwright           0     0     0    0   89.8  no_listings: careers page reachable but no job listings recognized (generic adapter): set careers_search_url / ats_config to the real job board
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+hospitals=509 ok=430 not_ok=79 board_listings=33198 candidates=657 new_candidates=31
